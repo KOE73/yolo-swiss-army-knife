@@ -6801,6 +6801,12 @@
           "name": "view",
           "type": "WebView2",
           "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "choosingPath",
+          "type": "bool",
+          "visibility": "private"
         }
       ]
     },
@@ -6850,7 +6856,14 @@
           "symbol": "Ysak.Web.SolutionWebHost"
         }
       ],
-      "members": []
+      "members": [
+        {
+          "kind": "field",
+          "name": "DesktopAgentToken",
+          "type": "string",
+          "visibility": "public"
+        }
+      ]
     },
     {
       "id": "e_assembly_ysak_desktop",

@@ -9,6 +9,10 @@ namespace Ysak.Web;
 
 public static class SolutionWebHost
 {
+    public const string DesktopAgentToken = "YsakDesktop/1";
+    private static bool HasNativeDialogs(HttpRequest request) =>
+        request.Headers.UserAgent.ToString().Split(' ').Contains(DesktopAgentToken, StringComparer.Ordinal);
+
     public static WebApplication Create(string[] args, string defaultUrl = "http://127.0.0.1:54832")
     {
         var arguments = new ConfigurationBuilder().AddCommandLine(args).Build();
@@ -46,7 +50,7 @@ public static class SolutionWebHost
             context.Response.Headers.ContentSecurityPolicy = "default-src 'none'; style-src 'unsafe-inline'; frame-src 'self'; frame-ancestors 'self'; base-uri 'none'; form-action 'self'";
             await next();
         });
-        app.MapGet("/solutions", () => Html(SolutionPage.Render()));
+        app.MapGet("/solutions", (HttpRequest request) => Html(SolutionPage.Render(HasNativeDialogs(request))));
         app.MapPost("/solutions/{action}", async (string action, HttpContext context, IWorkspaceService workspaces) =>
         {
             var request = context.Request;
@@ -75,7 +79,7 @@ public static class SolutionWebHost
             catch (Exception ex) when (ex is IOException or InvalidDataException or ArgumentException or UnauthorizedAccessException
                 or System.Text.Json.JsonException or NotSupportedException)
             {
-                return Results.Content(SolutionPage.Render(name, folder, path, action, ex.Message), "text/html; charset=utf-8", statusCode: 400);
+                return Results.Content(SolutionPage.Render(HasNativeDialogs(request), name, folder, path, action, ex.Message), "text/html; charset=utf-8", statusCode: 400);
             }
         });
         app.MapGet("/", (HttpContext c, IJobQueue queue) => Selected(c, s => Html(QueuePages.Jobs(s, queue.List(JobPaths.QueueFolder(s)), true))));
