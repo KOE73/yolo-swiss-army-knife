@@ -12014,6 +12014,210 @@
           "symbol": "[Ysak.Web]"
         }
       ]
+    },
+    {
+      "id": "r_namespace_ysak_web_startpage_contains",
+      "from": "e_namespace_ysak_web",
+      "to": "e_startpage",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Web/QueuePages.cs",
+          "symbol": "Ysak.Web"
+        }
+      ]
+    },
+    {
+      "id": "r_startpage_recentsolution_entries_item",
+      "from": "e_startpage",
+      "to": "e_recentsolution",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Web/StartPage.cs",
+          "symbol": "Ysak.Web.StartPage",
+          "via": {
+            "member": "entries",
+            "memberKind": "parameter",
+            "text": "RecentSolution[]",
+            "path": [
+              "item"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_ysak_workspaces_irecentsolutions_contains",
+      "from": "e_namespace_ysak_workspaces",
+      "to": "e_irecentsolutions",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Workspaces/IWorkspaceService.cs",
+          "symbol": "Ysak.Workspaces"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_ysak_workspaces_recentsolution_contains",
+      "from": "e_namespace_ysak_workspaces",
+      "to": "e_recentsolution",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Workspaces/IWorkspaceService.cs",
+          "symbol": "Ysak.Workspaces"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_ysak_workspaces_recentsolutions_contains",
+      "from": "e_namespace_ysak_workspaces",
+      "to": "e_recentsolutions",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Workspaces/IWorkspaceService.cs",
+          "symbol": "Ysak.Workspaces"
+        }
+      ]
+    },
+    {
+      "id": "r_irecentsolutions_recentsolution_list_item",
+      "from": "e_irecentsolutions",
+      "to": "e_recentsolution",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Workspaces/RecentSolutions.cs",
+          "symbol": "Ysak.Workspaces.IRecentSolutions",
+          "via": {
+            "member": "List",
+            "memberKind": "return",
+            "text": "RecentSolution[]",
+            "path": [
+              "item"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_recentsolutions_irecentsolutions_implements",
+      "from": "e_recentsolutions",
+      "to": "e_irecentsolutions",
+      "type": "implements",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Workspaces/RecentSolutions.cs",
+          "symbol": "Ysak.Workspaces.RecentSolutions"
+        }
+      ]
+    },
+    {
+      "id": "r_recentsolutions_recentsolution_list_item",
+      "from": "e_recentsolutions",
+      "to": "e_recentsolution",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Workspaces/RecentSolutions.cs",
+          "symbol": "Ysak.Workspaces.RecentSolutions",
+          "via": {
+            "member": "List",
+            "memberKind": "return",
+            "text": "RecentSolution[]",
+            "path": [
+              "item"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_ysak_web_startpage_contains",
+      "from": "e_assembly_ysak_web",
+      "to": "e_startpage",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Web/Ysak.Web.csproj",
+          "symbol": "[Ysak.Web]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_ysak_workspaces_irecentsolutions_contains",
+      "from": "e_assembly_ysak_workspaces",
+      "to": "e_irecentsolutions",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Workspaces/Ysak.Workspaces.csproj",
+          "symbol": "[Ysak.Workspaces]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_ysak_workspaces_recentsolution_contains",
+      "from": "e_assembly_ysak_workspaces",
+      "to": "e_recentsolution",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Workspaces/Ysak.Workspaces.csproj",
+          "symbol": "[Ysak.Workspaces]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_ysak_workspaces_recentsolutions_contains",
+      "from": "e_assembly_ysak_workspaces",
+      "to": "e_recentsolutions",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Workspaces/Ysak.Workspaces.csproj",
+          "symbol": "[Ysak.Workspaces]"
+        }
+      ]
     }
   ]
 }

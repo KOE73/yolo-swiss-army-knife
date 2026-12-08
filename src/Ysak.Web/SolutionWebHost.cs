@@ -33,6 +33,9 @@ public static class SolutionWebHost
         builder.Services.AddRoutingCore();
         builder.Services.AddSingleton<IJobQueue, JobQueue>();
         builder.Services.AddSingleton<IWorkspaceService, WorkspaceService>();
+        var userData = arguments["user-data-dir"] ?? Path.Combine(
+            Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "YSAK");
+        builder.Services.AddSingleton<IRecentSolutions>(new RecentSolutions(Path.Combine(Path.GetFullPath(userData), "recent-solutions.json")));
         builder.Services.AddSingleton<ModelHistory>();
         builder.Logging.AddSimpleConsole();
         builder.Host.UseConsoleLifetime();
@@ -47,10 +50,15 @@ public static class SolutionWebHost
                 return;
             }
             context.Response.Headers.CacheControl = "no-store";
-            context.Response.Headers.ContentSecurityPolicy = "default-src 'none'; style-src 'unsafe-inline'; frame-src 'self'; frame-ancestors 'self'; base-uri 'none'; form-action 'self'";
+            context.Response.Headers.ContentSecurityPolicy = "default-src 'none'; style-src 'unsafe-inline'; script-src 'self'; frame-src 'self'; frame-ancestors 'self'; base-uri 'none'; form-action 'self'";
             await next();
         });
-        app.MapGet("/solutions", (HttpRequest request) => Html(SolutionPage.Render(HasNativeDialogs(request))));
+        if (initialSolution != null) Remember(initialSolution);
+        app.MapGet("/solutions", (HttpRequest request, IRecentSolutions recent) =>
+            Html(StartPage.Render(recent.List(), HasNativeDialogs(request))));
+        app.MapGet("/ui/recent.js", () => Results.Text(StartPage.SearchScript, "text/javascript; charset=utf-8"));
+        app.MapGet("/solutions/new", (HttpRequest request) => Html(SolutionPage.Render(HasNativeDialogs(request), action: "create")));
+        app.MapGet("/solutions/open", (HttpRequest request) => Html(SolutionPage.Render(HasNativeDialogs(request), action: "open")));
         app.MapPost("/solutions/{action}", async (string action, HttpContext context, IWorkspaceService workspaces) =>
         {
             var request = context.Request;
@@ -73,6 +81,7 @@ public static class SolutionWebHost
                 }
                 if (!Guid.TryParse(request.Cookies[cookieName], out var id) || !selections.ContainsKey(id)) id = Guid.NewGuid();
                 selections[id] = snapshot.File;
+                Remember(snapshot.File);
                 context.Response.Cookies.Append(cookieName, id.ToString(), new CookieOptions { HttpOnly = true, SameSite = SameSiteMode.Strict, Path = "/" });
                 return Results.LocalRedirect("/");
             }
@@ -90,6 +99,15 @@ public static class SolutionWebHost
         app.MapGet("/history", (HttpContext c, ModelHistory history) => Selected(c, s => Html(history.Render(s, webNavigation: true))));
         app.MapGet("/history/graph", (HttpContext c, ModelHistory history) => Selected(c, s => Html(history.Render(s))));
         return app;
+
+        void Remember(string solutionFile)
+        {
+            try { app.Services.GetRequiredService<IRecentSolutions>().Record(solutionFile); }
+            catch (Exception ex) when (ex is IOException or UnauthorizedAccessException or System.Text.Json.JsonException)
+            {
+                app.Logger.LogWarning(ex, "Could not update recent solutions.");
+            }
+        }
 
         static IResult Html(string content) => Results.Content(content, "text/html; charset=utf-8");
 

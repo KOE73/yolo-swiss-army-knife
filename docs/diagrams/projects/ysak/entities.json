@@ -6878,6 +6878,133 @@
           "symbol": "[Ysak.Desktop]"
         }
       ]
+    },
+    {
+      "id": "e_startpage",
+      "name": "StartPage",
+      "kind": "static-class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Web",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Web/StartPage.cs",
+          "symbol": "Ysak.Web.StartPage"
+        }
+      ],
+      "members": [
+        {
+          "kind": "field",
+          "name": "Css",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "FileIcon",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "NewIcon",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "OpenIcon",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "SearchIcon",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "SearchScript",
+          "type": "string",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_irecentsolutions",
+      "name": "IRecentSolutions",
+      "kind": "interface",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Workspaces",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Workspaces/RecentSolutions.cs",
+          "symbol": "Ysak.Workspaces.IRecentSolutions"
+        }
+      ],
+      "members": [
+        {
+          "kind": "method",
+          "name": "List",
+          "type": "RecentSolution[] List()",
+          "visibility": "public"
+        },
+        {
+          "kind": "method",
+          "name": "Record",
+          "type": "void Record(string file)",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_recentsolution",
+      "name": "RecentSolution",
+      "kind": "record",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Workspaces",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Workspaces/RecentSolutions.cs",
+          "symbol": "Ysak.Workspaces.RecentSolution"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "File",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Opened",
+          "type": "DateTimeOffset",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_recentsolutions",
+      "name": "RecentSolutions",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Workspaces",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Workspaces/RecentSolutions.cs",
+          "symbol": "Ysak.Workspaces.RecentSolutions"
+        }
+      ],
+      "members": []
     }
   ]
 }
