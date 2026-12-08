@@ -1,4 +1,6 @@
-# 🛠️ YOLO Swiss Army Knife (YSAK)
+<h1><img src="assets/branding/ysak.svg" width="48" height="48" align="middle" alt=""> YOLO Swiss Army Knife (YSAK)</h1>
+
+[На русском](README.ru.md)
 
 [Solutions, MCP, the training queue and the independent web viewer (Russian)](docs/workspaces.ru.md)
 

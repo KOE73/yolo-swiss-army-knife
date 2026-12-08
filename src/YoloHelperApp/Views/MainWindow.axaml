@@ -5,7 +5,7 @@
         xmlns:sys="clr-namespace:System;assembly=mscorlib"
         x:Class="YoloHelperApp.Views.MainWindow"
         x:DataType="vm:MainWindowViewModel"
-        Icon="/Assets/avalonia-logo.ico"
+        Icon="/Assets/ysak.ico"
         Title="{Binding WindowTitle}"
         Width="1200" Height="800" MinWidth="1000" MinHeight="600"
         Background="#F5F7FA">
@@ -15,8 +15,7 @@
     <Border Grid.Row="0" Background="#FFFFFF" BorderBrush="#E4E7EB" BorderThickness="0,0,0,1" Padding="10,6">
       <Grid ColumnDefinitions="*,Auto">
         <StackPanel Grid.Column="0" Orientation="Horizontal" VerticalAlignment="Center">
-          <!-- Small cute logo representation -->
-          <Ellipse Width="12" Height="12" Fill="#1F8AD2" Margin="0,0,8,0"/>
+          <Image Source="/Assets/ysak-32.png" Width="16" Height="16" Margin="0,0,8,0"/>
           <TextBlock Text="YOLO Swiss Army Knife" FontSize="16" FontWeight="Bold" Foreground="#2A3B50" VerticalAlignment="Center"/>
         </StackPanel>
 

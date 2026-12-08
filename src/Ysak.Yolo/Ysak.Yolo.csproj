@@ -7,8 +7,7 @@
   <ItemGroup>
     <ProjectReference Include="../Ysak.Datasets/Ysak.Datasets.csproj" />
     <ProjectReference Include="../Ysak.Materials/Ysak.Materials.csproj" />
-    <ProjectReference Include="../Ysak.Workspaces/Ysak.Workspaces.csproj" />
+    <ProjectReference Include="../Ysak.Yolo.Templates/Ysak.Yolo.Templates.csproj" />
     <ProjectReference Include="../Ysak.Jobs/Ysak.Jobs.csproj" />
-    <PackageReference Include="YamlDotNet" Version="18.1.0" />
   </ItemGroup>
 </Project>

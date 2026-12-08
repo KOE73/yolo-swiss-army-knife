@@ -15,6 +15,9 @@ internal sealed class MainWindow : Form
     {
         this.home = home;
         Text = "YSAK";
+        var windowIcon = new Icon(typeof(MainWindow), "ysak.ico");
+        Icon = windowIcon;
+        Disposed += (_, _) => windowIcon.Dispose();
         StartPosition = FormStartPosition.CenterScreen;
         var workArea = Screen.FromPoint(Cursor.Position).WorkingArea;
         var desired = LogicalToDeviceUnits(new Size(1060, 720));
@@ -78,7 +81,7 @@ internal sealed class MainWindow : Form
     private async Task PickPathAsync(bool folder)
     {
         var page = view.Source;
-        if (page is null || !home.IsBaseOf(page) || page.AbsolutePath is not ("/solutions" or "/solutions/new" or "/solutions/create" or "/solutions/open")) return;
+        if (page is null || !home.IsBaseOf(page) || page.AbsolutePath is not ("/solutions" or "/solutions/new" or "/solutions/create" or "/solutions/project" or "/solutions/open")) return;
         var browser = view.CoreWebView2;
         var current = JsonSerializer.Deserialize<string>(await browser.ExecuteScriptAsync("document.getElementById('folder')?.value ?? ''"));
         if (IsDisposed || Disposing || view.Source != page) return;

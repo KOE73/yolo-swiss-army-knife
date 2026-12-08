@@ -72,12 +72,21 @@ internal static class WorkspaceFiles
         return Path.TrimEndingDirectorySeparator(Path.GetFullPath(value, parent));
     }
 
+    internal static void ValidateName(string name, string parameter)
+    {
+        ArgumentException.ThrowIfNullOrWhiteSpace(name, parameter);
+        if (name is "." or ".." || name.IndexOfAny(Path.GetInvalidFileNameChars()) >= 0
+            || name.Contains('/') || name.Contains('\\') || name.TrimEnd(' ', '.') != name)
+            throw new ArgumentException("Expected a single valid file name.", parameter);
+        if (ReservedFolder(name)) throw new ArgumentException($"Reserved workspace directory: {name}", parameter);
+    }
+
     internal static bool IsLink(string path) =>
         (File.GetAttributes(path) & FileAttributes.ReparsePoint) != 0;
 
     internal static bool ReservedFolder(string name) =>
         Paths.Equals(name, ".git") || Paths.Equals(name, ".ysak-jobs") || Paths.Equals(name, ".ysak-augmentation")
-        || name.StartsWith(".ysak-staging-", StringComparison.OrdinalIgnoreCase);
+        || Paths.Equals(name, ".ysak-staging") || name.StartsWith(".ysak-staging-", StringComparison.OrdinalIgnoreCase);
 
     internal static void CheckDirectory(string directory, string solution)
     {

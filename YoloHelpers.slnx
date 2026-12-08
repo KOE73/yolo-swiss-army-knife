@@ -12,5 +12,6 @@
   <Project Path="src/Ysak.Worker/Ysak.Worker.csproj" />
   <Project Path="src/Ysak.Workspaces/Ysak.Workspaces.csproj" />
   <Project Path="src/Ysak.Yolo/Ysak.Yolo.csproj" />
+  <Project Path="src/Ysak.Yolo.Templates/Ysak.Yolo.Templates.csproj" />
   <Project Path="tests/YoloHelperApp.Tests/YoloHelperApp.Tests.csproj" />
 </Solution>

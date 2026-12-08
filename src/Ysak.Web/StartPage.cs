@@ -68,7 +68,7 @@ internal static class StartPage
         }
         var open = nativeDialogs ? "/pick/solution" : "/solutions/open";
         return html.Append($"""
-            </div></section><nav class="recent-nav" aria-label="Действия с решением"><a href="/solutions/new">{WebShell.Icon("folder-plus")}Создать решение…</a>
+            </div></section><nav class="recent-nav" aria-label="Действия с решением"><a href="/solutions/new">{WebShell.Icon("folder-plus")}Создать проект или решение…</a>
             <a href="{open}">{WebShell.Icon("folder-open")}Открыть решение…</a></nav><form method="post" action="/solutions/open" hidden>
             <input id="file" name="file" type="hidden"></form></div></main></body></html>
             """).ToString();

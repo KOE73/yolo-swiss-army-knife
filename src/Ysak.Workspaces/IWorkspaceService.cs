@@ -14,8 +14,13 @@ public interface IWorkspaceService
 public interface IProjectTemplate
 {
     string Module { get; }
+    string Title { get; }
+    string Description { get; }
+    IReadOnlyList<ProjectTaskInfo> Tasks { get; }
     string CreateYaml(string name, string task);
 }
+
+public sealed record ProjectTaskInfo(string Id, string Title);
 
 public sealed record WorkspaceSnapshot(string File, string[] Roots, DomainInfo[] Domains,
     ProjectInfo[] Projects, string[] NestedSolutions);

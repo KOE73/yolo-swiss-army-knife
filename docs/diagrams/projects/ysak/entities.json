@@ -5959,7 +5959,7 @@
       "code": [
         {
           "lang": "csharp",
-          "ref": "src/Ysak.Web/QueuePages.cs",
+          "ref": "src/Ysak.Web/BrandAssets.cs",
           "symbol": "Ysak.Web"
         }
       ]
@@ -6078,6 +6078,24 @@
           "kind": "property",
           "name": "Module",
           "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Title",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Description",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Tasks",
+          "type": "IReadOnlyList<ProjectTaskInfo>",
           "visibility": "public"
         },
         {
@@ -6378,7 +6396,7 @@
       "code": [
         {
           "lang": "csharp",
-          "ref": "src/Ysak.Yolo/YoloAnnotationOverlay.cs",
+          "ref": "src/Ysak.Yolo.Templates/YoloProjectTemplate.cs",
           "symbol": "Ysak.Yolo"
         }
       ]
@@ -6587,15 +6605,39 @@
       "code": [
         {
           "lang": "csharp",
-          "ref": "src/Ysak.Yolo/YoloProjectTemplate.cs",
+          "ref": "src/Ysak.Yolo.Templates/YoloProjectTemplate.cs",
           "symbol": "Ysak.Yolo.YoloProjectTemplate"
         }
       ],
       "members": [
         {
+          "kind": "field",
+          "name": "Definitions",
+          "type": "(ProjectTaskInfo Task, string ModelSuffix)[]",
+          "visibility": "private"
+        },
+        {
           "kind": "property",
           "name": "Module",
           "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Title",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Description",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Tasks",
+          "type": "IReadOnlyList<ProjectTaskInfo>",
           "visibility": "public"
         }
       ]
@@ -7024,6 +7066,129 @@
           "name": "Types",
           "type": "Dictionary<string, string>",
           "visibility": "private"
+        }
+      ]
+    },
+    {
+      "id": "e_brandassets",
+      "name": "BrandAssets",
+      "kind": "static-class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Web",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Web/BrandAssets.cs",
+          "symbol": "Ysak.Web.BrandAssets"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "e_projectendpoints",
+      "name": "ProjectEndpoints",
+      "kind": "static-class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Web",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Web/ProjectEndpoints.cs",
+          "symbol": "Ysak.Web.ProjectEndpoints"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "e_projectpages",
+      "name": "ProjectPages",
+      "kind": "static-class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Web",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Web/ProjectPages.cs",
+          "symbol": "Ysak.Web.ProjectPages"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "e_projecttaskinfo",
+      "name": "ProjectTaskInfo",
+      "kind": "record",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Workspaces",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Workspaces/IWorkspaceService.cs",
+          "symbol": "Ysak.Workspaces.ProjectTaskInfo"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "Id",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Title",
+          "type": "string",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_workspaceprojectcreator",
+      "name": "WorkspaceProjectCreator",
+      "kind": "static-class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Workspaces",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Workspaces/WorkspaceProjectCreator.cs",
+          "symbol": "Ysak.Workspaces.WorkspaceProjectCreator"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "e_yolotemplateregistration",
+      "name": "YoloTemplateRegistration",
+      "kind": "static-class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Yolo",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Yolo.Templates/YoloProjectTemplate.cs",
+          "symbol": "Ysak.Yolo.YoloTemplateRegistration"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "e_assembly_ysak_yolo_templates",
+      "name": "Ysak.Yolo.Templates",
+      "kind": "assembly",
+      "origin": "code",
+      "status": "present",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Yolo.Templates/Ysak.Yolo.Templates.csproj",
+          "symbol": "[Ysak.Yolo.Templates]"
         }
       ]
     }

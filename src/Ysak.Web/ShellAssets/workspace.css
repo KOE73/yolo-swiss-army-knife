@@ -26,6 +26,9 @@ time {text-align:right;color:var(--lu-text-muted)}
 .recent-nav a {display:flex;align-items:center;white-space:nowrap;gap:var(--space);padding:var(--cell-y) 7px}
 .recent-nav .ti,.item .ti {color:var(--lu-text-muted)}
 .start .panel {max-width:650px;padding:var(--space)}
+.start h1 {font-size:15px;margin:var(--space)}
+.project-warning {display:inline-block;margin-inline-start:var(--space);color:var(--lu-warning)}
+.start textarea {min-width:0;resize:vertical}
 .start form {display:grid;grid-template-columns:10em minmax(0,1fr);gap:var(--space);align-items:center}
 .start input {width:100%;min-width:0}.actions,.hint {grid-column:2}.actions {min-height:24px}
 .actions details,.error {color:var(--lu-danger)}
@@ -42,3 +45,7 @@ iframe {width:100%;height:100%;border:0}
 .detail dd {margin:0;overflow-wrap:anywhere}.detail dt {font-weight:600}
 .model-history {overflow:auto;padding:var(--space)}
 @media(max-width:510px){.start form{grid-template-columns:1fr}.actions,.hint{grid-column:1}.launch .workspace-columns{--workspace-columns:minmax(200px,1fr) max-content}}
+.project-classes fieldset {margin:0;padding:var(--cell-y) 7px;min-width:0;border:1px solid var(--lu-input-border)}
+.project-classes label {display:grid;grid-template-columns:16px minmax(3ch,max-content) 1fr;align-items:center;gap:var(--space);overflow-wrap:anywhere}
+.start .project-classes input {width:14px;height:14px;margin:0}
+.project-classes code {text-align:right}

@@ -112,12 +112,11 @@ public sealed class WorkspaceService : IWorkspaceService
         file = SolutionFile(file);
         ArgumentException.ThrowIfNullOrWhiteSpace(task);
         ArgumentException.ThrowIfNullOrWhiteSpace(module);
-        ArgumentException.ThrowIfNullOrWhiteSpace(name);
-        if (name is "." or ".." || name.IndexOfAny(Path.GetInvalidFileNameChars()) >= 0
-            || name.Contains('/') || name.Contains('\\') || name.TrimEnd(' ', '.') != name)
-            throw new ArgumentException("Project name must be a single valid file name.", nameof(name));
+        ValidateName(name, nameof(name));
         if (!templates.TryGetValue(module, out var template))
             throw new ArgumentException($"No project template registered for module '{module}'.", nameof(module));
+        if (!template.Tasks.Any(option => option.Id == task))
+            throw new ArgumentException($"Unsupported task '{task}' for template '{module}'.", nameof(task));
         return WithLock(file, () =>
         {
             string parent = Path.GetDirectoryName(file)!;

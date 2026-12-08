@@ -1,6 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
+    <ApplicationIcon>../../assets/branding/ysak.ico</ApplicationIcon>
     <TargetFramework>net11.0</TargetFramework>
     <Nullable>enable</Nullable>
     <ApplicationManifest>app.manifest</ApplicationManifest>
@@ -9,7 +10,8 @@
 
   <ItemGroup>
     <Folder Include="Models\" />
-    <AvaloniaResource Include="Assets\**" />
+    <AvaloniaResource Include="../../assets/branding/ysak.ico" Link="Assets/ysak.ico" />
+    <AvaloniaResource Include="../../assets/branding/ysak-32.png" Link="Assets/ysak-32.png" />
   </ItemGroup>
 
   <ItemGroup>

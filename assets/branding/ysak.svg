@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-labelledby="title">
+  <title id="title">YSAK</title>
+  <!-- The two implements and the angled grip form the letter Y when open. -->
+  <path fill="#20404C" d="M34 24 45 10q4-5 9-6l6-1-2 9 4-1-1 7q-1 4-5 7L40 36l-10-5Z"/>
+  <path fill="#62D5C3" d="m36 26 12-14q3-4 7-5l-2 11 5-2q-1 4-4 6L39 32Z"/>
+  <path fill="#20404C" d="m4 4 10 2q8 2 14 8l13 15-9 11-17-15Q7 17 4 7Z"/>
+  <path fill="#F7F7E8" d="m9 9 5 1q7 2 11 7l12 13-5 6-14-13Q12 16 9 9Z"/>
+  <path fill="#B8CFCD" d="m12 14 22 19-2 3-14-13q-4-4-6-9Z"/>
+  <path fill="#20404C" d="M25 27a12 12 0 0 1 19 15L28 59A12.5 12.5 0 0 1 9 43Z"/>
+  <path fill="#FF6548" d="M28 30a8 8 0 0 1 13 10L25 56a8.5 8.5 0 0 1-13-10Z"/>
+  <path fill="#CE3F36" d="M41 38q0 2-2 4L25 56a8.5 8.5 0 0 1-13 0q5 3 11-2Z"/>
+  <circle cx="33.5" cy="34.5" r="4.5" fill="#20404C"/>
+  <circle cx="33.5" cy="34.5" r="2.1" fill="#F7F7E8"/>
+</svg>

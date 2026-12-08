@@ -2,6 +2,7 @@ using System.Net;
 using System.Collections.Concurrent;
 using Ysak.Jobs;
 using Ysak.Reporting;
+using Ysak.Yolo;
 
 using Ysak.Workspaces;
 
@@ -10,7 +11,7 @@ namespace Ysak.Web;
 public static class SolutionWebHost
 {
     public const string DesktopAgentToken = "YsakDesktop/1";
-    private static bool HasNativeDialogs(HttpRequest request) =>
+    internal static bool HasNativeDialogs(HttpRequest request) =>
         request.Headers.UserAgent.ToString().Split(' ').Contains(DesktopAgentToken, StringComparer.Ordinal);
 
     public static WebApplication Create(string[] args, string defaultUrl = "http://127.0.0.1:54832")
@@ -32,6 +33,7 @@ public static class SolutionWebHost
         builder.WebHost.UseKestrelCore().ConfigureKestrel(options => options.Listen(address, uri.Port));
         builder.Services.AddRoutingCore();
         builder.Services.AddSingleton<IJobQueue, JobQueue>();
+        builder.Services.AddYoloProjectTemplates();
         builder.Services.AddSingleton<IWorkspaceService, WorkspaceService>();
         var userData = arguments["user-data-dir"] ?? Path.Combine(
             Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "YSAK");
@@ -50,7 +52,21 @@ public static class SolutionWebHost
                 return;
             }
             context.Response.Headers.CacheControl = "no-store";
-            context.Response.Headers.ContentSecurityPolicy = "default-src 'none'; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; frame-src 'self'; frame-ancestors 'self'; base-uri 'none'; form-action 'self'";
+            context.Response.Headers.ContentSecurityPolicy = "default-src 'none'; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; img-src 'self'; frame-src 'self'; frame-ancestors 'self'; base-uri 'none'; form-action 'self'";
+            if (HttpMethods.IsPost(context.Request.Method))
+            {
+                var request = context.Request;
+                if (!string.Equals(request.Headers.Origin, $"{request.Scheme}://{request.Host}", StringComparison.OrdinalIgnoreCase))
+                {
+                    context.Response.StatusCode = StatusCodes.Status403Forbidden;
+                    return;
+                }
+                if (!request.HasFormContentType)
+                {
+                    context.Response.StatusCode = StatusCodes.Status415UnsupportedMediaType;
+                    return;
+                }
+            }
             await next();
         });
         if (initialSolution != null) Remember(initialSolution);
@@ -58,15 +74,13 @@ public static class SolutionWebHost
             Html(StartPage.Render(recent.List(), HasNativeDialogs(request))));
         app.MapGet("/ui/shell/{name}", (string name) => WebShell.Asset(name));
         app.MapGet("/ui/recent.js", () => Results.Text(StartPage.SearchScript, "text/javascript; charset=utf-8"));
-        app.MapGet("/solutions/new", (HttpRequest request) => Html(SolutionPage.Render(HasNativeDialogs(request), action: "create")));
+        app.MapGet("/favicon.ico", BrandAssets.Favicon);
+        ProjectEndpoints.Map(app, CurrentSolution, SelectSolution);
         app.MapGet("/solutions/open", (HttpRequest request) => Html(SolutionPage.Render(HasNativeDialogs(request), action: "open")));
         app.MapPost("/solutions/{action}", async (string action, HttpContext context, IWorkspaceService workspaces) =>
         {
             var request = context.Request;
             if (action is not ("open" or "create")) return Results.NotFound();
-            if (!string.Equals(request.Headers.Origin, $"{request.Scheme}://{request.Host}", StringComparison.OrdinalIgnoreCase))
-                return Results.StatusCode(StatusCodes.Status403Forbidden);
-            if (!request.HasFormContentType) return Results.StatusCode(StatusCodes.Status415UnsupportedMediaType);
             var form = await request.ReadFormAsync();
             string name = form["name"].ToString().Trim(), folder = form["folder"].ToString().Trim();
             string path = form["file"].ToString().Trim().Trim('"');
@@ -80,10 +94,7 @@ public static class SolutionWebHost
                     if (!Path.IsPathFullyQualified(path)) throw new ArgumentException("Укажите полный путь к файлу .yaskx.");
                     snapshot = workspaces.InspectSolution(path);
                 }
-                if (!Guid.TryParse(request.Cookies[cookieName], out var id) || !selections.ContainsKey(id)) id = Guid.NewGuid();
-                selections[id] = snapshot.File;
-                Remember(snapshot.File);
-                context.Response.Cookies.Append(cookieName, id.ToString(), new CookieOptions { HttpOnly = true, SameSite = SameSiteMode.Strict, Path = "/" });
+                SelectSolution(context, snapshot.File);
                 return Results.LocalRedirect("/");
             }
             catch (Exception ex) when (ex is IOException or InvalidDataException or ArgumentException or UnauthorizedAccessException
@@ -112,11 +123,22 @@ public static class SolutionWebHost
 
         static IResult Html(string content) => Results.Content(content, "text/html; charset=utf-8");
 
-        IResult Selected(HttpContext context, Func<string, IResult> show)
+        void SelectSolution(HttpContext context, string file)
+        {
+            if (!Guid.TryParse(context.Request.Cookies[cookieName], out var id) || !selections.ContainsKey(id)) id = Guid.NewGuid();
+            selections[id] = file;
+            Remember(file);
+            context.Response.Cookies.Append(cookieName, id.ToString(), new CookieOptions { HttpOnly = true, SameSite = SameSiteMode.Strict, Path = "/" });
+        }
+
+        IResult Selected(HttpContext context, Func<string, IResult> show) =>
+            CurrentSolution(context) is { } file ? show(file) : Results.LocalRedirect("/solutions");
+
+        string? CurrentSolution(HttpContext context)
         {
             var solution = Guid.TryParse(context.Request.Cookies[cookieName], out var id) && selections.TryGetValue(id, out var value)
                 ? value : initialSolution;
-            return solution != null && File.Exists(solution) ? show(solution) : Results.LocalRedirect("/solutions");
+            return solution != null && File.Exists(solution) ? solution : null;
         }
     }
 }

@@ -31,7 +31,7 @@ internal static class SolutionPage
             <label for="name">Имя решения</label><input id="name" name="name" required placeholder="Мешки" value="{{WebUtility.HtmlEncode(name)}}">
             <label for="folder">Родительская папка</label><div class="path-field"><input id="folder" name="folder" required value="{{WebUtility.HtmlEncode(folder)}}">{{folderPicker}}</div>
             <span class="hint">В этой папке появится подпапка с именем решения и файлом .yaskx.</span>
-            <div class="actions"><button type="submit">Создать решение</button>{{ErrorFor("create")}}</div></form></section>
+            <div class="actions"><button type="submit">Создать решение</button><a href="/solutions/new">Выбрать другой шаблон</a>{{ErrorFor("create")}}</div></form></section>
             """ : $$"""
             <section class="panel"><h2>Существующее решение</h2><form method="post" action="/solutions/open">
             {{fileControls}}{{ErrorFor("open")}}</form></section>
