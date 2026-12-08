@@ -1,0 +1,13 @@
+.model-history { color:var(--lu-text); font:14px/1.35 "Segoe UI",system-ui,sans-serif; }
+.model-history h1,.model-history h2 { font-size:15px; margin:0 0 var(--space,6px); }
+.model-history svg { display:block; }
+.model-history section { overflow:auto; max-height:74vh; border:1px solid var(--lu-border); background:var(--lu-surface); }
+.model-history rect { fill:var(--lu-surface-alt); stroke:var(--lu-text-muted); }
+.model-history a:hover rect,.model-history a:focus rect { stroke:var(--lu-primary); stroke-width:3; }
+.model-history text { fill:var(--lu-text); font:14px "Segoe UI",system-ui,sans-serif; }
+.model-history .small { font-size:12px; }
+.model-history dd { overflow-wrap:anywhere; }
+.model-history path.edge { stroke:var(--lu-text-muted); fill:none; stroke-width:2; }
+.model-history marker path { fill:var(--lu-text-muted); }
+
+body.report { margin:8px; background:var(--lu-bg-canvas); color:var(--lu-text); }

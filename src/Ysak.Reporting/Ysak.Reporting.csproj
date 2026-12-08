@@ -5,6 +5,7 @@
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
   <ItemGroup>
+    <EmbeddedResource Include="Styles/*.css" LogicalName="Ysak.Report.%(Filename)%(Extension)" />
     <ProjectReference Include="../Ysak.Jobs/Ysak.Jobs.csproj" />
   </ItemGroup>
 </Project>

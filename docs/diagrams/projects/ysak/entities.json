@@ -5978,14 +5978,7 @@
           "symbol": "Ysak.Web.QueuePages"
         }
       ],
-      "members": [
-        {
-          "kind": "field",
-          "name": "Style",
-          "type": "string",
-          "visibility": "internal"
-        }
-      ]
+      "members": []
     },
     {
       "id": "e_namespace_ysak_worker",
@@ -6896,36 +6889,6 @@
       "members": [
         {
           "kind": "field",
-          "name": "Css",
-          "type": "string",
-          "visibility": "private"
-        },
-        {
-          "kind": "field",
-          "name": "FileIcon",
-          "type": "string",
-          "visibility": "private"
-        },
-        {
-          "kind": "field",
-          "name": "NewIcon",
-          "type": "string",
-          "visibility": "private"
-        },
-        {
-          "kind": "field",
-          "name": "OpenIcon",
-          "type": "string",
-          "visibility": "private"
-        },
-        {
-          "kind": "field",
-          "name": "SearchIcon",
-          "type": "string",
-          "visibility": "private"
-        },
-        {
-          "kind": "field",
           "name": "SearchScript",
           "type": "string",
           "visibility": "public"
@@ -7005,6 +6968,64 @@
         }
       ],
       "members": []
+    },
+    {
+      "id": "e_reportstyles",
+      "name": "ReportStyles",
+      "kind": "static-class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Reporting",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Reporting/ReportStyles.cs",
+          "symbol": "Ysak.Reporting.ReportStyles"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "Palette",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Graph",
+          "type": "string",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_webshell",
+      "name": "WebShell",
+      "kind": "static-class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Web",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Web/WebShell.cs",
+          "symbol": "Ysak.Web.WebShell"
+        }
+      ],
+      "members": [
+        {
+          "kind": "field",
+          "name": "AssetPrefix",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "Types",
+          "type": "Dictionary<string, string>",
+          "visibility": "private"
+        }
+      ]
     }
   ]
 }

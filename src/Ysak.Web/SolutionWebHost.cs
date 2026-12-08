@@ -50,12 +50,13 @@ public static class SolutionWebHost
                 return;
             }
             context.Response.Headers.CacheControl = "no-store";
-            context.Response.Headers.ContentSecurityPolicy = "default-src 'none'; style-src 'unsafe-inline'; script-src 'self'; frame-src 'self'; frame-ancestors 'self'; base-uri 'none'; form-action 'self'";
+            context.Response.Headers.ContentSecurityPolicy = "default-src 'none'; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; frame-src 'self'; frame-ancestors 'self'; base-uri 'none'; form-action 'self'";
             await next();
         });
         if (initialSolution != null) Remember(initialSolution);
         app.MapGet("/solutions", (HttpRequest request, IRecentSolutions recent) =>
             Html(StartPage.Render(recent.List(), HasNativeDialogs(request))));
+        app.MapGet("/ui/shell/{name}", (string name) => WebShell.Asset(name));
         app.MapGet("/ui/recent.js", () => Results.Text(StartPage.SearchScript, "text/javascript; charset=utf-8"));
         app.MapGet("/solutions/new", (HttpRequest request) => Html(SolutionPage.Render(HasNativeDialogs(request), action: "create")));
         app.MapGet("/solutions/open", (HttpRequest request) => Html(SolutionPage.Render(HasNativeDialogs(request), action: "open")));
@@ -96,8 +97,8 @@ public static class SolutionWebHost
         app.MapGet("/jobs/{id}", (HttpContext c, string id, IJobQueue queue) => Selected(c, s =>
             queue.List(JobPaths.QueueFolder(s)).FirstOrDefault(job => job.Id == id) is { } job
                 ? Html(QueuePages.Detail(s, job)) : Results.NotFound()));
-        app.MapGet("/history", (HttpContext c, ModelHistory history) => Selected(c, s => Html(history.Render(s, webNavigation: true))));
-        app.MapGet("/history/graph", (HttpContext c, ModelHistory history) => Selected(c, s => Html(history.Render(s))));
+        app.MapGet("/history", (HttpContext c, ModelHistory history) => Selected(c, s => Html(WebShell.Begin("История моделей", s) + history.RenderContent(s) + "</body></html>")));
+        app.MapGet("/history/graph", (HttpContext c, ModelHistory history) => Selected(c, s => Html(WebShell.Begin("История моделей", embedded: true) + history.RenderContent(s) + "</body></html>")));
         return app;
 
         void Remember(string solutionFile)

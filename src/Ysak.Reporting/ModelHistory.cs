@@ -11,6 +11,16 @@ public sealed class ModelHistory(IJobQueue queue)
 
     public string Render(string solutionFile, bool webNavigation = false)
     {
+        string navigation = webNavigation ? "<nav><a href='/jobs'>Очередь</a> · <a href='/history'>История моделей</a></nav>" : "";
+        return $"""
+            <!doctype html><html lang="ru" data-theme="cream"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+            <title>YSAK · История моделей</title><style>{ReportStyles.Palette}{ReportStyles.Graph}</style>
+            <body class="report">{navigation}{RenderContent(solutionFile)}</body></html>
+            """;
+    }
+
+    public string RenderContent(string solutionFile)
+    {
         var folder = JobPaths.QueueFolder(solutionFile);
         var jobs = queue.List(folder).Where(j => j.Status == "completed" && j.Result != null)
             .OrderBy(j => j.FinishedAt).ToArray();
@@ -42,18 +52,12 @@ public sealed class ModelHistory(IJobQueue queue)
             return y;
         }
         foreach (var root in children[null]) Place(root, 0);
-        var html = new StringBuilder("""
-            <!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
-            <title>YSAK · История моделей</title>
-            <style>body{font:15px system-ui;color:#202b36;margin:1.5rem}h1{font-size:1.5rem}svg{display:block}section{overflow:auto;max-height:74vh;border:1px solid #ccd6dc}rect{fill:#f7fafb;stroke:#647d8f}a:hover rect,a:focus rect{stroke:#07657b;stroke-width:3}text{fill:#203241;font:14px system-ui}.small{font-size:12px}details{margin:0.75rem 0}dd{overflow-wrap:anywhere}path.edge{stroke:#688393;fill:none;stroke-width:2}</style>
-            <h1>История моделей</h1>
-            """);
-        if (webNavigation) html.Append("<nav><a href='/jobs'>Очередь</a> · <a href='/history' aria-current='page'>История моделей</a></nav>");
+        var html = new StringBuilder("<main class='model-history'><h1>История моделей</h1>");
         if (nodes.Count == 0) html.Append("<p>В очереди решения пока нет завершённых запусков с результатом.</p>");
         else
         {
             int width = locations.Values.Max(point => point.X) + 270;
-            html.Append($"<section><svg xmlns='http://www.w3.org/2000/svg' width='{width}' height='{112 * row + 16}' role='img' aria-label='Происхождение моделей'><defs><marker id='arrow' markerWidth='8' markerHeight='8' refX='7' refY='4' orient='auto'><path fill='#688393' d='M0 0 L8 4 L0 8Z'/></marker></defs>");
+            html.Append($"<section><svg xmlns='http://www.w3.org/2000/svg' width='{width}' height='{112 * row + 16}' role='img' aria-label='Происхождение моделей'><defs><marker id='arrow' markerWidth='8' markerHeight='8' refX='7' refY='4' orient='auto'><path d='M0 0 L8 4 L0 8Z'/></marker></defs>");
             foreach (var node in nodes.Values.Where(n => n.Parent != null))
             {
                 var (x, y) = locations[node.Key]; var (px, py) = locations[node.Parent!];
@@ -80,7 +84,7 @@ public sealed class ModelHistory(IJobQueue queue)
                 html.Append($"<dt>{E(name)}</dt><dd>{value.ToString("G6", CultureInfo.InvariantCulture)}</dd>");
             html.Append("</dl></article>");
         }
-        return html.Append("</html>").ToString();
+        return html.Append("</main>").ToString();
     }
 
     public string WriteReport(string solutionFile)

@@ -12218,6 +12218,66 @@
           "symbol": "[Ysak.Workspaces]"
         }
       ]
+    },
+    {
+      "id": "r_namespace_ysak_reporting_reportstyles_contains",
+      "from": "e_namespace_ysak_reporting",
+      "to": "e_reportstyles",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Reporting/ModelHistory.cs",
+          "symbol": "Ysak.Reporting"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_ysak_web_webshell_contains",
+      "from": "e_namespace_ysak_web",
+      "to": "e_webshell",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Web/QueuePages.cs",
+          "symbol": "Ysak.Web"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_ysak_reporting_reportstyles_contains",
+      "from": "e_assembly_ysak_reporting",
+      "to": "e_reportstyles",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Reporting/Ysak.Reporting.csproj",
+          "symbol": "[Ysak.Reporting]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_ysak_web_webshell_contains",
+      "from": "e_assembly_ysak_web",
+      "to": "e_webshell",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Web/Ysak.Web.csproj",
+          "symbol": "[Ysak.Web]"
+        }
+      ]
     }
   ]
 }
