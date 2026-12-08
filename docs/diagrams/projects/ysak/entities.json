@@ -2215,18 +2215,6 @@
         },
         {
           "kind": "field",
-          "name": "addProfileCommand",
-          "type": "RelayCommand?",
-          "visibility": "private"
-        },
-        {
-          "kind": "property",
-          "name": "AddProfileCommand",
-          "type": "IRelayCommand",
-          "visibility": "public"
-        },
-        {
-          "kind": "field",
           "name": "deleteProfileCommand",
           "type": "RelayCommand?",
           "visibility": "private"
@@ -2234,6 +2222,18 @@
         {
           "kind": "property",
           "name": "DeleteProfileCommand",
+          "type": "IRelayCommand",
+          "visibility": "public"
+        },
+        {
+          "kind": "field",
+          "name": "addProfileCommand",
+          "type": "RelayCommand?",
+          "visibility": "private"
+        },
+        {
+          "kind": "property",
+          "name": "AddProfileCommand",
           "type": "IRelayCommand",
           "visibility": "public"
         },
@@ -3289,6 +3289,18 @@
           "visibility": "public"
         },
         {
+          "kind": "field",
+          "name": "openRecentProjectCommand",
+          "type": "RelayCommand<string>?",
+          "visibility": "private"
+        },
+        {
+          "kind": "property",
+          "name": "OpenRecentProjectCommand",
+          "type": "IRelayCommand<string>",
+          "visibility": "public"
+        },
+        {
           "kind": "property",
           "name": "IsProjectOpen",
           "type": "bool",
@@ -3316,18 +3328,6 @@
           "kind": "property",
           "name": "SelectedTabIndex",
           "type": "int",
-          "visibility": "public"
-        },
-        {
-          "kind": "field",
-          "name": "openRecentProjectCommand",
-          "type": "RelayCommand<string>?",
-          "visibility": "private"
-        },
-        {
-          "kind": "property",
-          "name": "OpenRecentProjectCommand",
-          "type": "IRelayCommand<string>",
           "visibility": "public"
         }
       ]
@@ -4182,6 +4182,2582 @@
           "lang": "csharp",
           "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
           "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "e_namespace_ysak_application",
+      "name": "Application",
+      "kind": "namespace",
+      "origin": "code",
+      "status": "present",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Application/DatasetWorkflow.cs",
+          "symbol": "Ysak.Application"
+        }
+      ]
+    },
+    {
+      "id": "e_datasetbuildreport",
+      "name": "DatasetBuildReport",
+      "kind": "record",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Application",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Application/DatasetWorkflow.cs",
+          "symbol": "Ysak.Application.DatasetBuildReport"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "Version",
+          "type": "DatasetVersion",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Warnings",
+          "type": "string[]",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_datasetworkflow",
+      "name": "DatasetWorkflow",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Application",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Application/DatasetWorkflow.cs",
+          "symbol": "Ysak.Application.DatasetWorkflow"
+        }
+      ],
+      "members": [
+        {
+          "kind": "field",
+          "name": "Paths",
+          "type": "StringComparer",
+          "visibility": "private"
+        }
+      ]
+    },
+    {
+      "id": "e_jobworkflow",
+      "name": "JobWorkflow",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Application",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Application/JobWorkflow.cs",
+          "symbol": "Ysak.Application.JobWorkflow"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "e_materialcandidate",
+      "name": "MaterialCandidate",
+      "kind": "record",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Application",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Application/DatasetWorkflow.cs",
+          "symbol": "Ysak.Application.MaterialCandidate"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "Source",
+          "type": "MaterialFolder",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Match",
+          "type": "MaterialMatch",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_namespace_ysak_datasets",
+      "name": "Datasets",
+      "kind": "namespace",
+      "origin": "code",
+      "status": "present",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Datasets/DatasetBuilder.cs",
+          "symbol": "Ysak.Datasets"
+        }
+      ]
+    },
+    {
+      "id": "e_datasetbuilder",
+      "name": "DatasetBuilder",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Datasets",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Datasets/DatasetBuilder.cs",
+          "symbol": "Ysak.Datasets.DatasetBuilder"
+        }
+      ],
+      "members": [
+        {
+          "kind": "field",
+          "name": "Json",
+          "type": "JsonSerializerOptions",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "providers",
+          "type": "Dictionary<string, IDatasetFormat>",
+          "visibility": "private"
+        }
+      ]
+    },
+    {
+      "id": "e_datasetcatalog",
+      "name": "DatasetCatalog",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Datasets",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Datasets/DatasetCatalog.cs",
+          "symbol": "Ysak.Datasets.DatasetCatalog"
+        }
+      ],
+      "members": [
+        {
+          "kind": "field",
+          "name": "Json",
+          "type": "JsonSerializerOptions",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "providers",
+          "type": "Dictionary<string, IDatasetFormat>",
+          "visibility": "private"
+        }
+      ]
+    },
+    {
+      "id": "e_datasetinput",
+      "name": "DatasetInput",
+      "kind": "record",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Datasets",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Datasets/DatasetContracts.cs",
+          "symbol": "Ysak.Datasets.DatasetInput"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "ImagePath",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "LabelPath",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Group",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "SourceClasses",
+          "type": "Dictionary<int, string>",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_datasetitem",
+      "name": "DatasetItem",
+      "kind": "record",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Datasets",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Datasets/DatasetContracts.cs",
+          "symbol": "Ysak.Datasets.DatasetItem"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "ImagePath",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "LabelPath",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Group",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Split",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ImageHash",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "LabelHash",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "OriginalLabelHash",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Extension",
+          "type": "string",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_datasetmanifest",
+      "name": "DatasetManifest",
+      "kind": "record",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Datasets",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Datasets/DatasetContracts.cs",
+          "symbol": "Ysak.Datasets.DatasetManifest"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "Schema",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Module",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Task",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Classes",
+          "type": "Dictionary<int, string>",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ClassMap",
+          "type": "Dictionary<int, int>",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Seed",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "TrainPercent",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ValPercent",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "TestPercent",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "KeypointShape",
+          "type": "int[]?",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "BaseVersion",
+          "type": "string?",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Items",
+          "type": "List<DatasetItem>",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ConfigurationHash",
+          "type": "string",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_datasetmode",
+      "name": "DatasetMode",
+      "kind": "enum",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Datasets",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Datasets/DatasetContracts.cs",
+          "symbol": "Ysak.Datasets.DatasetMode"
+        }
+      ],
+      "members": [
+        {
+          "kind": "value",
+          "name": "Replace",
+          "type": "0"
+        },
+        {
+          "kind": "value",
+          "name": "Add",
+          "type": "1"
+        }
+      ]
+    },
+    {
+      "id": "e_datasetrequest",
+      "name": "DatasetRequest",
+      "kind": "record",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Datasets",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Datasets/DatasetContracts.cs",
+          "symbol": "Ysak.Datasets.DatasetRequest"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "ProjectFolder",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Task",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Module",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Classes",
+          "type": "Dictionary<int, string>",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Inputs",
+          "type": "IReadOnlyList<DatasetInput>",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Count",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Seed",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "TrainPercent",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ValPercent",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "TestPercent",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Mode",
+          "type": "DatasetMode",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "BaseVersion",
+          "type": "string?",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "KeypointShape",
+          "type": "int[]?",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_datasetversion",
+      "name": "DatasetVersion",
+      "kind": "record",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Datasets",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Datasets/DatasetContracts.cs",
+          "symbol": "Ysak.Datasets.DatasetVersion"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "Id",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Folder",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ManifestPath",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "DataFile",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Count",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ClassMap",
+          "type": "Dictionary<int, int>",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_idatasetbuilder",
+      "name": "IDatasetBuilder",
+      "kind": "interface",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Datasets",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Datasets/DatasetContracts.cs",
+          "symbol": "Ysak.Datasets.IDatasetBuilder"
+        }
+      ],
+      "members": [
+        {
+          "kind": "method",
+          "name": "Build",
+          "type": "DatasetVersion Build(DatasetRequest request, CancellationToken cancellationToken)",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_idatasetcatalog",
+      "name": "IDatasetCatalog",
+      "kind": "interface",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Datasets",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Datasets/DatasetContracts.cs",
+          "symbol": "Ysak.Datasets.IDatasetCatalog"
+        }
+      ],
+      "members": [
+        {
+          "kind": "method",
+          "name": "Get",
+          "type": "DatasetVersion Get(string projectFolder, string task, string id)",
+          "visibility": "public"
+        },
+        {
+          "kind": "method",
+          "name": "List",
+          "type": "DatasetVersion[] List(string projectFolder, string task)",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_idatasetformat",
+      "name": "IDatasetFormat",
+      "kind": "interface",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Datasets",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Datasets/DatasetContracts.cs",
+          "symbol": "Ysak.Datasets.IDatasetFormat"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "ModuleId",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "method",
+          "name": "CreateLayout",
+          "type": "IDatasetLayout CreateLayout(DatasetRequest request)",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_idatasetlayout",
+      "name": "IDatasetLayout",
+      "kind": "interface",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Datasets",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Datasets/DatasetContracts.cs",
+          "symbol": "Ysak.Datasets.IDatasetLayout"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "ClassMap",
+          "type": "Dictionary<int, int>",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ConfigurationFile",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "method",
+          "name": "ConvertLabel",
+          "type": "void ConvertLabel(DatasetInput input, Stream original, Stream destination)",
+          "visibility": "public"
+        },
+        {
+          "kind": "method",
+          "name": "PathsFor",
+          "type": "(string Image, string Label) PathsFor(DatasetItem item)",
+          "visibility": "public"
+        },
+        {
+          "kind": "method",
+          "name": "WriteConfiguration",
+          "type": "void WriteConfiguration(string directory, DatasetManifest manifest)",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_objectstore",
+      "name": "ObjectStore",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Datasets",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Datasets/ObjectStore.cs",
+          "symbol": "Ysak.Datasets.ObjectStore"
+        }
+      ],
+      "members": [
+        {
+          "kind": "field",
+          "name": "linkShards",
+          "type": "Dictionary<string, int>",
+          "visibility": "private"
+        }
+      ]
+    },
+    {
+      "id": "e_namespace_ysak_jobs",
+      "name": "Jobs",
+      "kind": "namespace",
+      "origin": "code",
+      "status": "present",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Jobs/IJobQueue.cs",
+          "symbol": "Ysak.Jobs"
+        }
+      ]
+    },
+    {
+      "id": "e_ijobexecutor",
+      "name": "IJobExecutor",
+      "kind": "interface",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Jobs",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Jobs/IJobQueue.cs",
+          "symbol": "Ysak.Jobs.IJobExecutor"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "Module",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "method",
+          "name": "ExecuteAsync",
+          "type": "Task<JobResult> ExecuteAsync(JobRequest request, string runFolder, CancellationToken cancellationToken)",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_ijobqueue",
+      "name": "IJobQueue",
+      "kind": "interface",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Jobs",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Jobs/IJobQueue.cs",
+          "symbol": "Ysak.Jobs.IJobQueue"
+        }
+      ],
+      "members": [
+        {
+          "kind": "method",
+          "name": "Enqueue",
+          "type": "JobInfo Enqueue(string folder, JobRequest request)",
+          "visibility": "public"
+        },
+        {
+          "kind": "method",
+          "name": "List",
+          "type": "JobInfo[] List(string folder)",
+          "visibility": "public"
+        },
+        {
+          "kind": "method",
+          "name": "RunPendingAsync",
+          "type": "Task<JobInfo[]> RunPendingAsync(string folder, CancellationToken cancellationToken)",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_iparameterprofiles",
+      "name": "IParameterProfiles",
+      "kind": "interface",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Jobs",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Jobs/ParameterProfiles.cs",
+          "symbol": "Ysak.Jobs.IParameterProfiles"
+        }
+      ],
+      "members": [
+        {
+          "kind": "method",
+          "name": "Save",
+          "type": "ParameterProfile Save(string projectFile, string name, Dictionary<string, string> parameters)",
+          "visibility": "public"
+        },
+        {
+          "kind": "method",
+          "name": "Get",
+          "type": "ParameterProfile Get(string projectFile, string version)",
+          "visibility": "public"
+        },
+        {
+          "kind": "method",
+          "name": "List",
+          "type": "ParameterProfile[] List(string projectFile)",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_jobinfo",
+      "name": "JobInfo",
+      "kind": "record",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Jobs",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Jobs/IJobQueue.cs",
+          "symbol": "Ysak.Jobs.JobInfo"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "Id",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Request",
+          "type": "JobRequest",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Status",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "QueuedAt",
+          "type": "DateTimeOffset",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "StartedAt",
+          "type": "DateTimeOffset?",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "FinishedAt",
+          "type": "DateTimeOffset?",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Result",
+          "type": "JobResult?",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Error",
+          "type": "string?",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ManifestSha256",
+          "type": "string?",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "WeightsSha256",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ArtifactSha256",
+          "type": "string?",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_jobpaths",
+      "name": "JobPaths",
+      "kind": "static-class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Jobs",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Jobs/JobPaths.cs",
+          "symbol": "Ysak.Jobs.JobPaths"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "e_jobqueue",
+      "name": "JobQueue",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Jobs",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Jobs/JobQueue.cs",
+          "symbol": "Ysak.Jobs.JobQueue"
+        }
+      ],
+      "members": [
+        {
+          "kind": "field",
+          "name": "executorsByModule",
+          "type": "Dictionary<string, IJobExecutor>",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "Json",
+          "type": "JsonSerializerOptions",
+          "visibility": "private"
+        }
+      ]
+    },
+    {
+      "id": "e_jobrequest",
+      "name": "JobRequest",
+      "kind": "record",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Jobs",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Jobs/IJobQueue.cs",
+          "symbol": "Ysak.Jobs.JobRequest"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "Module",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Operation",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ProjectFile",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "DatasetManifest",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Weights",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ParentJobId",
+          "type": "string?",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Parameters",
+          "type": "Dictionary<string, string>",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "AugmentationVersion",
+          "type": "string?",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_jobresult",
+      "name": "JobResult",
+      "kind": "record",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Jobs",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Jobs/IJobQueue.cs",
+          "symbol": "Ysak.Jobs.JobResult"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "Artifact",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Metrics",
+          "type": "Dictionary<string, double>",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_parameterprofile",
+      "name": "ParameterProfile",
+      "kind": "record",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Jobs",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Jobs/ParameterProfiles.cs",
+          "symbol": "Ysak.Jobs.ParameterProfile"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "Id",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Name",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Parameters",
+          "type": "Dictionary<string, string>",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_parameterprofiles",
+      "name": "ParameterProfiles",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Jobs",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Jobs/ParameterProfiles.cs",
+          "symbol": "Ysak.Jobs.ParameterProfiles"
+        }
+      ],
+      "members": [
+        {
+          "kind": "field",
+          "name": "Json",
+          "type": "JsonSerializerOptions",
+          "visibility": "private"
+        }
+      ]
+    },
+    {
+      "id": "e_namespace_ysak_materials",
+      "name": "Materials",
+      "kind": "namespace",
+      "origin": "code",
+      "status": "present",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Materials/IAnnotationOverlayProvider.cs",
+          "symbol": "Ysak.Materials"
+        }
+      ]
+    },
+    {
+      "id": "e_annotationoverlay",
+      "name": "AnnotationOverlay",
+      "kind": "record",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Materials",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Materials/IAnnotationOverlayProvider.cs",
+          "symbol": "Ysak.Materials.AnnotationOverlay"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "ImagePath",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Polygons",
+          "type": "IReadOnlyList<AnnotationPolygon>",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_annotationpoint",
+      "name": "AnnotationPoint",
+      "kind": "record-struct",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Materials",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Materials/IAnnotationOverlayProvider.cs",
+          "symbol": "Ysak.Materials.AnnotationPoint"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "X",
+          "type": "double",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Y",
+          "type": "double",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_annotationpolygon",
+      "name": "AnnotationPolygon",
+      "kind": "record",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Materials",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Materials/IAnnotationOverlayProvider.cs",
+          "symbol": "Ysak.Materials.AnnotationPolygon"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "ClassId",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ClassName",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Points",
+          "type": "IReadOnlyList<AnnotationPoint>",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_iannotationoverlayprovider",
+      "name": "IAnnotationOverlayProvider",
+      "kind": "interface",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Materials",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Materials/IAnnotationOverlayProvider.cs",
+          "symbol": "Ysak.Materials.IAnnotationOverlayProvider"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "Task",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "method",
+          "name": "Read",
+          "type": "AnnotationOverlay Read(string imagePath, string labelPath, IReadOnlyDictionary<int, string> classes)",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_imaterialservice",
+      "name": "IMaterialService",
+      "kind": "interface",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Materials",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Materials/IMaterialService.cs",
+          "symbol": "Ysak.Materials.IMaterialService"
+        }
+      ],
+      "members": [
+        {
+          "kind": "method",
+          "name": "WriteDescription",
+          "type": "MaterialFolder WriteDescription(string folder, MaterialDescription description, bool overwrite)",
+          "visibility": "public"
+        },
+        {
+          "kind": "method",
+          "name": "ReadDescription",
+          "type": "MaterialFolder ReadDescription(string folder)",
+          "visibility": "public"
+        },
+        {
+          "kind": "method",
+          "name": "Discover",
+          "type": "IReadOnlyList<MaterialFolder> Discover(IEnumerable<string> roots)",
+          "visibility": "public"
+        },
+        {
+          "kind": "method",
+          "name": "CheckCompatibility",
+          "type": "MaterialMatch CheckCompatibility(MaterialFolder source, string task, IReadOnlyDictionary<int, string> projectClasses)",
+          "visibility": "public"
+        },
+        {
+          "kind": "method",
+          "name": "ReadPairs",
+          "type": "IReadOnlyList<MaterialPair> ReadPairs(string folder)",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_materialdescription",
+      "name": "MaterialDescription",
+      "kind": "record",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Materials",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Materials/IMaterialService.cs",
+          "symbol": "Ysak.Materials.MaterialDescription"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "Task",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Classes",
+          "type": "Dictionary<int, string>",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Comment",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Images",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Labels",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Attributes",
+          "type": "Dictionary<string, string>?",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "GroupByStemRegex",
+          "type": "string?",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "LabelExtension",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "RecursivePairs",
+          "type": "bool",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_materialfolder",
+      "name": "MaterialFolder",
+      "kind": "record",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Materials",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Materials/IMaterialService.cs",
+          "symbol": "Ysak.Materials.MaterialFolder"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "Folder",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Description",
+          "type": "MaterialDescription",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_materialmatch",
+      "name": "MaterialMatch",
+      "kind": "record",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Materials",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Materials/IMaterialService.cs",
+          "symbol": "Ysak.Materials.MaterialMatch"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "Compatible",
+          "type": "bool",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Warnings",
+          "type": "IReadOnlyList<string>",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Errors",
+          "type": "IReadOnlyList<string>",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "SourceToProject",
+          "type": "IReadOnlyDictionary<int, int>",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_materialpair",
+      "name": "MaterialPair",
+      "kind": "record",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Materials",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Materials/IMaterialService.cs",
+          "symbol": "Ysak.Materials.MaterialPair"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "ImagePath",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "LabelPath",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "RelativeStem",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Group",
+          "type": "string?",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_materialservice",
+      "name": "MaterialService",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Materials",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Materials/MaterialService.cs",
+          "symbol": "Ysak.Materials.MaterialService"
+        }
+      ],
+      "members": [
+        {
+          "kind": "field",
+          "name": "DescriptorFileName",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "field",
+          "name": "PathComparer",
+          "type": "StringComparer",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "ImageExtensions",
+          "type": "HashSet<string>",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "JsonOptions",
+          "type": "JsonSerializerOptions",
+          "visibility": "private"
+        }
+      ]
+    },
+    {
+      "id": "e_namespace_ysak_mcp",
+      "name": "Mcp",
+      "kind": "namespace",
+      "origin": "code",
+      "status": "present",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Mcp/AugmentationTools.cs",
+          "symbol": "Ysak.Mcp"
+        }
+      ]
+    },
+    {
+      "id": "e_augmentationtools",
+      "name": "AugmentationTools",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Mcp",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Mcp/AugmentationTools.cs",
+          "symbol": "Ysak.Mcp.AugmentationTools"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "e_datasettools",
+      "name": "DatasetTools",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Mcp",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Mcp/DatasetTools.cs",
+          "symbol": "Ysak.Mcp.DatasetTools"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "e_historytools",
+      "name": "HistoryTools",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Mcp",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Mcp/HistoryTools.cs",
+          "symbol": "Ysak.Mcp.HistoryTools"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "e_jobtools",
+      "name": "JobTools",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Mcp",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Mcp/JobTools.cs",
+          "symbol": "Ysak.Mcp.JobTools"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "e_materialtools",
+      "name": "MaterialTools",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Mcp",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Mcp/MaterialTools.cs",
+          "symbol": "Ysak.Mcp.MaterialTools"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "e_previewtools",
+      "name": "PreviewTools",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Mcp",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Mcp/PreviewTools.cs",
+          "symbol": "Ysak.Mcp.PreviewTools"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "e_workertools",
+      "name": "WorkerTools",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Mcp",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Mcp/WorkerTools.cs",
+          "symbol": "Ysak.Mcp.WorkerTools"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "e_workspacetools",
+      "name": "WorkspaceTools",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Mcp",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Mcp/WorkspaceTools.cs",
+          "symbol": "Ysak.Mcp.WorkspaceTools"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "e_namespace_ysak_preview",
+      "name": "Preview",
+      "kind": "namespace",
+      "origin": "code",
+      "status": "present",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Preview/MaterialPreview.cs",
+          "symbol": "Ysak.Preview"
+        }
+      ]
+    },
+    {
+      "id": "e_materialpreview",
+      "name": "MaterialPreview",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Preview",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Preview/MaterialPreview.cs",
+          "symbol": "Ysak.Preview.MaterialPreview"
+        }
+      ],
+      "members": [
+        {
+          "kind": "field",
+          "name": "overlays",
+          "type": "Dictionary<string, IAnnotationOverlayProvider>",
+          "visibility": "private"
+        }
+      ]
+    },
+    {
+      "id": "e_namespace_ysak_reporting",
+      "name": "Reporting",
+      "kind": "namespace",
+      "origin": "code",
+      "status": "present",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Reporting/ModelHistory.cs",
+          "symbol": "Ysak.Reporting"
+        }
+      ]
+    },
+    {
+      "id": "e_modelhistory",
+      "name": "ModelHistory",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Reporting",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Reporting/ModelHistory.cs",
+          "symbol": "Ysak.Reporting.ModelHistory"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "e_node",
+      "name": "Node",
+      "kind": "record",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Reporting",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Reporting/ModelHistory.cs",
+          "symbol": "Ysak.Reporting.ModelHistory+Node"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "Key",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Label",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Detail",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Parent",
+          "type": "string?",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Job",
+          "type": "JobInfo?",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_namespace_ysak_web",
+      "name": "Web",
+      "kind": "namespace",
+      "origin": "code",
+      "status": "present",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Web/QueuePages.cs",
+          "symbol": "Ysak.Web"
+        }
+      ]
+    },
+    {
+      "id": "e_queuepages",
+      "name": "QueuePages",
+      "kind": "static-class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Web",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Web/QueuePages.cs",
+          "symbol": "Ysak.Web.QueuePages"
+        }
+      ],
+      "members": [
+        {
+          "kind": "field",
+          "name": "Style",
+          "type": "string",
+          "visibility": "private"
+        }
+      ]
+    },
+    {
+      "id": "e_namespace_ysak_worker",
+      "name": "Worker",
+      "kind": "namespace",
+      "origin": "code",
+      "status": "present",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Worker/WorkerAssembly.cs",
+          "symbol": "Ysak.Worker"
+        }
+      ]
+    },
+    {
+      "id": "e_workerassembly",
+      "name": "WorkerAssembly",
+      "kind": "static-class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Worker",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Worker/WorkerAssembly.cs",
+          "symbol": "Ysak.Worker.WorkerAssembly"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "e_namespace_ysak_workspaces",
+      "name": "Workspaces",
+      "kind": "namespace",
+      "origin": "code",
+      "status": "present",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Workspaces/IWorkspaceService.cs",
+          "symbol": "Ysak.Workspaces"
+        }
+      ]
+    },
+    {
+      "id": "e_domaininfo",
+      "name": "DomainInfo",
+      "kind": "record",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Workspaces",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Workspaces/IWorkspaceService.cs",
+          "symbol": "Ysak.Workspaces.DomainInfo"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "Folder",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Name",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Classes",
+          "type": "Dictionary<int, string>",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_iprojecttemplate",
+      "name": "IProjectTemplate",
+      "kind": "interface",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Workspaces",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Workspaces/IWorkspaceService.cs",
+          "symbol": "Ysak.Workspaces.IProjectTemplate"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "Module",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "method",
+          "name": "CreateYaml",
+          "type": "string CreateYaml(string name, string task)",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_iworkspaceservice",
+      "name": "IWorkspaceService",
+      "kind": "interface",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Workspaces",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Workspaces/IWorkspaceService.cs",
+          "symbol": "Ysak.Workspaces.IWorkspaceService"
+        }
+      ],
+      "members": [
+        {
+          "kind": "method",
+          "name": "CreateSolution",
+          "type": "WorkspaceSnapshot CreateSolution(string file)",
+          "visibility": "public"
+        },
+        {
+          "kind": "method",
+          "name": "InspectSolution",
+          "type": "WorkspaceSnapshot InspectSolution(string file)",
+          "visibility": "public"
+        },
+        {
+          "kind": "method",
+          "name": "AddRoot",
+          "type": "WorkspaceSnapshot AddRoot(string file, string root)",
+          "visibility": "public"
+        },
+        {
+          "kind": "method",
+          "name": "CreateDomain",
+          "type": "WorkspaceSnapshot CreateDomain(string file, string folder, string name, Dictionary<int, string> classes)",
+          "visibility": "public"
+        },
+        {
+          "kind": "method",
+          "name": "CreateProject",
+          "type": "WorkspaceSnapshot CreateProject(string file, string domainFolder, string name, string task, string module, int[] classIds)",
+          "visibility": "public"
+        },
+        {
+          "kind": "method",
+          "name": "InspectProject",
+          "type": "ProjectInfo InspectProject(string file, string projectFile)",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_projectinfo",
+      "name": "ProjectInfo",
+      "kind": "record",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Workspaces",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Workspaces/IWorkspaceService.cs",
+          "symbol": "Ysak.Workspaces.ProjectInfo"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "File",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "DomainFolder",
+          "type": "string?",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Task",
+          "type": "string?",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Module",
+          "type": "string?",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ClassIds",
+          "type": "int[]",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Warnings",
+          "type": "string[]",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_workspacefiles",
+      "name": "WorkspaceFiles",
+      "kind": "static-class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Workspaces",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Workspaces/WorkspaceFiles.cs",
+          "symbol": "Ysak.Workspaces.WorkspaceFiles"
+        }
+      ],
+      "members": [
+        {
+          "kind": "field",
+          "name": "Paths",
+          "type": "StringComparer",
+          "visibility": "internal"
+        },
+        {
+          "kind": "field",
+          "name": "Json",
+          "type": "JsonSerializerOptions",
+          "visibility": "private"
+        }
+      ]
+    },
+    {
+      "id": "e_workspaceservice",
+      "name": "WorkspaceService",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Workspaces",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Workspaces/WorkspaceService.cs",
+          "symbol": "Ysak.Workspaces.WorkspaceService"
+        }
+      ],
+      "members": [
+        {
+          "kind": "field",
+          "name": "templates",
+          "type": "IReadOnlyDictionary<string, IProjectTemplate>",
+          "visibility": "private"
+        }
+      ]
+    },
+    {
+      "id": "e_projectmetadata",
+      "name": "ProjectMetadata",
+      "kind": "record",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Workspaces",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Workspaces/WorkspaceService.cs",
+          "symbol": "Ysak.Workspaces.WorkspaceService+ProjectMetadata"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "Version",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Module",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Domain",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ClassIds",
+          "type": "int[]",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_solutiondocument",
+      "name": "SolutionDocument",
+      "kind": "record",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Workspaces",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Workspaces/WorkspaceService.cs",
+          "symbol": "Ysak.Workspaces.WorkspaceService+SolutionDocument"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "Version",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "MaterialRoots",
+          "type": "string[]",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Domains",
+          "type": "DomainInfo[]",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_workspacesnapshot",
+      "name": "WorkspaceSnapshot",
+      "kind": "record",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Workspaces",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Workspaces/IWorkspaceService.cs",
+          "symbol": "Ysak.Workspaces.WorkspaceSnapshot"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "File",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Roots",
+          "type": "string[]",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Domains",
+          "type": "DomainInfo[]",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Projects",
+          "type": "ProjectInfo[]",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "NestedSolutions",
+          "type": "string[]",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_namespace_ysak_yolo",
+      "name": "Yolo",
+      "kind": "namespace",
+      "origin": "code",
+      "status": "present",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Yolo/YoloAnnotationOverlay.cs",
+          "symbol": "Ysak.Yolo"
+        }
+      ]
+    },
+    {
+      "id": "e_iyoloprocessrunner",
+      "name": "IYoloProcessRunner",
+      "kind": "interface",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Yolo",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Yolo/YoloProcessRunner.cs",
+          "symbol": "Ysak.Yolo.IYoloProcessRunner"
+        }
+      ],
+      "members": [
+        {
+          "kind": "method",
+          "name": "RunAsync",
+          "type": "Task RunAsync(IReadOnlyList<string> arguments, string workingDirectory, CancellationToken cancellationToken)",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_yoloannotationreader",
+      "name": "YoloAnnotationReader",
+      "kind": "static-class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Yolo",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Yolo/YoloAnnotationOverlay.cs",
+          "symbol": "Ysak.Yolo.YoloAnnotationReader"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "e_yolodatasetformat",
+      "name": "YoloDatasetFormat",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Yolo",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Yolo/YoloDatasetFormat.cs",
+          "symbol": "Ysak.Yolo.YoloDatasetFormat"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "ModuleId",
+          "type": "string",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_layout",
+      "name": "Layout",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Yolo",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Yolo/YoloDatasetFormat.cs",
+          "symbol": "Ysak.Yolo.YoloDatasetFormat+Layout"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "ClassMap",
+          "type": "Dictionary<int, int>",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ConfigurationFile",
+          "type": "string",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_yolodetectoverlayprovider",
+      "name": "YoloDetectOverlayProvider",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Yolo",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Yolo/YoloAnnotationOverlay.cs",
+          "symbol": "Ysak.Yolo.YoloDetectOverlayProvider"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "Task",
+          "type": "string",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_yolojobexecutor",
+      "name": "YoloJobExecutor",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Yolo",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Yolo/YoloJobExecutor.cs",
+          "symbol": "Ysak.Yolo.YoloJobExecutor"
+        }
+      ],
+      "members": [
+        {
+          "kind": "field",
+          "name": "TrainOptions",
+          "type": "HashSet<string>",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "ExportOptions",
+          "type": "HashSet<string>",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "Json",
+          "type": "JsonSerializerOptions",
+          "visibility": "private"
+        },
+        {
+          "kind": "property",
+          "name": "Module",
+          "type": "string",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_yoloobboverlayprovider",
+      "name": "YoloObbOverlayProvider",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Yolo",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Yolo/YoloAnnotationOverlay.cs",
+          "symbol": "Ysak.Yolo.YoloObbOverlayProvider"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "Task",
+          "type": "string",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_yoloprocessrunner",
+      "name": "YoloProcessRunner",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Yolo",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Yolo/YoloProcessRunner.cs",
+          "symbol": "Ysak.Yolo.YoloProcessRunner"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "e_yoloprojecttemplate",
+      "name": "YoloProjectTemplate",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Yolo",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Yolo/YoloProjectTemplate.cs",
+          "symbol": "Ysak.Yolo.YoloProjectTemplate"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "Module",
+          "type": "string",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_assembly_ysak_application",
+      "name": "Ysak.Application",
+      "kind": "assembly",
+      "origin": "code",
+      "status": "present",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Application/Ysak.Application.csproj",
+          "symbol": "[Ysak.Application]"
+        }
+      ]
+    },
+    {
+      "id": "e_assembly_ysak_datasets",
+      "name": "Ysak.Datasets",
+      "kind": "assembly",
+      "origin": "code",
+      "status": "present",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Datasets/Ysak.Datasets.csproj",
+          "symbol": "[Ysak.Datasets]"
+        }
+      ]
+    },
+    {
+      "id": "e_assembly_ysak_jobs",
+      "name": "Ysak.Jobs",
+      "kind": "assembly",
+      "origin": "code",
+      "status": "present",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Jobs/Ysak.Jobs.csproj",
+          "symbol": "[Ysak.Jobs]"
+        }
+      ]
+    },
+    {
+      "id": "e_assembly_ysak_materials",
+      "name": "Ysak.Materials",
+      "kind": "assembly",
+      "origin": "code",
+      "status": "present",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Materials/Ysak.Materials.csproj",
+          "symbol": "[Ysak.Materials]"
+        }
+      ]
+    },
+    {
+      "id": "e_assembly_ysak_mcp",
+      "name": "Ysak.Mcp",
+      "kind": "assembly",
+      "origin": "code",
+      "status": "present",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Mcp/Ysak.Mcp.csproj",
+          "symbol": "[Ysak.Mcp]"
+        }
+      ]
+    },
+    {
+      "id": "e_assembly_ysak_preview",
+      "name": "Ysak.Preview",
+      "kind": "assembly",
+      "origin": "code",
+      "status": "present",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Preview/Ysak.Preview.csproj",
+          "symbol": "[Ysak.Preview]"
+        }
+      ]
+    },
+    {
+      "id": "e_assembly_ysak_reporting",
+      "name": "Ysak.Reporting",
+      "kind": "assembly",
+      "origin": "code",
+      "status": "present",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Reporting/Ysak.Reporting.csproj",
+          "symbol": "[Ysak.Reporting]"
+        }
+      ]
+    },
+    {
+      "id": "e_assembly_ysak_web",
+      "name": "Ysak.Web",
+      "kind": "assembly",
+      "origin": "code",
+      "status": "present",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Web/Ysak.Web.csproj",
+          "symbol": "[Ysak.Web]"
+        }
+      ]
+    },
+    {
+      "id": "e_assembly_ysak_worker",
+      "name": "Ysak.Worker",
+      "kind": "assembly",
+      "origin": "code",
+      "status": "present",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Worker/Ysak.Worker.csproj",
+          "symbol": "[Ysak.Worker]"
+        }
+      ]
+    },
+    {
+      "id": "e_assembly_ysak_workspaces",
+      "name": "Ysak.Workspaces",
+      "kind": "assembly",
+      "origin": "code",
+      "status": "present",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Workspaces/Ysak.Workspaces.csproj",
+          "symbol": "[Ysak.Workspaces]"
+        }
+      ]
+    },
+    {
+      "id": "e_assembly_ysak_yolo",
+      "name": "Ysak.Yolo",
+      "kind": "assembly",
+      "origin": "code",
+      "status": "present",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Yolo/Ysak.Yolo.csproj",
+          "symbol": "[Ysak.Yolo]"
         }
       ]
     }

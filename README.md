@@ -1,5 +1,7 @@
 # 🛠️ YOLO Swiss Army Knife (YSAK)
 
+[Solutions, MCP, the training queue and the independent web viewer (Russian)](docs/workspaces.ru.md)
+
 <p align="center">
   <strong>The ultimate Swiss Army knife for YOLO model deployment, batch exporting, and instant testing</strong>
 </p>

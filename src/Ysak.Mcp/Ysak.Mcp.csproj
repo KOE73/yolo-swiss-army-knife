@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Ysak.Application/Ysak.Application.csproj" />
+    <ProjectReference Include="../Ysak.Yolo/Ysak.Yolo.csproj" />
+    <ProjectReference Include="../Ysak.Preview/Ysak.Preview.csproj" />
+    <ProjectReference Include="../Ysak.Reporting/Ysak.Reporting.csproj" />
+    <ProjectReference Include="../Ysak.Worker/Ysak.Worker.csproj" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="10.0.12" />
+    <PackageReference Include="ModelContextProtocol" Version="2.4.0" />
+  </ItemGroup>
+</Project>

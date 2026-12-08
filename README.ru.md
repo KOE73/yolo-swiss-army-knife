@@ -1,5 +1,7 @@
 # 🛠️ YOLO Swiss Army Knife (YSAK)
 
+[Решения, MCP, очередь обучений и независимый веб-просмотр](docs/workspaces.ru.md)
+
 <p align="center">
   <strong>Швейцарский армейский нож для подготовки и деплоя YOLO-моделей</strong>
 </p>

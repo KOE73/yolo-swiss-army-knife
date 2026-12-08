@@ -1,4 +1,15 @@
 <Solution>
   <Project Path="src/YoloHelperApp/YoloHelperApp.csproj" />
+  <Project Path="src/Ysak.Application/Ysak.Application.csproj" />
+  <Project Path="src/Ysak.Datasets/Ysak.Datasets.csproj" />
+  <Project Path="src/Ysak.Jobs/Ysak.Jobs.csproj" />
+  <Project Path="src/Ysak.Materials/Ysak.Materials.csproj" />
+  <Project Path="src/Ysak.Mcp/Ysak.Mcp.csproj" />
+  <Project Path="src/Ysak.Preview/Ysak.Preview.csproj" />
+  <Project Path="src/Ysak.Reporting/Ysak.Reporting.csproj" />
+  <Project Path="src/Ysak.Web/Ysak.Web.csproj" />
+  <Project Path="src/Ysak.Worker/Ysak.Worker.csproj" />
+  <Project Path="src/Ysak.Workspaces/Ysak.Workspaces.csproj" />
+  <Project Path="src/Ysak.Yolo/Ysak.Yolo.csproj" />
   <Project Path="tests/YoloHelperApp.Tests/YoloHelperApp.Tests.csproj" />
 </Solution>

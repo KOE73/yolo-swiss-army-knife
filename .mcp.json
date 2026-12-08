@@ -4,6 +4,10 @@
       "command": "semaps",
       "args": ["mcp"],
       "env": { "DOTNET_ROLL_FORWARD": "LatestMajor" }
+    },
+    "ysak": {
+      "command": "dotnet",
+      "args": ["run", "--no-build", "--no-launch-profile", "--project", "src/Ysak.Mcp/Ysak.Mcp.csproj", "-c", "Release"]
     }
   }
 }

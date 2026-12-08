@@ -10,6 +10,7 @@
 ## Структура репозитория
 
 - `src/YoloHelperApp/` — приложение Avalonia.
+- Сервер MCP, фоновая очередь и просмотр запускаются раздельно через `Ysak.Mcp`, `Ysak.Worker` и `Ysak.Web`. Независимые контракты модулей, форматы и команды описаны в [docs/workspaces.ru.md](docs/workspaces.ru.md).
 - `tests/YoloHelperApp.Tests/` — тесты. Запуск из корня: `dotnet test YoloHelpers.slnx`.
 - `docs/` — документация, `docs/diagrams/` — рабочая область SeMaps. Точка входа — `YSAK.semaps`.
 - Структуру кода проверяйте через Roslyn MCP или граф SeMaps. После перемещения типов обновляйте факты через `semaps sync`, затем запускайте `semaps check`.

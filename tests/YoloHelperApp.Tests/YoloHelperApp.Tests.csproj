@@ -1,4 +1,4 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
     <TargetFramework>net11.0</TargetFramework>
@@ -19,6 +19,13 @@
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="../../src/Ysak.Application/Ysak.Application.csproj" />
+    <ProjectReference Include="../../src/Ysak.Datasets/Ysak.Datasets.csproj" />
+    <ProjectReference Include="../../src/Ysak.Jobs/Ysak.Jobs.csproj" />
+    <ProjectReference Include="../../src/Ysak.Materials/Ysak.Materials.csproj" />
+    <ProjectReference Include="../../src/Ysak.Preview/Ysak.Preview.csproj" />
+    <ProjectReference Include="../../src/Ysak.Workspaces/Ysak.Workspaces.csproj" />
+    <ProjectReference Include="../../src/Ysak.Yolo/Ysak.Yolo.csproj" />
     <ProjectReference Include="..\..\src\YoloHelperApp\YoloHelperApp.csproj" />
   </ItemGroup>
 
