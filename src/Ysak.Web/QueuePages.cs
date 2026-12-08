@@ -7,7 +7,7 @@ namespace Ysak.Web;
 
 internal static class QueuePages
 {
-    private const string Style = """
+    internal const string Style = """
         :root{color-scheme:light dark;--bg:#faf8f2;--panel:#fffefb;--ink:#252d31;--line:#d4d1c8;--link:#145e76;--warn:#8c342c}
         @media(prefers-color-scheme:dark){:root{--bg:#202428;--panel:#262d33;--ink:#e3e8e9;--line:#444f55;--link:#8cd1e7;--warn:#ffabab}}
         *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.3 'Segoe UI',Arial,sans-serif;height:100dvh;display:flex;flex-direction:column}
@@ -80,7 +80,7 @@ internal static class QueuePages
     {
         var name = E(Path.GetFileName(solution));
         var page = new StringBuilder($"<!doctype html><html lang='ru'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>{title} · {name}</title><style>{Style}</style></head><body><header><strong>{name}</strong><nav aria-label='Решение'>");
-        foreach (var (label, url) in new[] { ("Обзор", "/"), ("Очередь", "/jobs"), ("История моделей", "/history") })
+        foreach (var (label, url) in new[] { ("Решения", "/solutions"), ("Обзор", "/"), ("Очередь", "/jobs"), ("История моделей", "/history") })
             page.Append($"<a href='{url}'{(label == title ? " aria-current='page'" : "")}>{label}</a>");
         return page.Append("</nav></header>");
     }

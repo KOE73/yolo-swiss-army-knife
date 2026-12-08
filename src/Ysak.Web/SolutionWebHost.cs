@@ -1,0 +1,99 @@
+using System.Net;
+using System.Collections.Concurrent;
+using Ysak.Jobs;
+using Ysak.Reporting;
+
+using Ysak.Workspaces;
+
+namespace Ysak.Web;
+
+public static class SolutionWebHost
+{
+    public static WebApplication Create(string[] args, string defaultUrl = "http://127.0.0.1:54832")
+    {
+        var arguments = new ConfigurationBuilder().AddCommandLine(args).Build();
+        var initialSolution = arguments["solution"] is { } file ? Path.GetFullPath(file) : null;
+        if (initialSolution != null) _ = JobPaths.QueueFolder(initialSolution);
+        var selections = new ConcurrentDictionary<Guid, string>();
+        const string cookieName = "ysak-solution";
+        string url = arguments["urls"] ?? defaultUrl;
+        if (!Uri.TryCreate(url, UriKind.Absolute, out var uri) || uri.Scheme != "http" || !uri.IsLoopback
+            || uri.Port is 443 || uri.PathAndQuery != "/" || uri.UserInfo.Length != 0 || uri.Fragment.Length != 0)
+            throw new ArgumentException("Expected a loopback HTTP URL with a port other than 443.");
+        var address = uri.Host.Equals("localhost", StringComparison.OrdinalIgnoreCase)
+            ? IPAddress.Loopback : IPAddress.Parse(uri.DnsSafeHost);
+        if (!IPAddress.IsLoopback(address)) throw new ArgumentException("Expected a loopback IP address.");
+
+        var builder = WebApplication.CreateEmptyBuilder(new WebApplicationOptions { Args = [] });
+        builder.WebHost.UseKestrelCore().ConfigureKestrel(options => options.Listen(address, uri.Port));
+        builder.Services.AddRoutingCore();
+        builder.Services.AddSingleton<IJobQueue, JobQueue>();
+        builder.Services.AddSingleton<IWorkspaceService, WorkspaceService>();
+        builder.Services.AddSingleton<ModelHistory>();
+        builder.Logging.AddSimpleConsole();
+        builder.Host.UseConsoleLifetime();
+        var app = builder.Build();
+        app.Use(async (context, next) =>
+        {
+            string host = context.Request.Host.Host.Trim('[', ']');
+            if (!host.Equals("localhost", StringComparison.OrdinalIgnoreCase)
+                && !(IPAddress.TryParse(host, out var ip) && IPAddress.IsLoopback(ip)))
+            {
+                context.Response.StatusCode = StatusCodes.Status400BadRequest;
+                return;
+            }
+            context.Response.Headers.CacheControl = "no-store";
+            context.Response.Headers.ContentSecurityPolicy = "default-src 'none'; style-src 'unsafe-inline'; frame-src 'self'; frame-ancestors 'self'; base-uri 'none'; form-action 'self'";
+            await next();
+        });
+        app.MapGet("/solutions", () => Html(SolutionPage.Render()));
+        app.MapPost("/solutions/{action}", async (string action, HttpContext context, IWorkspaceService workspaces) =>
+        {
+            var request = context.Request;
+            if (action is not ("open" or "create")) return Results.NotFound();
+            if (!string.Equals(request.Headers.Origin, $"{request.Scheme}://{request.Host}", StringComparison.OrdinalIgnoreCase))
+                return Results.StatusCode(StatusCodes.Status403Forbidden);
+            if (!request.HasFormContentType) return Results.StatusCode(StatusCodes.Status415UnsupportedMediaType);
+            var form = await request.ReadFormAsync();
+            string name = form["name"].ToString().Trim(), folder = form["folder"].ToString().Trim();
+            string path = form["file"].ToString().Trim().Trim('"');
+            try
+            {
+                WorkspaceSnapshot snapshot;
+                if (action == "create")
+                    snapshot = workspaces.CreateSolution(SolutionPage.NewFile(folder, name));
+                else
+                {
+                    if (!Path.IsPathFullyQualified(path)) throw new ArgumentException("Укажите полный путь к файлу .yaskx.");
+                    snapshot = workspaces.InspectSolution(path);
+                }
+                if (!Guid.TryParse(request.Cookies[cookieName], out var id) || !selections.ContainsKey(id)) id = Guid.NewGuid();
+                selections[id] = snapshot.File;
+                context.Response.Cookies.Append(cookieName, id.ToString(), new CookieOptions { HttpOnly = true, SameSite = SameSiteMode.Strict, Path = "/" });
+                return Results.LocalRedirect("/");
+            }
+            catch (Exception ex) when (ex is IOException or InvalidDataException or ArgumentException or UnauthorizedAccessException
+                or System.Text.Json.JsonException or NotSupportedException)
+            {
+                return Results.Content(SolutionPage.Render(name, folder, path, action, ex.Message), "text/html; charset=utf-8", statusCode: 400);
+            }
+        });
+        app.MapGet("/", (HttpContext c, IJobQueue queue) => Selected(c, s => Html(QueuePages.Jobs(s, queue.List(JobPaths.QueueFolder(s)), true))));
+        app.MapGet("/jobs", (HttpContext c, IJobQueue queue) => Selected(c, s => Html(QueuePages.Jobs(s, queue.List(JobPaths.QueueFolder(s)), false))));
+        app.MapGet("/jobs/{id}", (HttpContext c, string id, IJobQueue queue) => Selected(c, s =>
+            queue.List(JobPaths.QueueFolder(s)).FirstOrDefault(job => job.Id == id) is { } job
+                ? Html(QueuePages.Detail(s, job)) : Results.NotFound()));
+        app.MapGet("/history", (HttpContext c, ModelHistory history) => Selected(c, s => Html(history.Render(s, webNavigation: true))));
+        app.MapGet("/history/graph", (HttpContext c, ModelHistory history) => Selected(c, s => Html(history.Render(s))));
+        return app;
+
+        static IResult Html(string content) => Results.Content(content, "text/html; charset=utf-8");
+
+        IResult Selected(HttpContext context, Func<string, IResult> show)
+        {
+            var solution = Guid.TryParse(context.Request.Cookies[cookieName], out var id) && selections.TryGetValue(id, out var value)
+                ? value : initialSolution;
+            return solution != null && File.Exists(solution) ? show(solution) : Results.LocalRedirect("/solutions");
+        }
+    }
+}

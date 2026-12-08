@@ -2215,18 +2215,6 @@
         },
         {
           "kind": "field",
-          "name": "deleteProfileCommand",
-          "type": "RelayCommand?",
-          "visibility": "private"
-        },
-        {
-          "kind": "property",
-          "name": "DeleteProfileCommand",
-          "type": "IRelayCommand",
-          "visibility": "public"
-        },
-        {
-          "kind": "field",
           "name": "addProfileCommand",
           "type": "RelayCommand?",
           "visibility": "private"
@@ -2241,6 +2229,18 @@
           "kind": "property",
           "name": "SelectedProfile",
           "type": "AugmentationProfile?",
+          "visibility": "public"
+        },
+        {
+          "kind": "field",
+          "name": "deleteProfileCommand",
+          "type": "RelayCommand?",
+          "visibility": "private"
+        },
+        {
+          "kind": "property",
+          "name": "DeleteProfileCommand",
+          "type": "IRelayCommand",
           "visibility": "public"
         }
       ]
@@ -3289,18 +3289,6 @@
           "visibility": "public"
         },
         {
-          "kind": "field",
-          "name": "openRecentProjectCommand",
-          "type": "RelayCommand<string>?",
-          "visibility": "private"
-        },
-        {
-          "kind": "property",
-          "name": "OpenRecentProjectCommand",
-          "type": "IRelayCommand<string>",
-          "visibility": "public"
-        },
-        {
           "kind": "property",
           "name": "IsProjectOpen",
           "type": "bool",
@@ -3328,6 +3316,18 @@
           "kind": "property",
           "name": "SelectedTabIndex",
           "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "field",
+          "name": "openRecentProjectCommand",
+          "type": "RelayCommand<string>?",
+          "visibility": "private"
+        },
+        {
+          "kind": "property",
+          "name": "OpenRecentProjectCommand",
+          "type": "IRelayCommand<string>",
           "visibility": "public"
         }
       ]
@@ -5983,7 +5983,7 @@
           "kind": "field",
           "name": "Style",
           "type": "string",
-          "visibility": "private"
+          "visibility": "internal"
         }
       ]
     },
@@ -6758,6 +6758,111 @@
           "lang": "csharp",
           "ref": "src/Ysak.Yolo/Ysak.Yolo.csproj",
           "symbol": "[Ysak.Yolo]"
+        }
+      ]
+    },
+    {
+      "id": "e_namespace_ysak_desktop",
+      "name": "Desktop",
+      "kind": "namespace",
+      "origin": "code",
+      "status": "present",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Desktop/MainWindow.cs",
+          "symbol": "Ysak.Desktop"
+        }
+      ]
+    },
+    {
+      "id": "e_mainwindow_2",
+      "name": "MainWindow",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Desktop",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Desktop/MainWindow.cs",
+          "symbol": "Ysak.Desktop.MainWindow"
+        }
+      ],
+      "members": [
+        {
+          "kind": "field",
+          "name": "home",
+          "type": "Uri",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "view",
+          "type": "WebView2",
+          "visibility": "private"
+        }
+      ]
+    },
+    {
+      "id": "e_program_2",
+      "name": "Program",
+      "kind": "static-class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Desktop",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Desktop/Program.cs",
+          "symbol": "Ysak.Desktop.Program"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "e_solutionpage",
+      "name": "SolutionPage",
+      "kind": "static-class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Web",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Web/SolutionPage.cs",
+          "symbol": "Ysak.Web.SolutionPage"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "e_solutionwebhost",
+      "name": "SolutionWebHost",
+      "kind": "static-class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Web",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Web/SolutionWebHost.cs",
+          "symbol": "Ysak.Web.SolutionWebHost"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "e_assembly_ysak_desktop",
+      "name": "Ysak.Desktop",
+      "kind": "assembly",
+      "origin": "code",
+      "status": "present",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Desktop/Ysak.Desktop.csproj",
+          "symbol": "[Ysak.Desktop]"
         }
       ]
     }

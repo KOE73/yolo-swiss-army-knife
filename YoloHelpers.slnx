@@ -2,6 +2,7 @@
   <Project Path="src/YoloHelperApp/YoloHelperApp.csproj" />
   <Project Path="src/Ysak.Application/Ysak.Application.csproj" />
   <Project Path="src/Ysak.Datasets/Ysak.Datasets.csproj" />
+  <Project Path="src/Ysak.Desktop/Ysak.Desktop.csproj" />
   <Project Path="src/Ysak.Jobs/Ysak.Jobs.csproj" />
   <Project Path="src/Ysak.Materials/Ysak.Materials.csproj" />
   <Project Path="src/Ysak.Mcp/Ysak.Mcp.csproj" />
