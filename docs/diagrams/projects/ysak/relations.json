@@ -1,0 +1,5438 @@
+{
+  "contractVersion": 5,
+  "relations": [
+    {
+      "id": "r_namespace_yolohelperapp_app_contains",
+      "from": "e_namespace_yolohelperapp",
+      "to": "e_app",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/App.axaml.cs",
+          "symbol": "YoloHelperApp"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_program_contains",
+      "from": "e_namespace_yolohelperapp",
+      "to": "e_program",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/App.axaml.cs",
+          "symbol": "YoloHelperApp"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_viewlocator_contains",
+      "from": "e_namespace_yolohelperapp",
+      "to": "e_viewlocator",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/App.axaml.cs",
+          "symbol": "YoloHelperApp"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_converters_booleantobrushconverter_contains",
+      "from": "e_namespace_yolohelperapp_converters",
+      "to": "e_booleantobrushconverter",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Converters/BooleanToBrushConverter.cs",
+          "symbol": "YoloHelperApp.Converters"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_converters_doubletotranslateconverter_contains",
+      "from": "e_namespace_yolohelperapp_converters",
+      "to": "e_doubletotranslateconverter",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Converters/BooleanToBrushConverter.cs",
+          "symbol": "YoloHelperApp.Converters"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_converters_metrictoggletobrushconverter_contains",
+      "from": "e_namespace_yolohelperapp_converters",
+      "to": "e_metrictoggletobrushconverter",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Converters/BooleanToBrushConverter.cs",
+          "symbol": "YoloHelperApp.Converters"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_converters_pathtofilenameconverter_contains",
+      "from": "e_namespace_yolohelperapp_converters",
+      "to": "e_pathtofilenameconverter",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Converters/BooleanToBrushConverter.cs",
+          "symbol": "YoloHelperApp.Converters"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_converters_pathtoimageconverter_contains",
+      "from": "e_namespace_yolohelperapp_converters",
+      "to": "e_pathtoimageconverter",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Converters/BooleanToBrushConverter.cs",
+          "symbol": "YoloHelperApp.Converters"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_converters_stringtobrushconverter_contains",
+      "from": "e_namespace_yolohelperapp_converters",
+      "to": "e_stringtobrushconverter",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Converters/BooleanToBrushConverter.cs",
+          "symbol": "YoloHelperApp.Converters"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_converters_stringtocolorconverter_contains",
+      "from": "e_namespace_yolohelperapp_converters",
+      "to": "e_stringtocolorconverter",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Converters/BooleanToBrushConverter.cs",
+          "symbol": "YoloHelperApp.Converters"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_models_augmentationprofile_contains",
+      "from": "e_namespace_yolohelperapp_models",
+      "to": "e_augmentationprofile",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Models/AugmentationProfile.cs",
+          "symbol": "YoloHelperApp.Models"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_models_augmentationsettings_contains",
+      "from": "e_namespace_yolohelperapp_models",
+      "to": "e_augmentationsettings",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Models/AugmentationProfile.cs",
+          "symbol": "YoloHelperApp.Models"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_models_exportprofile_contains",
+      "from": "e_namespace_yolohelperapp_models",
+      "to": "e_exportprofile",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Models/AugmentationProfile.cs",
+          "symbol": "YoloHelperApp.Models"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_models_exportsettings_contains",
+      "from": "e_namespace_yolohelperapp_models",
+      "to": "e_exportsettings",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Models/AugmentationProfile.cs",
+          "symbol": "YoloHelperApp.Models"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_models_legacyprojectsettingsv1_contains",
+      "from": "e_namespace_yolohelperapp_models",
+      "to": "e_legacyprojectsettingsv1",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Models/AugmentationProfile.cs",
+          "symbol": "YoloHelperApp.Models"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_models_metricseries_contains",
+      "from": "e_namespace_yolohelperapp_models",
+      "to": "e_metricseries",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Models/AugmentationProfile.cs",
+          "symbol": "YoloHelperApp.Models"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_models_mlflowsettings_contains",
+      "from": "e_namespace_yolohelperapp_models",
+      "to": "e_mlflowsettings",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Models/AugmentationProfile.cs",
+          "symbol": "YoloHelperApp.Models"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_models_projectsettings_contains",
+      "from": "e_namespace_yolohelperapp_models",
+      "to": "e_projectsettings",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Models/AugmentationProfile.cs",
+          "symbol": "YoloHelperApp.Models"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_models_toolssettings_contains",
+      "from": "e_namespace_yolohelperapp_models",
+      "to": "e_toolssettings",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Models/AugmentationProfile.cs",
+          "symbol": "YoloHelperApp.Models"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_models_trainrun_contains",
+      "from": "e_namespace_yolohelperapp_models",
+      "to": "e_trainrun",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Models/AugmentationProfile.cs",
+          "symbol": "YoloHelperApp.Models"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_models_trainsettings_contains",
+      "from": "e_namespace_yolohelperapp_models",
+      "to": "e_trainsettings",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Models/AugmentationProfile.cs",
+          "symbol": "YoloHelperApp.Models"
+        }
+      ]
+    },
+    {
+      "id": "r_augmentationsettings_augmentationprofile_profiles_item",
+      "from": "e_augmentationsettings",
+      "to": "e_augmentationprofile",
+      "type": "holds.many",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Models/ProjectSettings.cs",
+          "symbol": "YoloHelperApp.Models.AugmentationSettings",
+          "via": {
+            "member": "Profiles",
+            "memberKind": "property",
+            "modifiers": [
+              "public"
+            ],
+            "text": "List<AugmentationProfile>",
+            "path": [
+              "item"
+            ],
+            "cardinality": "many",
+            "mutability": "mutable"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_exportsettings_exportprofile_profiles_item",
+      "from": "e_exportsettings",
+      "to": "e_exportprofile",
+      "type": "holds.many",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Models/ProjectSettings.cs",
+          "symbol": "YoloHelperApp.Models.ExportSettings",
+          "via": {
+            "member": "Profiles",
+            "memberKind": "property",
+            "modifiers": [
+              "public"
+            ],
+            "text": "List<ExportProfile>",
+            "path": [
+              "item"
+            ],
+            "cardinality": "many",
+            "mutability": "mutable"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_legacyprojectsettingsv1_projectsettings_tov2",
+      "from": "e_legacyprojectsettingsv1",
+      "to": "e_projectsettings",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Models/ProjectSettings.cs",
+          "symbol": "YoloHelperApp.Models.LegacyProjectSettingsV1",
+          "via": {
+            "member": "ToV2",
+            "memberKind": "return",
+            "text": "ProjectSettings"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_projectsettings_augmentationsettings_augmentation",
+      "from": "e_projectsettings",
+      "to": "e_augmentationsettings",
+      "type": "holds.one",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Models/ProjectSettings.cs",
+          "symbol": "YoloHelperApp.Models.ProjectSettings",
+          "via": {
+            "member": "Augmentation",
+            "memberKind": "property",
+            "modifiers": [
+              "public"
+            ],
+            "text": "AugmentationSettings"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_projectsettings_exportsettings_export",
+      "from": "e_projectsettings",
+      "to": "e_exportsettings",
+      "type": "holds.one",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Models/ProjectSettings.cs",
+          "symbol": "YoloHelperApp.Models.ProjectSettings",
+          "via": {
+            "member": "Export",
+            "memberKind": "property",
+            "modifiers": [
+              "public"
+            ],
+            "text": "ExportSettings"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_projectsettings_mlflowsettings_mlflow",
+      "from": "e_projectsettings",
+      "to": "e_mlflowsettings",
+      "type": "holds.one",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Models/ProjectSettings.cs",
+          "symbol": "YoloHelperApp.Models.ProjectSettings",
+          "via": {
+            "member": "Mlflow",
+            "memberKind": "property",
+            "modifiers": [
+              "public"
+            ],
+            "text": "MlflowSettings"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_projectsettings_toolssettings_tools",
+      "from": "e_projectsettings",
+      "to": "e_toolssettings",
+      "type": "holds.one",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Models/ProjectSettings.cs",
+          "symbol": "YoloHelperApp.Models.ProjectSettings",
+          "via": {
+            "member": "Tools",
+            "memberKind": "property",
+            "modifiers": [
+              "public"
+            ],
+            "text": "ToolsSettings"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_projectsettings_trainsettings_train",
+      "from": "e_projectsettings",
+      "to": "e_trainsettings",
+      "type": "holds.one",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Models/ProjectSettings.cs",
+          "symbol": "YoloHelperApp.Models.ProjectSettings",
+          "via": {
+            "member": "Train",
+            "memberKind": "property",
+            "modifiers": [
+              "public"
+            ],
+            "text": "TrainSettings"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_trainrun_metricseries_metrics_item",
+      "from": "e_trainrun",
+      "to": "e_metricseries",
+      "type": "holds.many",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Models/TrainRun.cs",
+          "symbol": "YoloHelperApp.Models.TrainRun",
+          "via": {
+            "member": "Metrics",
+            "memberKind": "property",
+            "modifiers": [
+              "public"
+            ],
+            "text": "List<MetricSeries>",
+            "path": [
+              "item"
+            ],
+            "cardinality": "many",
+            "mutability": "mutable"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_trainrun_metricseries_metrics_item_2",
+      "from": "e_trainrun",
+      "to": "e_metricseries",
+      "type": "holds.many.internal",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Models/TrainRun.cs",
+          "symbol": "YoloHelperApp.Models.TrainRun",
+          "via": {
+            "member": "_metrics",
+            "memberKind": "field",
+            "modifiers": [
+              "private"
+            ],
+            "text": "List<MetricSeries>",
+            "path": [
+              "item"
+            ],
+            "cardinality": "many",
+            "mutability": "mutable"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_trainrun_metricseries_newvalue_item",
+      "from": "e_trainrun",
+      "to": "e_metricseries",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Models/TrainRun.cs",
+          "symbol": "YoloHelperApp.Models.TrainRun",
+          "via": {
+            "member": "newValue",
+            "memberKind": "parameter",
+            "text": "List<MetricSeries>",
+            "path": [
+              "item"
+            ],
+            "cardinality": "many",
+            "mutability": "mutable"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_trainrun_metricseries_oldvalue_item",
+      "from": "e_trainrun",
+      "to": "e_metricseries",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Models/TrainRun.cs",
+          "symbol": "YoloHelperApp.Models.TrainRun",
+          "via": {
+            "member": "oldValue",
+            "memberKind": "parameter",
+            "text": "List<MetricSeries>?",
+            "path": [
+              "item"
+            ],
+            "cardinality": "many",
+            "mutability": "mutable"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_trainrun_metricseries_value_item",
+      "from": "e_trainrun",
+      "to": "e_metricseries",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Models/TrainRun.cs",
+          "symbol": "YoloHelperApp.Models.TrainRun",
+          "via": {
+            "member": "value",
+            "memberKind": "parameter",
+            "text": "List<MetricSeries>",
+            "path": [
+              "item"
+            ],
+            "cardinality": "many",
+            "mutability": "mutable"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_trainrun_thumbnailitem_images_item",
+      "from": "e_trainrun",
+      "to": "e_thumbnailitem",
+      "type": "holds.many",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Models/TrainRun.cs",
+          "symbol": "YoloHelperApp.Models.TrainRun",
+          "via": {
+            "member": "Images",
+            "memberKind": "property",
+            "modifiers": [
+              "public"
+            ],
+            "text": "List<ThumbnailItem>",
+            "path": [
+              "item"
+            ],
+            "cardinality": "many",
+            "mutability": "mutable"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_trainrun_thumbnailitem_images_item_2",
+      "from": "e_trainrun",
+      "to": "e_thumbnailitem",
+      "type": "holds.many.internal",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Models/TrainRun.cs",
+          "symbol": "YoloHelperApp.Models.TrainRun",
+          "via": {
+            "member": "_images",
+            "memberKind": "field",
+            "modifiers": [
+              "private"
+            ],
+            "text": "List<ThumbnailItem>",
+            "path": [
+              "item"
+            ],
+            "cardinality": "many",
+            "mutability": "mutable"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_trainrun_thumbnailitem_newvalue_item",
+      "from": "e_trainrun",
+      "to": "e_thumbnailitem",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Models/TrainRun.cs",
+          "symbol": "YoloHelperApp.Models.TrainRun",
+          "via": {
+            "member": "newValue",
+            "memberKind": "parameter",
+            "text": "List<ThumbnailItem>",
+            "path": [
+              "item"
+            ],
+            "cardinality": "many",
+            "mutability": "mutable"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_trainrun_thumbnailitem_oldvalue_item",
+      "from": "e_trainrun",
+      "to": "e_thumbnailitem",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Models/TrainRun.cs",
+          "symbol": "YoloHelperApp.Models.TrainRun",
+          "via": {
+            "member": "oldValue",
+            "memberKind": "parameter",
+            "text": "List<ThumbnailItem>?",
+            "path": [
+              "item"
+            ],
+            "cardinality": "many",
+            "mutability": "mutable"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_trainrun_thumbnailitem_value_item",
+      "from": "e_trainrun",
+      "to": "e_thumbnailitem",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Models/TrainRun.cs",
+          "symbol": "YoloHelperApp.Models.TrainRun",
+          "via": {
+            "member": "value",
+            "memberKind": "parameter",
+            "text": "List<ThumbnailItem>",
+            "path": [
+              "item"
+            ],
+            "cardinality": "many",
+            "mutability": "mutable"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_services_appsettings_contains",
+      "from": "e_namespace_yolohelperapp_services",
+      "to": "e_appsettings",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/AppSettingsService.cs",
+          "symbol": "YoloHelperApp.Services"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_services_appsettingsservice_contains",
+      "from": "e_namespace_yolohelperapp_services",
+      "to": "e_appsettingsservice",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/AppSettingsService.cs",
+          "symbol": "YoloHelperApp.Services"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_services_datasetservice_contains",
+      "from": "e_namespace_yolohelperapp_services",
+      "to": "e_datasetservice",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/AppSettingsService.cs",
+          "symbol": "YoloHelperApp.Services"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_services_environmentservice_contains",
+      "from": "e_namespace_yolohelperapp_services",
+      "to": "e_environmentservice",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/AppSettingsService.cs",
+          "symbol": "YoloHelperApp.Services"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_services_inferenceservice_contains",
+      "from": "e_namespace_yolohelperapp_services",
+      "to": "e_inferenceservice",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/AppSettingsService.cs",
+          "symbol": "YoloHelperApp.Services"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_services_localizationservice_contains",
+      "from": "e_namespace_yolohelperapp_services",
+      "to": "e_localizationservice",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/AppSettingsService.cs",
+          "symbol": "YoloHelperApp.Services"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_services_projectservice_contains",
+      "from": "e_namespace_yolohelperapp_services",
+      "to": "e_projectservice",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/AppSettingsService.cs",
+          "symbol": "YoloHelperApp.Services"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_services_thumbnailcache_contains",
+      "from": "e_namespace_yolohelperapp_services",
+      "to": "e_thumbnailcache",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/AppSettingsService.cs",
+          "symbol": "YoloHelperApp.Services"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_services_thumbnailitem_contains",
+      "from": "e_namespace_yolohelperapp_services",
+      "to": "e_thumbnailitem",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/AppSettingsService.cs",
+          "symbol": "YoloHelperApp.Services"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_services_windowsshellservice_contains",
+      "from": "e_namespace_yolohelperapp_services",
+      "to": "e_windowsshellservice",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/AppSettingsService.cs",
+          "symbol": "YoloHelperApp.Services"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_services_yolomodelnaminghelper_contains",
+      "from": "e_namespace_yolohelperapp_services",
+      "to": "e_yolomodelnaminghelper",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/AppSettingsService.cs",
+          "symbol": "YoloHelperApp.Services"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_services_yoloservice_contains",
+      "from": "e_namespace_yolohelperapp_services",
+      "to": "e_yoloservice",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/AppSettingsService.cs",
+          "symbol": "YoloHelperApp.Services"
+        }
+      ]
+    },
+    {
+      "id": "r_appsettingsservice_appsettings_settings",
+      "from": "e_appsettingsservice",
+      "to": "e_appsettings",
+      "type": "holds.one",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/AppSettingsService.cs",
+          "symbol": "YoloHelperApp.Services.AppSettingsService",
+          "via": {
+            "member": "Settings",
+            "memberKind": "property",
+            "modifiers": [
+              "public"
+            ],
+            "text": "AppSettings"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_datasetservice_datayamlinfo_contains",
+      "from": "e_datasetservice",
+      "to": "e_datayamlinfo",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/DatasetService.cs",
+          "symbol": "YoloHelperApp.Services.DatasetService"
+        }
+      ]
+    },
+    {
+      "id": "r_datasetservice_datayamlinfo_tryparsedatayaml",
+      "from": "e_datasetservice",
+      "to": "e_datayamlinfo",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/DatasetService.cs",
+          "symbol": "YoloHelperApp.Services.DatasetService",
+          "via": {
+            "member": "TryParseDataYaml",
+            "memberKind": "return",
+            "text": "DataYamlInfo?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_datasetservice_datasetstats_contains",
+      "from": "e_datasetservice",
+      "to": "e_datasetstats",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/DatasetService.cs",
+          "symbol": "YoloHelperApp.Services.DatasetService"
+        }
+      ]
+    },
+    {
+      "id": "r_datasetservice_datasetstats_getstats",
+      "from": "e_datasetservice",
+      "to": "e_datasetstats",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/DatasetService.cs",
+          "symbol": "YoloHelperApp.Services.DatasetService",
+          "via": {
+            "member": "GetStats",
+            "memberKind": "return",
+            "text": "DatasetStats"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_datasetstats_datayamlinfo_yamlinfo",
+      "from": "e_datasetstats",
+      "to": "e_datayamlinfo",
+      "type": "holds.one",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/DatasetService.cs",
+          "symbol": "YoloHelperApp.Services.DatasetService+DatasetStats",
+          "via": {
+            "member": "YamlInfo",
+            "memberKind": "property",
+            "modifiers": [
+              "public"
+            ],
+            "text": "DataYamlInfo?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_environmentservice_envdiagnosis_contains",
+      "from": "e_environmentservice",
+      "to": "e_envdiagnosis",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/EnvironmentService.cs",
+          "symbol": "YoloHelperApp.Services.EnvironmentService"
+        }
+      ]
+    },
+    {
+      "id": "r_environmentservice_envdiagnosis_diagnoseasync_result",
+      "from": "e_environmentservice",
+      "to": "e_envdiagnosis",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/EnvironmentService.cs",
+          "symbol": "YoloHelperApp.Services.EnvironmentService",
+          "via": {
+            "member": "DiagnoseAsync",
+            "memberKind": "return",
+            "text": "Task<EnvDiagnosis>",
+            "path": [
+              "result"
+            ],
+            "cardinality": "one",
+            "deferred": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_inferenceservice_inferenceresult_contains",
+      "from": "e_inferenceservice",
+      "to": "e_inferenceresult",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/InferenceService.cs",
+          "symbol": "YoloHelperApp.Services.InferenceService"
+        }
+      ]
+    },
+    {
+      "id": "r_inferenceservice_inferenceresult_runinference",
+      "from": "e_inferenceservice",
+      "to": "e_inferenceresult",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/InferenceService.cs",
+          "symbol": "YoloHelperApp.Services.InferenceService",
+          "via": {
+            "member": "RunInference",
+            "memberKind": "return",
+            "text": "InferenceResult"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_inferenceservice_prediction_contains",
+      "from": "e_inferenceservice",
+      "to": "e_prediction",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/InferenceService.cs",
+          "symbol": "YoloHelperApp.Services.InferenceService"
+        }
+      ]
+    },
+    {
+      "id": "r_inferenceresult_prediction_predictions_item",
+      "from": "e_inferenceresult",
+      "to": "e_prediction",
+      "type": "holds.many",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/InferenceService.cs",
+          "symbol": "YoloHelperApp.Services.InferenceService+InferenceResult",
+          "via": {
+            "member": "Predictions",
+            "memberKind": "property",
+            "modifiers": [
+              "public"
+            ],
+            "text": "List<Prediction>",
+            "path": [
+              "item"
+            ],
+            "cardinality": "many",
+            "mutability": "mutable"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_localizationservice_appsettingsservice_appsettings",
+      "from": "e_localizationservice",
+      "to": "e_appsettingsservice",
+      "type": "holds.one.internal",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/LocalizationService.cs",
+          "symbol": "YoloHelperApp.Services.LocalizationService",
+          "via": {
+            "member": "_appSettings",
+            "memberKind": "field",
+            "modifiers": [
+              "private"
+            ],
+            "text": "AppSettingsService?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_localizationservice_appsettingsservice_appsettings_2",
+      "from": "e_localizationservice",
+      "to": "e_appsettingsservice",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/LocalizationService.cs",
+          "symbol": "YoloHelperApp.Services.LocalizationService",
+          "via": {
+            "member": "appSettings",
+            "memberKind": "parameter",
+            "text": "AppSettingsService"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_projectservice_projectsettings_current",
+      "from": "e_projectservice",
+      "to": "e_projectsettings",
+      "type": "holds.one",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/ProjectService.cs",
+          "symbol": "YoloHelperApp.Services.ProjectService",
+          "via": {
+            "member": "Current",
+            "memberKind": "property",
+            "modifiers": [
+              "public"
+            ],
+            "text": "ProjectSettings"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_projectservice_projectsettings_createproject",
+      "from": "e_projectservice",
+      "to": "e_projectsettings",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/ProjectService.cs",
+          "symbol": "YoloHelperApp.Services.ProjectService",
+          "via": {
+            "member": "CreateProject",
+            "memberKind": "return",
+            "text": "ProjectSettings"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_projectservice_projectsettings_loadprojectfile",
+      "from": "e_projectservice",
+      "to": "e_projectsettings",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/ProjectService.cs",
+          "symbol": "YoloHelperApp.Services.ProjectService",
+          "via": {
+            "member": "LoadProjectFile",
+            "memberKind": "return",
+            "text": "ProjectSettings"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_projectservice_projectsettings_parsesettings",
+      "from": "e_projectservice",
+      "to": "e_projectsettings",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/ProjectService.cs",
+          "symbol": "YoloHelperApp.Services.ProjectService",
+          "via": {
+            "member": "ParseSettings",
+            "memberKind": "return",
+            "text": "ProjectSettings?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_projectservice_projectsettings_settings",
+      "from": "e_projectservice",
+      "to": "e_projectsettings",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/ProjectService.cs",
+          "symbol": "YoloHelperApp.Services.ProjectService",
+          "via": {
+            "member": "settings",
+            "memberKind": "parameter",
+            "text": "ProjectSettings"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_yolomodelnaminghelper_exportprofile_createautotestprofile",
+      "from": "e_yolomodelnaminghelper",
+      "to": "e_exportprofile",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/YoloModelNamingHelper.cs",
+          "symbol": "YoloHelperApp.Services.YoloModelNamingHelper",
+          "via": {
+            "member": "CreateAutoTestProfile",
+            "memberKind": "return",
+            "text": "ExportProfile"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_yoloservice_augmentationprofile_augmentationprofile",
+      "from": "e_yoloservice",
+      "to": "e_augmentationprofile",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/YoloService.cs",
+          "symbol": "YoloHelperApp.Services.YoloService",
+          "via": {
+            "member": "augmentationProfile",
+            "memberKind": "parameter",
+            "text": "AugmentationProfile?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_yoloservice_exportprofile_profile",
+      "from": "e_yoloservice",
+      "to": "e_exportprofile",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/YoloService.cs",
+          "symbol": "YoloHelperApp.Services.YoloService",
+          "via": {
+            "member": "profile",
+            "memberKind": "parameter",
+            "text": "ExportProfile"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_yoloservice_projectsettings_settings",
+      "from": "e_yoloservice",
+      "to": "e_projectsettings",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/YoloService.cs",
+          "symbol": "YoloHelperApp.Services.YoloService",
+          "via": {
+            "member": "settings",
+            "memberKind": "parameter",
+            "text": "ProjectSettings"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_viewmodels_analyzeviewmodel_contains",
+      "from": "e_namespace_yolohelperapp_viewmodels",
+      "to": "e_analyzeviewmodel",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/AnalyzeViewModel.Graph.cs",
+          "symbol": "YoloHelperApp.ViewModels"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_viewmodels_augmentationviewmodel_contains",
+      "from": "e_namespace_yolohelperapp_viewmodels",
+      "to": "e_augmentationviewmodel",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/AnalyzeViewModel.Graph.cs",
+          "symbol": "YoloHelperApp.ViewModels"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_viewmodels_classinfoitem_contains",
+      "from": "e_namespace_yolohelperapp_viewmodels",
+      "to": "e_classinfoitem",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/AnalyzeViewModel.Graph.cs",
+          "symbol": "YoloHelperApp.ViewModels"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_viewmodels_datasetviewmodel_contains",
+      "from": "e_namespace_yolohelperapp_viewmodels",
+      "to": "e_datasetviewmodel",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/AnalyzeViewModel.Graph.cs",
+          "symbol": "YoloHelperApp.ViewModels"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_viewmodels_exportviewmodel_contains",
+      "from": "e_namespace_yolohelperapp_viewmodels",
+      "to": "e_exportviewmodel",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/AnalyzeViewModel.Graph.cs",
+          "symbol": "YoloHelperApp.ViewModels"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_viewmodels_inferencepreviewviewmodel_contains",
+      "from": "e_namespace_yolohelperapp_viewmodels",
+      "to": "e_inferencepreviewviewmodel",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/AnalyzeViewModel.Graph.cs",
+          "symbol": "YoloHelperApp.ViewModels"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_viewmodels_mainwindowviewmodel_contains",
+      "from": "e_namespace_yolohelperapp_viewmodels",
+      "to": "e_mainwindowviewmodel",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/AnalyzeViewModel.Graph.cs",
+          "symbol": "YoloHelperApp.ViewModels"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_viewmodels_metrictoggle_contains",
+      "from": "e_namespace_yolohelperapp_viewmodels",
+      "to": "e_metrictoggle",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/AnalyzeViewModel.Graph.cs",
+          "symbol": "YoloHelperApp.ViewModels"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_viewmodels_setupviewmodel_contains",
+      "from": "e_namespace_yolohelperapp_viewmodels",
+      "to": "e_setupviewmodel",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/AnalyzeViewModel.Graph.cs",
+          "symbol": "YoloHelperApp.ViewModels"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_viewmodels_systemviewmodel_contains",
+      "from": "e_namespace_yolohelperapp_viewmodels",
+      "to": "e_systemviewmodel",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/AnalyzeViewModel.Graph.cs",
+          "symbol": "YoloHelperApp.ViewModels"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_viewmodels_viewmodelbase_contains",
+      "from": "e_namespace_yolohelperapp_viewmodels",
+      "to": "e_viewmodelbase",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/AnalyzeViewModel.Graph.cs",
+          "symbol": "YoloHelperApp.ViewModels"
+        }
+      ]
+    },
+    {
+      "id": "r_analyzeviewmodel_trainrun_runs_arg:0",
+      "from": "e_analyzeviewmodel",
+      "to": "e_trainrun",
+      "type": "holds.one",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/AnalyzeViewModel.Graph.cs",
+          "symbol": "YoloHelperApp.ViewModels.AnalyzeViewModel",
+          "via": {
+            "member": "Runs",
+            "memberKind": "property",
+            "modifiers": [
+              "public",
+              "readonly"
+            ],
+            "text": "ObservableCollection<TrainRun>",
+            "path": [
+              "arg:0"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_analyzeviewmodel_trainrun_selectedrun",
+      "from": "e_analyzeviewmodel",
+      "to": "e_trainrun",
+      "type": "holds.one",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/AnalyzeViewModel.Graph.cs",
+          "symbol": "YoloHelperApp.ViewModels.AnalyzeViewModel",
+          "via": {
+            "member": "SelectedRun",
+            "memberKind": "property",
+            "modifiers": [
+              "public"
+            ],
+            "text": "TrainRun?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_analyzeviewmodel_trainrun_selectedrun_2",
+      "from": "e_analyzeviewmodel",
+      "to": "e_trainrun",
+      "type": "holds.one.internal",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/AnalyzeViewModel.Graph.cs",
+          "symbol": "YoloHelperApp.ViewModels.AnalyzeViewModel",
+          "via": {
+            "member": "_selectedRun",
+            "memberKind": "field",
+            "modifiers": [
+              "private"
+            ],
+            "text": "TrainRun?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_analyzeviewmodel_trainrun_newvalue",
+      "from": "e_analyzeviewmodel",
+      "to": "e_trainrun",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/AnalyzeViewModel.Graph.cs",
+          "symbol": "YoloHelperApp.ViewModels.AnalyzeViewModel",
+          "via": {
+            "member": "newValue",
+            "memberKind": "parameter",
+            "text": "TrainRun?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_analyzeviewmodel_trainrun_oldvalue",
+      "from": "e_analyzeviewmodel",
+      "to": "e_trainrun",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/AnalyzeViewModel.Graph.cs",
+          "symbol": "YoloHelperApp.ViewModels.AnalyzeViewModel",
+          "via": {
+            "member": "oldValue",
+            "memberKind": "parameter",
+            "text": "TrainRun?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_analyzeviewmodel_trainrun_run",
+      "from": "e_analyzeviewmodel",
+      "to": "e_trainrun",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/AnalyzeViewModel.Graph.cs",
+          "symbol": "YoloHelperApp.ViewModels.AnalyzeViewModel",
+          "via": {
+            "member": "run",
+            "memberKind": "parameter",
+            "text": "TrainRun"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_analyzeviewmodel_trainrun_value",
+      "from": "e_analyzeviewmodel",
+      "to": "e_trainrun",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/AnalyzeViewModel.Graph.cs",
+          "symbol": "YoloHelperApp.ViewModels.AnalyzeViewModel",
+          "via": {
+            "member": "value",
+            "memberKind": "parameter",
+            "text": "TrainRun?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_analyzeviewmodel_inferenceservice_inferenceservice",
+      "from": "e_analyzeviewmodel",
+      "to": "e_inferenceservice",
+      "type": "holds.one.internal",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/AnalyzeViewModel.Graph.cs",
+          "symbol": "YoloHelperApp.ViewModels.AnalyzeViewModel",
+          "via": {
+            "member": "_inferenceService",
+            "memberKind": "field",
+            "modifiers": [
+              "private",
+              "readonly"
+            ],
+            "text": "InferenceService"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_analyzeviewmodel_inferenceservice_inferenceservice_2",
+      "from": "e_analyzeviewmodel",
+      "to": "e_inferenceservice",
+      "type": "injects",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/AnalyzeViewModel.Graph.cs",
+          "symbol": "YoloHelperApp.ViewModels.AnalyzeViewModel",
+          "via": {
+            "member": "inferenceService",
+            "memberKind": "constructor",
+            "text": "InferenceService"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_analyzeviewmodel_projectservice_projectservice",
+      "from": "e_analyzeviewmodel",
+      "to": "e_projectservice",
+      "type": "holds.one.internal",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/AnalyzeViewModel.Graph.cs",
+          "symbol": "YoloHelperApp.ViewModels.AnalyzeViewModel",
+          "via": {
+            "member": "_projectService",
+            "memberKind": "field",
+            "modifiers": [
+              "private",
+              "readonly"
+            ],
+            "text": "ProjectService"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_analyzeviewmodel_projectservice_projectservice_2",
+      "from": "e_analyzeviewmodel",
+      "to": "e_projectservice",
+      "type": "injects",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/AnalyzeViewModel.Graph.cs",
+          "symbol": "YoloHelperApp.ViewModels.AnalyzeViewModel",
+          "via": {
+            "member": "projectService",
+            "memberKind": "constructor",
+            "text": "ProjectService"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_analyzeviewmodel_yoloservice_yoloservice",
+      "from": "e_analyzeviewmodel",
+      "to": "e_yoloservice",
+      "type": "holds.one.internal",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/AnalyzeViewModel.Graph.cs",
+          "symbol": "YoloHelperApp.ViewModels.AnalyzeViewModel",
+          "via": {
+            "member": "_yoloService",
+            "memberKind": "field",
+            "modifiers": [
+              "private",
+              "readonly"
+            ],
+            "text": "YoloService"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_analyzeviewmodel_yoloservice_yoloservice_2",
+      "from": "e_analyzeviewmodel",
+      "to": "e_yoloservice",
+      "type": "injects",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/AnalyzeViewModel.Graph.cs",
+          "symbol": "YoloHelperApp.ViewModels.AnalyzeViewModel",
+          "via": {
+            "member": "yoloService",
+            "memberKind": "constructor",
+            "text": "YoloService"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_analyzeviewmodel_exportviewmodel_exportvm",
+      "from": "e_analyzeviewmodel",
+      "to": "e_exportviewmodel",
+      "type": "holds.one",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/AnalyzeViewModel.Graph.cs",
+          "symbol": "YoloHelperApp.ViewModels.AnalyzeViewModel",
+          "via": {
+            "member": "ExportVM",
+            "memberKind": "property",
+            "modifiers": [
+              "public",
+              "readonly"
+            ],
+            "text": "ExportViewModel"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_analyzeviewmodel_inferencepreviewviewmodel_inferencevm",
+      "from": "e_analyzeviewmodel",
+      "to": "e_inferencepreviewviewmodel",
+      "type": "holds.one",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/AnalyzeViewModel.Graph.cs",
+          "symbol": "YoloHelperApp.ViewModels.AnalyzeViewModel",
+          "via": {
+            "member": "InferenceVM",
+            "memberKind": "property",
+            "modifiers": [
+              "public",
+              "readonly"
+            ],
+            "text": "InferencePreviewViewModel"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_analyzeviewmodel_metrictoggle_defaulttoggles_item",
+      "from": "e_analyzeviewmodel",
+      "to": "e_metrictoggle",
+      "type": "holds.many.internal",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/AnalyzeViewModel.Graph.cs",
+          "symbol": "YoloHelperApp.ViewModels.AnalyzeViewModel",
+          "via": {
+            "member": "DefaultToggles",
+            "memberKind": "field",
+            "modifiers": [
+              "private",
+              "readonly",
+              "static"
+            ],
+            "text": "List<MetricToggle>",
+            "path": [
+              "item"
+            ],
+            "cardinality": "many",
+            "mutability": "mutable"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_analyzeviewmodel_metrictoggle_lrmetrics_item",
+      "from": "e_analyzeviewmodel",
+      "to": "e_metrictoggle",
+      "type": "holds.many.ro",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/AnalyzeViewModel.Graph.cs",
+          "symbol": "YoloHelperApp.ViewModels.AnalyzeViewModel",
+          "via": {
+            "member": "LrMetrics",
+            "memberKind": "property",
+            "modifiers": [
+              "public",
+              "readonly"
+            ],
+            "text": "IReadOnlyList<MetricToggle>",
+            "path": [
+              "item"
+            ],
+            "cardinality": "many",
+            "mutability": "readonly"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_analyzeviewmodel_metrictoggle_metrictoggles_arg:0",
+      "from": "e_analyzeviewmodel",
+      "to": "e_metrictoggle",
+      "type": "holds.one",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/AnalyzeViewModel.Graph.cs",
+          "symbol": "YoloHelperApp.ViewModels.AnalyzeViewModel",
+          "via": {
+            "member": "MetricToggles",
+            "memberKind": "property",
+            "modifiers": [
+              "public",
+              "readonly"
+            ],
+            "text": "ObservableCollection<MetricToggle>",
+            "path": [
+              "arg:0"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_analyzeviewmodel_metrictoggle_othermetrics_item",
+      "from": "e_analyzeviewmodel",
+      "to": "e_metrictoggle",
+      "type": "holds.many.ro",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/AnalyzeViewModel.Graph.cs",
+          "symbol": "YoloHelperApp.ViewModels.AnalyzeViewModel",
+          "via": {
+            "member": "OtherMetrics",
+            "memberKind": "property",
+            "modifiers": [
+              "public",
+              "readonly"
+            ],
+            "text": "IEnumerable<MetricToggle>",
+            "path": [
+              "item"
+            ],
+            "cardinality": "many",
+            "mutability": "readonly"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_analyzeviewmodel_metrictoggle_performancemetrics_item",
+      "from": "e_analyzeviewmodel",
+      "to": "e_metrictoggle",
+      "type": "holds.many.ro",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/AnalyzeViewModel.Graph.cs",
+          "symbol": "YoloHelperApp.ViewModels.AnalyzeViewModel",
+          "via": {
+            "member": "PerformanceMetrics",
+            "memberKind": "property",
+            "modifiers": [
+              "public",
+              "readonly"
+            ],
+            "text": "IReadOnlyList<MetricToggle>",
+            "path": [
+              "item"
+            ],
+            "cardinality": "many",
+            "mutability": "readonly"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_analyzeviewmodel_metrictoggle_trainlossmetrics_item",
+      "from": "e_analyzeviewmodel",
+      "to": "e_metrictoggle",
+      "type": "holds.many.ro",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/AnalyzeViewModel.Graph.cs",
+          "symbol": "YoloHelperApp.ViewModels.AnalyzeViewModel",
+          "via": {
+            "member": "TrainLossMetrics",
+            "memberKind": "property",
+            "modifiers": [
+              "public",
+              "readonly"
+            ],
+            "text": "IReadOnlyList<MetricToggle>",
+            "path": [
+              "item"
+            ],
+            "cardinality": "many",
+            "mutability": "readonly"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_analyzeviewmodel_metrictoggle_vallossmetrics_item",
+      "from": "e_analyzeviewmodel",
+      "to": "e_metrictoggle",
+      "type": "holds.many.ro",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/AnalyzeViewModel.Graph.cs",
+          "symbol": "YoloHelperApp.ViewModels.AnalyzeViewModel",
+          "via": {
+            "member": "ValLossMetrics",
+            "memberKind": "property",
+            "modifiers": [
+              "public",
+              "readonly"
+            ],
+            "text": "IReadOnlyList<MetricToggle>",
+            "path": [
+              "item"
+            ],
+            "cardinality": "many",
+            "mutability": "readonly"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_analyzeviewmodel_viewmodelbase_extends",
+      "from": "e_analyzeviewmodel",
+      "to": "e_viewmodelbase",
+      "type": "extends",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/AnalyzeViewModel.Graph.cs",
+          "symbol": "YoloHelperApp.ViewModels.AnalyzeViewModel"
+        }
+      ]
+    },
+    {
+      "id": "r_augmentationviewmodel_augmentationprofile_profiles_arg:0",
+      "from": "e_augmentationviewmodel",
+      "to": "e_augmentationprofile",
+      "type": "holds.one",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/AugmentationViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.AugmentationViewModel",
+          "via": {
+            "member": "Profiles",
+            "memberKind": "property",
+            "modifiers": [
+              "public",
+              "readonly"
+            ],
+            "text": "ObservableCollection<AugmentationProfile>",
+            "path": [
+              "arg:0"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_augmentationviewmodel_augmentationprofile_selectedprofile",
+      "from": "e_augmentationviewmodel",
+      "to": "e_augmentationprofile",
+      "type": "holds.one",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/AugmentationViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.AugmentationViewModel",
+          "via": {
+            "member": "SelectedProfile",
+            "memberKind": "property",
+            "modifiers": [
+              "public"
+            ],
+            "text": "AugmentationProfile?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_augmentationviewmodel_augmentationprofile_selectedprofile_2",
+      "from": "e_augmentationviewmodel",
+      "to": "e_augmentationprofile",
+      "type": "holds.one.internal",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/AugmentationViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.AugmentationViewModel",
+          "via": {
+            "member": "_selectedProfile",
+            "memberKind": "field",
+            "modifiers": [
+              "private"
+            ],
+            "text": "AugmentationProfile?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_augmentationviewmodel_augmentationprofile_createdefaultprofiles_item",
+      "from": "e_augmentationviewmodel",
+      "to": "e_augmentationprofile",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/AugmentationViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.AugmentationViewModel",
+          "via": {
+            "member": "CreateDefaultProfiles",
+            "memberKind": "return",
+            "text": "AugmentationProfile[]",
+            "path": [
+              "item"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_augmentationviewmodel_augmentationprofile_newvalue",
+      "from": "e_augmentationviewmodel",
+      "to": "e_augmentationprofile",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/AugmentationViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.AugmentationViewModel",
+          "via": {
+            "member": "newValue",
+            "memberKind": "parameter",
+            "text": "AugmentationProfile?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_augmentationviewmodel_augmentationprofile_oldvalue",
+      "from": "e_augmentationviewmodel",
+      "to": "e_augmentationprofile",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/AugmentationViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.AugmentationViewModel",
+          "via": {
+            "member": "oldValue",
+            "memberKind": "parameter",
+            "text": "AugmentationProfile?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_augmentationviewmodel_augmentationprofile_value",
+      "from": "e_augmentationviewmodel",
+      "to": "e_augmentationprofile",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/AugmentationViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.AugmentationViewModel",
+          "via": {
+            "member": "value",
+            "memberKind": "parameter",
+            "text": "AugmentationProfile?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_augmentationviewmodel_projectsettings_settings",
+      "from": "e_augmentationviewmodel",
+      "to": "e_projectsettings",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/AugmentationViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.AugmentationViewModel",
+          "via": {
+            "member": "settings",
+            "memberKind": "parameter",
+            "text": "ProjectSettings"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_augmentationviewmodel_localizationservice_localization",
+      "from": "e_augmentationviewmodel",
+      "to": "e_localizationservice",
+      "type": "holds.one",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/AugmentationViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.AugmentationViewModel",
+          "via": {
+            "member": "Localization",
+            "memberKind": "property",
+            "modifiers": [
+              "public",
+              "readonly"
+            ],
+            "text": "LocalizationService"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_augmentationviewmodel_projectservice_projectservice",
+      "from": "e_augmentationviewmodel",
+      "to": "e_projectservice",
+      "type": "holds.one.internal",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/AugmentationViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.AugmentationViewModel",
+          "via": {
+            "member": "_projectService",
+            "memberKind": "field",
+            "modifiers": [
+              "private",
+              "readonly"
+            ],
+            "text": "ProjectService"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_augmentationviewmodel_projectservice_projectservice_2",
+      "from": "e_augmentationviewmodel",
+      "to": "e_projectservice",
+      "type": "injects",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/AugmentationViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.AugmentationViewModel",
+          "via": {
+            "member": "projectService",
+            "memberKind": "constructor",
+            "text": "ProjectService"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_augmentationviewmodel_viewmodelbase_extends",
+      "from": "e_augmentationviewmodel",
+      "to": "e_viewmodelbase",
+      "type": "extends",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/AugmentationViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.AugmentationViewModel"
+        }
+      ]
+    },
+    {
+      "id": "r_datasetviewmodel_datasetservice_datasetservice",
+      "from": "e_datasetviewmodel",
+      "to": "e_datasetservice",
+      "type": "holds.one.internal",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/DatasetViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.DatasetViewModel",
+          "via": {
+            "member": "_datasetService",
+            "memberKind": "field",
+            "modifiers": [
+              "private",
+              "readonly"
+            ],
+            "text": "DatasetService"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_datasetviewmodel_datasetservice_datasetservice_2",
+      "from": "e_datasetviewmodel",
+      "to": "e_datasetservice",
+      "type": "injects",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/DatasetViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.DatasetViewModel",
+          "via": {
+            "member": "datasetService",
+            "memberKind": "constructor",
+            "text": "DatasetService"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_datasetviewmodel_classinfoitem_classes_arg:0",
+      "from": "e_datasetviewmodel",
+      "to": "e_classinfoitem",
+      "type": "holds.one",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/DatasetViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.DatasetViewModel",
+          "via": {
+            "member": "Classes",
+            "memberKind": "property",
+            "modifiers": [
+              "public",
+              "readonly"
+            ],
+            "text": "ObservableCollection<ClassInfoItem>",
+            "path": [
+              "arg:0"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_datasetviewmodel_viewmodelbase_extends",
+      "from": "e_datasetviewmodel",
+      "to": "e_viewmodelbase",
+      "type": "extends",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/DatasetViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.DatasetViewModel"
+        }
+      ]
+    },
+    {
+      "id": "r_exportviewmodel_exportprofile_profiles_arg:0",
+      "from": "e_exportviewmodel",
+      "to": "e_exportprofile",
+      "type": "holds.one",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/ExportViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.ExportViewModel",
+          "via": {
+            "member": "Profiles",
+            "memberKind": "property",
+            "modifiers": [
+              "public",
+              "readonly"
+            ],
+            "text": "ObservableCollection<ExportProfile>",
+            "path": [
+              "arg:0"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_exportviewmodel_exportprofile_selectedprofile",
+      "from": "e_exportviewmodel",
+      "to": "e_exportprofile",
+      "type": "holds.one",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/ExportViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.ExportViewModel",
+          "via": {
+            "member": "SelectedProfile",
+            "memberKind": "property",
+            "modifiers": [
+              "public"
+            ],
+            "text": "ExportProfile?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_exportviewmodel_exportprofile_selectedprofile_2",
+      "from": "e_exportviewmodel",
+      "to": "e_exportprofile",
+      "type": "holds.one.internal",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/ExportViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.ExportViewModel",
+          "via": {
+            "member": "_selectedProfile",
+            "memberKind": "field",
+            "modifiers": [
+              "private"
+            ],
+            "text": "ExportProfile?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_exportviewmodel_exportprofile_newvalue",
+      "from": "e_exportviewmodel",
+      "to": "e_exportprofile",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/ExportViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.ExportViewModel",
+          "via": {
+            "member": "newValue",
+            "memberKind": "parameter",
+            "text": "ExportProfile?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_exportviewmodel_exportprofile_oldvalue",
+      "from": "e_exportviewmodel",
+      "to": "e_exportprofile",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/ExportViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.ExportViewModel",
+          "via": {
+            "member": "oldValue",
+            "memberKind": "parameter",
+            "text": "ExportProfile?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_exportviewmodel_exportprofile_p",
+      "from": "e_exportviewmodel",
+      "to": "e_exportprofile",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/ExportViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.ExportViewModel",
+          "via": {
+            "member": "p",
+            "memberKind": "parameter",
+            "text": "ExportProfile"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_exportviewmodel_exportprofile_profilestoexport_item",
+      "from": "e_exportviewmodel",
+      "to": "e_exportprofile",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/ExportViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.ExportViewModel",
+          "via": {
+            "member": "profilesToExport",
+            "memberKind": "parameter",
+            "text": "List<ExportProfile>",
+            "path": [
+              "item"
+            ],
+            "cardinality": "many",
+            "mutability": "mutable"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_exportviewmodel_exportprofile_value",
+      "from": "e_exportviewmodel",
+      "to": "e_exportprofile",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/ExportViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.ExportViewModel",
+          "via": {
+            "member": "value",
+            "memberKind": "parameter",
+            "text": "ExportProfile?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_exportviewmodel_projectsettings_settings",
+      "from": "e_exportviewmodel",
+      "to": "e_projectsettings",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/ExportViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.ExportViewModel",
+          "via": {
+            "member": "settings",
+            "memberKind": "parameter",
+            "text": "ProjectSettings"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_exportviewmodel_trainrun_selectedrun",
+      "from": "e_exportviewmodel",
+      "to": "e_trainrun",
+      "type": "holds.one",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/ExportViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.ExportViewModel",
+          "via": {
+            "member": "SelectedRun",
+            "memberKind": "property",
+            "modifiers": [
+              "public"
+            ],
+            "text": "TrainRun?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_exportviewmodel_trainrun_selectedrun_2",
+      "from": "e_exportviewmodel",
+      "to": "e_trainrun",
+      "type": "holds.one.internal",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/ExportViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.ExportViewModel",
+          "via": {
+            "member": "_selectedRun",
+            "memberKind": "field",
+            "modifiers": [
+              "private"
+            ],
+            "text": "TrainRun?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_exportviewmodel_trainrun_newvalue",
+      "from": "e_exportviewmodel",
+      "to": "e_trainrun",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/ExportViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.ExportViewModel",
+          "via": {
+            "member": "newValue",
+            "memberKind": "parameter",
+            "text": "TrainRun?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_exportviewmodel_trainrun_oldvalue",
+      "from": "e_exportviewmodel",
+      "to": "e_trainrun",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/ExportViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.ExportViewModel",
+          "via": {
+            "member": "oldValue",
+            "memberKind": "parameter",
+            "text": "TrainRun?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_exportviewmodel_trainrun_value",
+      "from": "e_exportviewmodel",
+      "to": "e_trainrun",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/ExportViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.ExportViewModel",
+          "via": {
+            "member": "value",
+            "memberKind": "parameter",
+            "text": "TrainRun?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_exportviewmodel_projectservice_projectservice",
+      "from": "e_exportviewmodel",
+      "to": "e_projectservice",
+      "type": "holds.one.internal",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/ExportViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.ExportViewModel",
+          "via": {
+            "member": "_projectService",
+            "memberKind": "field",
+            "modifiers": [
+              "private",
+              "readonly"
+            ],
+            "text": "ProjectService"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_exportviewmodel_projectservice_projectservice_2",
+      "from": "e_exportviewmodel",
+      "to": "e_projectservice",
+      "type": "injects",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/ExportViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.ExportViewModel",
+          "via": {
+            "member": "projectService",
+            "memberKind": "constructor",
+            "text": "ProjectService"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_exportviewmodel_yoloservice_yoloservice",
+      "from": "e_exportviewmodel",
+      "to": "e_yoloservice",
+      "type": "holds.one.internal",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/ExportViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.ExportViewModel",
+          "via": {
+            "member": "_yoloService",
+            "memberKind": "field",
+            "modifiers": [
+              "private",
+              "readonly"
+            ],
+            "text": "YoloService"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_exportviewmodel_yoloservice_yoloservice_2",
+      "from": "e_exportviewmodel",
+      "to": "e_yoloservice",
+      "type": "injects",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/ExportViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.ExportViewModel",
+          "via": {
+            "member": "yoloService",
+            "memberKind": "constructor",
+            "text": "YoloService"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_exportviewmodel_viewmodelbase_extends",
+      "from": "e_exportviewmodel",
+      "to": "e_viewmodelbase",
+      "type": "extends",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/ExportViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.ExportViewModel"
+        }
+      ]
+    },
+    {
+      "id": "r_inferencepreviewviewmodel_trainrun_selectedrun",
+      "from": "e_inferencepreviewviewmodel",
+      "to": "e_trainrun",
+      "type": "holds.one",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/InferencePreviewViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.InferencePreviewViewModel",
+          "via": {
+            "member": "SelectedRun",
+            "memberKind": "property",
+            "modifiers": [
+              "public"
+            ],
+            "text": "TrainRun?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_inferencepreviewviewmodel_trainrun_selectedrun_2",
+      "from": "e_inferencepreviewviewmodel",
+      "to": "e_trainrun",
+      "type": "holds.one.internal",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/InferencePreviewViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.InferencePreviewViewModel",
+          "via": {
+            "member": "_selectedRun",
+            "memberKind": "field",
+            "modifiers": [
+              "private"
+            ],
+            "text": "TrainRun?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_inferencepreviewviewmodel_trainrun_newvalue",
+      "from": "e_inferencepreviewviewmodel",
+      "to": "e_trainrun",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/InferencePreviewViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.InferencePreviewViewModel",
+          "via": {
+            "member": "newValue",
+            "memberKind": "parameter",
+            "text": "TrainRun?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_inferencepreviewviewmodel_trainrun_oldvalue",
+      "from": "e_inferencepreviewviewmodel",
+      "to": "e_trainrun",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/InferencePreviewViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.InferencePreviewViewModel",
+          "via": {
+            "member": "oldValue",
+            "memberKind": "parameter",
+            "text": "TrainRun?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_inferencepreviewviewmodel_trainrun_value",
+      "from": "e_inferencepreviewviewmodel",
+      "to": "e_trainrun",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/InferencePreviewViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.InferencePreviewViewModel",
+          "via": {
+            "member": "value",
+            "memberKind": "parameter",
+            "text": "TrainRun?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_inferencepreviewviewmodel_datasetservice_datasetservice",
+      "from": "e_inferencepreviewviewmodel",
+      "to": "e_datasetservice",
+      "type": "holds.one.internal",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/InferencePreviewViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.InferencePreviewViewModel",
+          "via": {
+            "member": "_datasetService",
+            "memberKind": "field",
+            "modifiers": [
+              "private",
+              "readonly"
+            ],
+            "text": "DatasetService"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_inferencepreviewviewmodel_inferenceservice_inferenceservice",
+      "from": "e_inferencepreviewviewmodel",
+      "to": "e_inferenceservice",
+      "type": "holds.one.internal",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/InferencePreviewViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.InferencePreviewViewModel",
+          "via": {
+            "member": "_inferenceService",
+            "memberKind": "field",
+            "modifiers": [
+              "private",
+              "readonly"
+            ],
+            "text": "InferenceService"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_inferencepreviewviewmodel_inferenceservice_inferenceservice_2",
+      "from": "e_inferencepreviewviewmodel",
+      "to": "e_inferenceservice",
+      "type": "injects",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/InferencePreviewViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.InferencePreviewViewModel",
+          "via": {
+            "member": "inferenceService",
+            "memberKind": "constructor",
+            "text": "InferenceService"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_inferencepreviewviewmodel_prediction_detections_arg:0",
+      "from": "e_inferencepreviewviewmodel",
+      "to": "e_prediction",
+      "type": "holds.one",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/InferencePreviewViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.InferencePreviewViewModel",
+          "via": {
+            "member": "Detections",
+            "memberKind": "property",
+            "modifiers": [
+              "public",
+              "readonly"
+            ],
+            "text": "ObservableCollection<Prediction>",
+            "path": [
+              "arg:0"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_inferencepreviewviewmodel_projectservice_projectservice",
+      "from": "e_inferencepreviewviewmodel",
+      "to": "e_projectservice",
+      "type": "holds.one.internal",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/InferencePreviewViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.InferencePreviewViewModel",
+          "via": {
+            "member": "_projectService",
+            "memberKind": "field",
+            "modifiers": [
+              "private",
+              "readonly"
+            ],
+            "text": "ProjectService"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_inferencepreviewviewmodel_projectservice_projectservice_2",
+      "from": "e_inferencepreviewviewmodel",
+      "to": "e_projectservice",
+      "type": "injects",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/InferencePreviewViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.InferencePreviewViewModel",
+          "via": {
+            "member": "projectService",
+            "memberKind": "constructor",
+            "text": "ProjectService"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_inferencepreviewviewmodel_thumbnailitem_imagefiles_item",
+      "from": "e_inferencepreviewviewmodel",
+      "to": "e_thumbnailitem",
+      "type": "holds.many",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/InferencePreviewViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.InferencePreviewViewModel",
+          "via": {
+            "member": "ImageFiles",
+            "memberKind": "property",
+            "modifiers": [
+              "public"
+            ],
+            "text": "List<ThumbnailItem>",
+            "path": [
+              "item"
+            ],
+            "cardinality": "many",
+            "mutability": "mutable"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_inferencepreviewviewmodel_thumbnailitem_imagerows_item_item",
+      "from": "e_inferencepreviewviewmodel",
+      "to": "e_thumbnailitem",
+      "type": "holds.many",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/InferencePreviewViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.InferencePreviewViewModel",
+          "via": {
+            "member": "ImageRows",
+            "memberKind": "property",
+            "modifiers": [
+              "public"
+            ],
+            "text": "List<List<ThumbnailItem>>",
+            "path": [
+              "item",
+              "item"
+            ],
+            "cardinality": "many",
+            "mutability": "mutable"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_inferencepreviewviewmodel_thumbnailitem_selectedimage",
+      "from": "e_inferencepreviewviewmodel",
+      "to": "e_thumbnailitem",
+      "type": "holds.one",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/InferencePreviewViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.InferencePreviewViewModel",
+          "via": {
+            "member": "SelectedImage",
+            "memberKind": "property",
+            "modifiers": [
+              "public"
+            ],
+            "text": "ThumbnailItem?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_inferencepreviewviewmodel_thumbnailitem_imagefiles_item_2",
+      "from": "e_inferencepreviewviewmodel",
+      "to": "e_thumbnailitem",
+      "type": "holds.many.internal",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/InferencePreviewViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.InferencePreviewViewModel",
+          "via": {
+            "member": "_imageFiles",
+            "memberKind": "field",
+            "modifiers": [
+              "private"
+            ],
+            "text": "List<ThumbnailItem>",
+            "path": [
+              "item"
+            ],
+            "cardinality": "many",
+            "mutability": "mutable"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_inferencepreviewviewmodel_thumbnailitem_imagerows_item_item_2",
+      "from": "e_inferencepreviewviewmodel",
+      "to": "e_thumbnailitem",
+      "type": "holds.many.internal",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/InferencePreviewViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.InferencePreviewViewModel",
+          "via": {
+            "member": "_imageRows",
+            "memberKind": "field",
+            "modifiers": [
+              "private"
+            ],
+            "text": "List<List<ThumbnailItem>>",
+            "path": [
+              "item",
+              "item"
+            ],
+            "cardinality": "many",
+            "mutability": "mutable"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_inferencepreviewviewmodel_thumbnailitem_selectedimage_2",
+      "from": "e_inferencepreviewviewmodel",
+      "to": "e_thumbnailitem",
+      "type": "holds.one.internal",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/InferencePreviewViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.InferencePreviewViewModel",
+          "via": {
+            "member": "_selectedImage",
+            "memberKind": "field",
+            "modifiers": [
+              "private"
+            ],
+            "text": "ThumbnailItem?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_inferencepreviewviewmodel_thumbnailitem_item",
+      "from": "e_inferencepreviewviewmodel",
+      "to": "e_thumbnailitem",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/InferencePreviewViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.InferencePreviewViewModel",
+          "via": {
+            "member": "item",
+            "memberKind": "parameter",
+            "text": "ThumbnailItem"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_inferencepreviewviewmodel_thumbnailitem_newvalue",
+      "from": "e_inferencepreviewviewmodel",
+      "to": "e_thumbnailitem",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/InferencePreviewViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.InferencePreviewViewModel",
+          "via": {
+            "member": "newValue",
+            "memberKind": "parameter",
+            "text": "ThumbnailItem?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_inferencepreviewviewmodel_thumbnailitem_newvalue_item",
+      "from": "e_inferencepreviewviewmodel",
+      "to": "e_thumbnailitem",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/InferencePreviewViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.InferencePreviewViewModel",
+          "via": {
+            "member": "newValue",
+            "memberKind": "parameter",
+            "text": "List<ThumbnailItem>",
+            "path": [
+              "item"
+            ],
+            "cardinality": "many",
+            "mutability": "mutable"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_inferencepreviewviewmodel_thumbnailitem_newvalue_item_item",
+      "from": "e_inferencepreviewviewmodel",
+      "to": "e_thumbnailitem",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/InferencePreviewViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.InferencePreviewViewModel",
+          "via": {
+            "member": "newValue",
+            "memberKind": "parameter",
+            "text": "List<List<ThumbnailItem>>",
+            "path": [
+              "item",
+              "item"
+            ],
+            "cardinality": "many",
+            "mutability": "mutable"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_inferencepreviewviewmodel_thumbnailitem_oldvalue",
+      "from": "e_inferencepreviewviewmodel",
+      "to": "e_thumbnailitem",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/InferencePreviewViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.InferencePreviewViewModel",
+          "via": {
+            "member": "oldValue",
+            "memberKind": "parameter",
+            "text": "ThumbnailItem?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_inferencepreviewviewmodel_thumbnailitem_oldvalue_item",
+      "from": "e_inferencepreviewviewmodel",
+      "to": "e_thumbnailitem",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/InferencePreviewViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.InferencePreviewViewModel",
+          "via": {
+            "member": "oldValue",
+            "memberKind": "parameter",
+            "text": "List<ThumbnailItem>?",
+            "path": [
+              "item"
+            ],
+            "cardinality": "many",
+            "mutability": "mutable"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_inferencepreviewviewmodel_thumbnailitem_oldvalue_item_item",
+      "from": "e_inferencepreviewviewmodel",
+      "to": "e_thumbnailitem",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/InferencePreviewViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.InferencePreviewViewModel",
+          "via": {
+            "member": "oldValue",
+            "memberKind": "parameter",
+            "text": "List<List<ThumbnailItem>>?",
+            "path": [
+              "item",
+              "item"
+            ],
+            "cardinality": "many",
+            "mutability": "mutable"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_inferencepreviewviewmodel_thumbnailitem_value",
+      "from": "e_inferencepreviewviewmodel",
+      "to": "e_thumbnailitem",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/InferencePreviewViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.InferencePreviewViewModel",
+          "via": {
+            "member": "value",
+            "memberKind": "parameter",
+            "text": "ThumbnailItem?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_inferencepreviewviewmodel_thumbnailitem_value_item",
+      "from": "e_inferencepreviewviewmodel",
+      "to": "e_thumbnailitem",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/InferencePreviewViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.InferencePreviewViewModel",
+          "via": {
+            "member": "value",
+            "memberKind": "parameter",
+            "text": "List<ThumbnailItem>",
+            "path": [
+              "item"
+            ],
+            "cardinality": "many",
+            "mutability": "mutable"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_inferencepreviewviewmodel_thumbnailitem_value_item_item",
+      "from": "e_inferencepreviewviewmodel",
+      "to": "e_thumbnailitem",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/InferencePreviewViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.InferencePreviewViewModel",
+          "via": {
+            "member": "value",
+            "memberKind": "parameter",
+            "text": "List<List<ThumbnailItem>>",
+            "path": [
+              "item",
+              "item"
+            ],
+            "cardinality": "many",
+            "mutability": "mutable"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_inferencepreviewviewmodel_yoloservice_yoloservice",
+      "from": "e_inferencepreviewviewmodel",
+      "to": "e_yoloservice",
+      "type": "holds.one.internal",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/InferencePreviewViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.InferencePreviewViewModel",
+          "via": {
+            "member": "_yoloService",
+            "memberKind": "field",
+            "modifiers": [
+              "private",
+              "readonly"
+            ],
+            "text": "YoloService"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_inferencepreviewviewmodel_yoloservice_yoloservice_2",
+      "from": "e_inferencepreviewviewmodel",
+      "to": "e_yoloservice",
+      "type": "injects",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/InferencePreviewViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.InferencePreviewViewModel",
+          "via": {
+            "member": "yoloService",
+            "memberKind": "constructor",
+            "text": "YoloService"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_inferencepreviewviewmodel_viewmodelbase_extends",
+      "from": "e_inferencepreviewviewmodel",
+      "to": "e_viewmodelbase",
+      "type": "extends",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/InferencePreviewViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.InferencePreviewViewModel"
+        }
+      ]
+    },
+    {
+      "id": "r_mainwindowviewmodel_appsettingsservice_appsettings",
+      "from": "e_mainwindowviewmodel",
+      "to": "e_appsettingsservice",
+      "type": "holds.one",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/MainWindowViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.MainWindowViewModel",
+          "via": {
+            "member": "AppSettings",
+            "memberKind": "property",
+            "modifiers": [
+              "public",
+              "readonly"
+            ],
+            "text": "AppSettingsService"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_mainwindowviewmodel_datasetservice_datasetservice",
+      "from": "e_mainwindowviewmodel",
+      "to": "e_datasetservice",
+      "type": "holds.one.internal",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/MainWindowViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.MainWindowViewModel",
+          "via": {
+            "member": "_datasetService",
+            "memberKind": "field",
+            "modifiers": [
+              "private",
+              "readonly"
+            ],
+            "text": "DatasetService"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_mainwindowviewmodel_environmentservice_environmentservice",
+      "from": "e_mainwindowviewmodel",
+      "to": "e_environmentservice",
+      "type": "holds.one.internal",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/MainWindowViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.MainWindowViewModel",
+          "via": {
+            "member": "_environmentService",
+            "memberKind": "field",
+            "modifiers": [
+              "private",
+              "readonly"
+            ],
+            "text": "EnvironmentService"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_mainwindowviewmodel_inferenceservice_inferenceservice",
+      "from": "e_mainwindowviewmodel",
+      "to": "e_inferenceservice",
+      "type": "holds.one.internal",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/MainWindowViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.MainWindowViewModel",
+          "via": {
+            "member": "_inferenceService",
+            "memberKind": "field",
+            "modifiers": [
+              "private",
+              "readonly"
+            ],
+            "text": "InferenceService"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_mainwindowviewmodel_localizationservice_localization",
+      "from": "e_mainwindowviewmodel",
+      "to": "e_localizationservice",
+      "type": "holds.one",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/MainWindowViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.MainWindowViewModel",
+          "via": {
+            "member": "Localization",
+            "memberKind": "property",
+            "modifiers": [
+              "public",
+              "readonly"
+            ],
+            "text": "LocalizationService"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_mainwindowviewmodel_projectservice_projectservice",
+      "from": "e_mainwindowviewmodel",
+      "to": "e_projectservice",
+      "type": "holds.one.internal",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/MainWindowViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.MainWindowViewModel",
+          "via": {
+            "member": "_projectService",
+            "memberKind": "field",
+            "modifiers": [
+              "private",
+              "readonly"
+            ],
+            "text": "ProjectService"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_mainwindowviewmodel_yoloservice_yoloservice",
+      "from": "e_mainwindowviewmodel",
+      "to": "e_yoloservice",
+      "type": "holds.one.internal",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/MainWindowViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.MainWindowViewModel",
+          "via": {
+            "member": "_yoloService",
+            "memberKind": "field",
+            "modifiers": [
+              "private",
+              "readonly"
+            ],
+            "text": "YoloService"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_mainwindowviewmodel_analyzeviewmodel_analyzevm",
+      "from": "e_mainwindowviewmodel",
+      "to": "e_analyzeviewmodel",
+      "type": "holds.one",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/MainWindowViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.MainWindowViewModel",
+          "via": {
+            "member": "AnalyzeVM",
+            "memberKind": "property",
+            "modifiers": [
+              "public",
+              "readonly"
+            ],
+            "text": "AnalyzeViewModel"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_mainwindowviewmodel_augmentationviewmodel_augmentationvm",
+      "from": "e_mainwindowviewmodel",
+      "to": "e_augmentationviewmodel",
+      "type": "holds.one",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/MainWindowViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.MainWindowViewModel",
+          "via": {
+            "member": "AugmentationVM",
+            "memberKind": "property",
+            "modifiers": [
+              "public",
+              "readonly"
+            ],
+            "text": "AugmentationViewModel"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_mainwindowviewmodel_datasetviewmodel_datasetvm",
+      "from": "e_mainwindowviewmodel",
+      "to": "e_datasetviewmodel",
+      "type": "holds.one",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/MainWindowViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.MainWindowViewModel",
+          "via": {
+            "member": "DatasetVM",
+            "memberKind": "property",
+            "modifiers": [
+              "public",
+              "readonly"
+            ],
+            "text": "DatasetViewModel"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_mainwindowviewmodel_setupviewmodel_setupvm",
+      "from": "e_mainwindowviewmodel",
+      "to": "e_setupviewmodel",
+      "type": "holds.one",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/MainWindowViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.MainWindowViewModel",
+          "via": {
+            "member": "SetupVM",
+            "memberKind": "property",
+            "modifiers": [
+              "public",
+              "readonly"
+            ],
+            "text": "SetupViewModel"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_mainwindowviewmodel_systemviewmodel_systemvm",
+      "from": "e_mainwindowviewmodel",
+      "to": "e_systemviewmodel",
+      "type": "holds.one",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/MainWindowViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.MainWindowViewModel",
+          "via": {
+            "member": "SystemVM",
+            "memberKind": "property",
+            "modifiers": [
+              "public",
+              "readonly"
+            ],
+            "text": "SystemViewModel"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_mainwindowviewmodel_viewmodelbase_extends",
+      "from": "e_mainwindowviewmodel",
+      "to": "e_viewmodelbase",
+      "type": "extends",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/MainWindowViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.MainWindowViewModel"
+        }
+      ]
+    },
+    {
+      "id": "r_setupviewmodel_augmentationprofile_augmentationprofiles_arg:0",
+      "from": "e_setupviewmodel",
+      "to": "e_augmentationprofile",
+      "type": "holds.one",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/SetupViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.SetupViewModel",
+          "via": {
+            "member": "AugmentationProfiles",
+            "memberKind": "property",
+            "modifiers": [
+              "public",
+              "readonly"
+            ],
+            "text": "ObservableCollection<AugmentationProfile>",
+            "path": [
+              "arg:0"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_setupviewmodel_augmentationprofile_selectedaugmentationprofile",
+      "from": "e_setupviewmodel",
+      "to": "e_augmentationprofile",
+      "type": "holds.one",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/SetupViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.SetupViewModel",
+          "via": {
+            "member": "SelectedAugmentationProfile",
+            "memberKind": "property",
+            "modifiers": [
+              "public"
+            ],
+            "text": "AugmentationProfile?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_setupviewmodel_augmentationprofile_selectedaugmentationprofile_2",
+      "from": "e_setupviewmodel",
+      "to": "e_augmentationprofile",
+      "type": "holds.one.internal",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/SetupViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.SetupViewModel",
+          "via": {
+            "member": "_selectedAugmentationProfile",
+            "memberKind": "field",
+            "modifiers": [
+              "private"
+            ],
+            "text": "AugmentationProfile?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_setupviewmodel_augmentationprofile_newvalue",
+      "from": "e_setupviewmodel",
+      "to": "e_augmentationprofile",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/SetupViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.SetupViewModel",
+          "via": {
+            "member": "newValue",
+            "memberKind": "parameter",
+            "text": "AugmentationProfile?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_setupviewmodel_augmentationprofile_oldvalue",
+      "from": "e_setupviewmodel",
+      "to": "e_augmentationprofile",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/SetupViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.SetupViewModel",
+          "via": {
+            "member": "oldValue",
+            "memberKind": "parameter",
+            "text": "AugmentationProfile?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_setupviewmodel_augmentationprofile_value",
+      "from": "e_setupviewmodel",
+      "to": "e_augmentationprofile",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/SetupViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.SetupViewModel",
+          "via": {
+            "member": "value",
+            "memberKind": "parameter",
+            "text": "AugmentationProfile?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_setupviewmodel_projectsettings_s",
+      "from": "e_setupviewmodel",
+      "to": "e_projectsettings",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/SetupViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.SetupViewModel",
+          "via": {
+            "member": "s",
+            "memberKind": "parameter",
+            "text": "ProjectSettings"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_setupviewmodel_projectservice_projectservice",
+      "from": "e_setupviewmodel",
+      "to": "e_projectservice",
+      "type": "holds.one.internal",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/SetupViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.SetupViewModel",
+          "via": {
+            "member": "_projectService",
+            "memberKind": "field",
+            "modifiers": [
+              "private",
+              "readonly"
+            ],
+            "text": "ProjectService"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_setupviewmodel_projectservice_projectservice_2",
+      "from": "e_setupviewmodel",
+      "to": "e_projectservice",
+      "type": "injects",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/SetupViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.SetupViewModel",
+          "via": {
+            "member": "projectService",
+            "memberKind": "constructor",
+            "text": "ProjectService"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_setupviewmodel_yoloservice_yoloservice",
+      "from": "e_setupviewmodel",
+      "to": "e_yoloservice",
+      "type": "holds.one.internal",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/SetupViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.SetupViewModel",
+          "via": {
+            "member": "_yoloService",
+            "memberKind": "field",
+            "modifiers": [
+              "private",
+              "readonly"
+            ],
+            "text": "YoloService"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_setupviewmodel_yoloservice_yoloservice_2",
+      "from": "e_setupviewmodel",
+      "to": "e_yoloservice",
+      "type": "injects",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/SetupViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.SetupViewModel",
+          "via": {
+            "member": "yoloService",
+            "memberKind": "constructor",
+            "text": "YoloService"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_setupviewmodel_augmentationviewmodel_augmentationvm",
+      "from": "e_setupviewmodel",
+      "to": "e_augmentationviewmodel",
+      "type": "holds.one.internal",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/SetupViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.SetupViewModel",
+          "via": {
+            "member": "_augmentationVM",
+            "memberKind": "field",
+            "modifiers": [
+              "private",
+              "readonly"
+            ],
+            "text": "AugmentationViewModel"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_setupviewmodel_augmentationviewmodel_augmentationvm_2",
+      "from": "e_setupviewmodel",
+      "to": "e_augmentationviewmodel",
+      "type": "injects",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/SetupViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.SetupViewModel",
+          "via": {
+            "member": "augmentationVM",
+            "memberKind": "constructor",
+            "text": "AugmentationViewModel"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_setupviewmodel_modelsizeoption_contains",
+      "from": "e_setupviewmodel",
+      "to": "e_modelsizeoption",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/SetupViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.SetupViewModel"
+        }
+      ]
+    },
+    {
+      "id": "r_setupviewmodel_modelsizeoption_availablesizes_item",
+      "from": "e_setupviewmodel",
+      "to": "e_modelsizeoption",
+      "type": "holds.many",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/SetupViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.SetupViewModel",
+          "via": {
+            "member": "AvailableSizes",
+            "memberKind": "property",
+            "modifiers": [
+              "public",
+              "readonly"
+            ],
+            "text": "List<ModelSizeOption>",
+            "path": [
+              "item"
+            ],
+            "cardinality": "many",
+            "mutability": "mutable"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_setupviewmodel_modelsizeoption_modelsize",
+      "from": "e_setupviewmodel",
+      "to": "e_modelsizeoption",
+      "type": "holds.one",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/SetupViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.SetupViewModel",
+          "via": {
+            "member": "ModelSize",
+            "memberKind": "property",
+            "modifiers": [
+              "public"
+            ],
+            "text": "ModelSizeOption"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_setupviewmodel_modelsizeoption_modelsize_2",
+      "from": "e_setupviewmodel",
+      "to": "e_modelsizeoption",
+      "type": "holds.one.internal",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/SetupViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.SetupViewModel",
+          "via": {
+            "member": "_modelSize",
+            "memberKind": "field",
+            "modifiers": [
+              "private"
+            ],
+            "text": "ModelSizeOption"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_setupviewmodel_modelsizeoption_newvalue",
+      "from": "e_setupviewmodel",
+      "to": "e_modelsizeoption",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/SetupViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.SetupViewModel",
+          "via": {
+            "member": "newValue",
+            "memberKind": "parameter",
+            "text": "ModelSizeOption"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_setupviewmodel_modelsizeoption_oldvalue",
+      "from": "e_setupviewmodel",
+      "to": "e_modelsizeoption",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/SetupViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.SetupViewModel",
+          "via": {
+            "member": "oldValue",
+            "memberKind": "parameter",
+            "text": "ModelSizeOption?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_setupviewmodel_modelsizeoption_value",
+      "from": "e_setupviewmodel",
+      "to": "e_modelsizeoption",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/SetupViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.SetupViewModel",
+          "via": {
+            "member": "value",
+            "memberKind": "parameter",
+            "text": "ModelSizeOption"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_setupviewmodel_viewmodelbase_extends",
+      "from": "e_setupviewmodel",
+      "to": "e_viewmodelbase",
+      "type": "extends",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/SetupViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.SetupViewModel"
+        }
+      ]
+    },
+    {
+      "id": "r_systemviewmodel_environmentservice_envservice",
+      "from": "e_systemviewmodel",
+      "to": "e_environmentservice",
+      "type": "holds.one.internal",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/SystemViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.SystemViewModel",
+          "via": {
+            "member": "_envService",
+            "memberKind": "field",
+            "modifiers": [
+              "private",
+              "readonly"
+            ],
+            "text": "EnvironmentService"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_systemviewmodel_environmentservice_envservice_2",
+      "from": "e_systemviewmodel",
+      "to": "e_environmentservice",
+      "type": "injects",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/SystemViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.SystemViewModel",
+          "via": {
+            "member": "envService",
+            "memberKind": "constructor",
+            "text": "EnvironmentService"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_systemviewmodel_localizationservice_localization",
+      "from": "e_systemviewmodel",
+      "to": "e_localizationservice",
+      "type": "holds.one",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/SystemViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.SystemViewModel",
+          "via": {
+            "member": "Localization",
+            "memberKind": "property",
+            "modifiers": [
+              "public",
+              "readonly"
+            ],
+            "text": "LocalizationService"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_systemviewmodel_viewmodelbase_extends",
+      "from": "e_systemviewmodel",
+      "to": "e_viewmodelbase",
+      "type": "extends",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/SystemViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.SystemViewModel"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_views_analyzeview_contains",
+      "from": "e_namespace_yolohelperapp_views",
+      "to": "e_analyzeview",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Views/AnalyzeView.axaml.cs",
+          "symbol": "YoloHelperApp.Views"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_views_augmentationview_contains",
+      "from": "e_namespace_yolohelperapp_views",
+      "to": "e_augmentationview",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Views/AnalyzeView.axaml.cs",
+          "symbol": "YoloHelperApp.Views"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_views_datasetview_contains",
+      "from": "e_namespace_yolohelperapp_views",
+      "to": "e_datasetview",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Views/AnalyzeView.axaml.cs",
+          "symbol": "YoloHelperApp.Views"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_views_exportview_contains",
+      "from": "e_namespace_yolohelperapp_views",
+      "to": "e_exportview",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Views/AnalyzeView.axaml.cs",
+          "symbol": "YoloHelperApp.Views"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_views_imageviewerwindow_contains",
+      "from": "e_namespace_yolohelperapp_views",
+      "to": "e_imageviewerwindow",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Views/AnalyzeView.axaml.cs",
+          "symbol": "YoloHelperApp.Views"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_views_inferencepreviewview_contains",
+      "from": "e_namespace_yolohelperapp_views",
+      "to": "e_inferencepreviewview",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Views/AnalyzeView.axaml.cs",
+          "symbol": "YoloHelperApp.Views"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_views_mainwindow_contains",
+      "from": "e_namespace_yolohelperapp_views",
+      "to": "e_mainwindow",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Views/AnalyzeView.axaml.cs",
+          "symbol": "YoloHelperApp.Views"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_views_setupview_contains",
+      "from": "e_namespace_yolohelperapp_views",
+      "to": "e_setupview",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Views/AnalyzeView.axaml.cs",
+          "symbol": "YoloHelperApp.Views"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_yolohelperapp_views_systemview_contains",
+      "from": "e_namespace_yolohelperapp_views",
+      "to": "e_systemview",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Views/AnalyzeView.axaml.cs",
+          "symbol": "YoloHelperApp.Views"
+        }
+      ]
+    },
+    {
+      "id": "r_analyzeview_metricseries_curves_item_arg:1",
+      "from": "e_analyzeview",
+      "to": "e_metricseries",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Views/AnalyzeView.axaml.cs",
+          "symbol": "YoloHelperApp.Views.AnalyzeView",
+          "via": {
+            "member": "curves",
+            "memberKind": "parameter",
+            "text": "List<(TrainRun Run, MetricSeries Series, MetricToggle Toggle, int ScaleType)>",
+            "path": [
+              "item",
+              "arg:1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_analyzeview_trainrun_curves_item_arg:0",
+      "from": "e_analyzeview",
+      "to": "e_trainrun",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Views/AnalyzeView.axaml.cs",
+          "symbol": "YoloHelperApp.Views.AnalyzeView",
+          "via": {
+            "member": "curves",
+            "memberKind": "parameter",
+            "text": "List<(TrainRun Run, MetricSeries Series, MetricToggle Toggle, int ScaleType)>",
+            "path": [
+              "item",
+              "arg:0"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_analyzeview_analyzeviewmodel_viewmodel",
+      "from": "e_analyzeview",
+      "to": "e_analyzeviewmodel",
+      "type": "holds.one.internal",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Views/AnalyzeView.axaml.cs",
+          "symbol": "YoloHelperApp.Views.AnalyzeView",
+          "via": {
+            "member": "_viewModel",
+            "memberKind": "field",
+            "modifiers": [
+              "private"
+            ],
+            "text": "AnalyzeViewModel?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_analyzeview_metrictoggle_curves_item_arg:2",
+      "from": "e_analyzeview",
+      "to": "e_metrictoggle",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Views/AnalyzeView.axaml.cs",
+          "symbol": "YoloHelperApp.Views.AnalyzeView",
+          "via": {
+            "member": "curves",
+            "memberKind": "parameter",
+            "text": "List<(TrainRun Run, MetricSeries Series, MetricToggle Toggle, int ScaleType)>",
+            "path": [
+              "item",
+              "arg:2"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_app_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_app",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_booleantobrushconverter_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_booleantobrushconverter",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_doubletotranslateconverter_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_doubletotranslateconverter",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_metrictoggletobrushconverter_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_metrictoggletobrushconverter",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_pathtofilenameconverter_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_pathtofilenameconverter",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_pathtoimageconverter_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_pathtoimageconverter",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_stringtobrushconverter_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_stringtobrushconverter",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_stringtocolorconverter_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_stringtocolorconverter",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_augmentationprofile_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_augmentationprofile",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_augmentationsettings_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_augmentationsettings",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_exportprofile_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_exportprofile",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_exportsettings_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_exportsettings",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_legacyprojectsettingsv1_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_legacyprojectsettingsv1",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_metricseries_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_metricseries",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_mlflowsettings_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_mlflowsettings",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_projectsettings_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_projectsettings",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_toolssettings_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_toolssettings",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_trainrun_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_trainrun",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_trainsettings_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_trainsettings",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_program_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_program",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_appsettings_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_appsettings",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_appsettingsservice_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_appsettingsservice",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_datasetservice_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_datasetservice",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_environmentservice_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_environmentservice",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_inferenceservice_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_inferenceservice",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_localizationservice_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_localizationservice",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_projectservice_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_projectservice",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_thumbnailcache_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_thumbnailcache",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_thumbnailitem_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_thumbnailitem",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_windowsshellservice_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_windowsshellservice",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_yolomodelnaminghelper_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_yolomodelnaminghelper",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_yoloservice_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_yoloservice",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_viewlocator_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_viewlocator",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_analyzeviewmodel_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_analyzeviewmodel",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_augmentationviewmodel_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_augmentationviewmodel",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_classinfoitem_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_classinfoitem",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_datasetviewmodel_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_datasetviewmodel",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_exportviewmodel_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_exportviewmodel",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_inferencepreviewviewmodel_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_inferencepreviewviewmodel",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_mainwindowviewmodel_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_mainwindowviewmodel",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_metrictoggle_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_metrictoggle",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_setupviewmodel_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_setupviewmodel",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_systemviewmodel_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_systemviewmodel",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_viewmodelbase_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_viewmodelbase",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_analyzeview_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_analyzeview",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_augmentationview_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_augmentationview",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_datasetview_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_datasetview",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_exportview_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_exportview",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_imageviewerwindow_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_imageviewerwindow",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_inferencepreviewview_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_inferencepreviewview",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_mainwindow_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_mainwindow",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_setupview_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_setupview",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_yolohelperapp_systemview_contains",
+      "from": "e_assembly_yolohelperapp",
+      "to": "e_systemview",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    }
+  ]
+}

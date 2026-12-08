@@ -41,7 +41,8 @@
 ## 🛠️ Системные требования и зависимости
 
 * **Платформа:** Windows 10/11
-* **Среда выполнения:** .NET 10.0 + среда выполнения Avalonia UI (встроена)
+* **Среда выполнения:** .NET 11 + среда выполнения Avalonia UI (встроена)
+* **Предпросмотр инференса:** ONNX Runtime 1.32, NVIDIA CUDA 13 и cuDNN 9 для CUDA 13.
 * **Внешние инструменты:** 
   * Установленный в системе Python с пакетом `ultralytics` (для обучения и экспорта).
   * *(Опционально)* `NeuroModFlowNet.ONNX.Tools` в системном `PATH` или через `tools.onnxToolsPath` в `project.ysak` — нужен только для инжекции ByteBGR; тестовый инференс работает и без него.
@@ -54,14 +55,17 @@
    ```bash
    git clone https://github.com/KOE73/yolo-swiss-army-knife.git
    ```
-2. Откройте проект в Visual Studio 2022 или JetBrains Rider и соберите решение, либо выполните сборку через CLI:
+2. Откройте проект в Visual Studio с поддержкой .NET 11 или JetBrains Rider и соберите решение, либо выполните сборку через CLI:
    ```bash
    dotnet build -c Release
+   dotnet test -c Release
    ```
-3. Запустите собранное приложение: `YoloHelperApp.exe`.
+3. Запустите `run.cmd` или `src/YoloHelperApp/bin/Release/net11.0/YoloHelperApp.exe`.
 4. Укажите вашу рабочую директорию проекта YOLO (папку, содержащую папки `images`, `runs`, файлы конфигурации).
 
 ---
+
+Исходники находятся в `src/`, тесты в `tests/`, документация в `docs/`. Карта кода открывается через `YSAK.semaps`.
 
 ## 📝 Лицензия
 

@@ -44,3 +44,6 @@ project.ysak
 **/weights/*_web_model/
 **/weights/*_ncnn_model/
 **/weights/*_paddle_model/
+
+## Local SeMaps runtime state
+.semaps/

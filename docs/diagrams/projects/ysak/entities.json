@@ -1,0 +1,4189 @@
+{
+  "contractVersion": 5,
+  "entities": [
+    {
+      "id": "e_namespace_yolohelperapp",
+      "name": "YoloHelperApp",
+      "kind": "namespace",
+      "origin": "code",
+      "status": "present",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/App.axaml.cs",
+          "symbol": "YoloHelperApp"
+        }
+      ]
+    },
+    {
+      "id": "e_app",
+      "name": "App",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/App.axaml.cs",
+          "symbol": "YoloHelperApp.App"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "e_namespace_yolohelperapp_converters",
+      "name": "Converters",
+      "kind": "namespace",
+      "origin": "code",
+      "status": "present",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Converters/BooleanToBrushConverter.cs",
+          "symbol": "YoloHelperApp.Converters"
+        }
+      ]
+    },
+    {
+      "id": "e_booleantobrushconverter",
+      "name": "BooleanToBrushConverter",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.Converters",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Converters/BooleanToBrushConverter.cs",
+          "symbol": "YoloHelperApp.Converters.BooleanToBrushConverter"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "e_doubletotranslateconverter",
+      "name": "DoubleToTranslateConverter",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.Converters",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Converters/DoubleToTranslateConverter.cs",
+          "symbol": "YoloHelperApp.Converters.DoubleToTranslateConverter"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "e_metrictoggletobrushconverter",
+      "name": "MetricToggleToBrushConverter",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.Converters",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Converters/MetricToggleToBrushConverter.cs",
+          "symbol": "YoloHelperApp.Converters.MetricToggleToBrushConverter"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "e_pathtofilenameconverter",
+      "name": "PathToFilenameConverter",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.Converters",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Converters/PathToFilenameConverter.cs",
+          "symbol": "YoloHelperApp.Converters.PathToFilenameConverter"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "e_pathtoimageconverter",
+      "name": "PathToImageConverter",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.Converters",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Converters/PathToImageConverter.cs",
+          "symbol": "YoloHelperApp.Converters.PathToImageConverter"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "e_stringtobrushconverter",
+      "name": "StringToBrushConverter",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.Converters",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Converters/StringToBrushConverter.cs",
+          "symbol": "YoloHelperApp.Converters.StringToBrushConverter"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "e_stringtocolorconverter",
+      "name": "StringToColorConverter",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.Converters",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Converters/StringToColorConverter.cs",
+          "symbol": "YoloHelperApp.Converters.StringToColorConverter"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "e_namespace_yolohelperapp_models",
+      "name": "Models",
+      "kind": "namespace",
+      "origin": "code",
+      "status": "present",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Models/AugmentationProfile.cs",
+          "symbol": "YoloHelperApp.Models"
+        }
+      ]
+    },
+    {
+      "id": "e_augmentationprofile",
+      "name": "AugmentationProfile",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.Models",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Models/AugmentationProfile.cs",
+          "symbol": "YoloHelperApp.Models.AugmentationProfile"
+        }
+      ],
+      "members": [
+        {
+          "kind": "field",
+          "name": "_profileName",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_minWidth",
+          "type": "int",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_minHeight",
+          "type": "int",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_hsvH",
+          "type": "double",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_hsvS",
+          "type": "double",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_hsvV",
+          "type": "double",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_degrees",
+          "type": "double",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_translate",
+          "type": "double",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_scale",
+          "type": "double",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_shear",
+          "type": "double",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_perspective",
+          "type": "double",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_flipud",
+          "type": "double",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_fliplr",
+          "type": "double",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_mosaic",
+          "type": "double",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_mixup",
+          "type": "double",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_copyPaste",
+          "type": "double",
+          "visibility": "private"
+        },
+        {
+          "kind": "property",
+          "name": "ProfileName",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "MinWidth",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "MinHeight",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "HsvH",
+          "type": "double",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "HsvS",
+          "type": "double",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "HsvV",
+          "type": "double",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Degrees",
+          "type": "double",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Translate",
+          "type": "double",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Scale",
+          "type": "double",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Shear",
+          "type": "double",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Perspective",
+          "type": "double",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Flipud",
+          "type": "double",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Fliplr",
+          "type": "double",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Mosaic",
+          "type": "double",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Mixup",
+          "type": "double",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "CopyPaste",
+          "type": "double",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_augmentationsettings",
+      "name": "AugmentationSettings",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.Models",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Models/ProjectSettings.cs",
+          "symbol": "YoloHelperApp.Models.AugmentationSettings"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "SelectedProfile",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Profiles",
+          "type": "List<AugmentationProfile>",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_exportprofile",
+      "name": "ExportProfile",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.Models",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Models/ExportProfile.cs",
+          "symbol": "YoloHelperApp.Models.ExportProfile"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "Id",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Name",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "IsActive",
+          "type": "bool",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Format",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Opsets",
+          "type": "List<int>",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "BatchSizes",
+          "type": "List<string>",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ImgSizes",
+          "type": "List<int>",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Precisions",
+          "type": "List<string>",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Simplify",
+          "type": "bool",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Nms",
+          "type": "bool",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Device",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "InjectByteBGR",
+          "type": "bool",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "OnnxToolsPath",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "OutputStem",
+          "type": "string",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_exportsettings",
+      "name": "ExportSettings",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.Models",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Models/ProjectSettings.cs",
+          "symbol": "YoloHelperApp.Models.ExportSettings"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "Profiles",
+          "type": "List<ExportProfile>",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_legacyprojectsettingsv1",
+      "name": "LegacyProjectSettingsV1",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.Models",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Models/ProjectSettings.cs",
+          "symbol": "YoloHelperApp.Models.LegacyProjectSettingsV1"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "ProjectName",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "RunName",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Task",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ModelVersion",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ModelSizeCode",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ModelName",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ImageSize",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Epochs",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "BatchSize",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Device",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Workers",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "AugmentationProfileName",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "UseMlflow",
+          "type": "bool",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "MlflowTrackingUri",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "MlflowS3EndpointUrl",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "AwsAccessKeyId",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "AwsSecretAccessKey",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "CustomOnnxToolsPath",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "PostExports",
+          "type": "List<string>",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_metricseries",
+      "name": "MetricSeries",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.Models",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Models/TrainRun.cs",
+          "symbol": "YoloHelperApp.Models.MetricSeries"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "Name",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Values",
+          "type": "List<double>",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_mlflowsettings",
+      "name": "MlflowSettings",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.Models",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Models/ProjectSettings.cs",
+          "symbol": "YoloHelperApp.Models.MlflowSettings"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "Enabled",
+          "type": "bool",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "TrackingUri",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "S3EndpointUrl",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "AwsAccessKeyId",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "AwsSecretAccessKey",
+          "type": "string",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_projectsettings",
+      "name": "ProjectSettings",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.Models",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Models/ProjectSettings.cs",
+          "symbol": "YoloHelperApp.Models.ProjectSettings"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "Version",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Train",
+          "type": "TrainSettings",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Mlflow",
+          "type": "MlflowSettings",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Augmentation",
+          "type": "AugmentationSettings",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Export",
+          "type": "ExportSettings",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Tools",
+          "type": "ToolsSettings",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "PostExports",
+          "type": "List<string>",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_toolssettings",
+      "name": "ToolsSettings",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.Models",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Models/ProjectSettings.cs",
+          "symbol": "YoloHelperApp.Models.ToolsSettings"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "OnnxToolsPath",
+          "type": "string",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_trainrun",
+      "name": "TrainRun",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.Models",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Models/TrainRun.cs",
+          "symbol": "YoloHelperApp.Models.TrainRun"
+        }
+      ],
+      "members": [
+        {
+          "kind": "field",
+          "name": "_name",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_path",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_task",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_created",
+          "type": "DateTime",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_metrics",
+          "type": "List<MetricSeries>",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_images",
+          "type": "List<ThumbnailItem>",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_onnxCount",
+          "type": "int",
+          "visibility": "private"
+        },
+        {
+          "kind": "property",
+          "name": "HasOnnx",
+          "type": "bool",
+          "visibility": "public"
+        },
+        {
+          "kind": "field",
+          "name": "_imgSize",
+          "type": "int",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_baseModel",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_epochs",
+          "type": "int",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_batch",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_hasArgsInfo",
+          "type": "bool",
+          "visibility": "private"
+        },
+        {
+          "kind": "property",
+          "name": "Info",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "BestModelPath",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "HasWeights",
+          "type": "bool",
+          "visibility": "public"
+        },
+        {
+          "kind": "field",
+          "name": "_isSelectedForChart",
+          "type": "bool",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_color",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "property",
+          "name": "SetColorCommand",
+          "type": "ICommand",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "RunPostExportScriptCommand",
+          "type": "ICommand",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Name",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Path",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Task",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Created",
+          "type": "DateTime",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Metrics",
+          "type": "List<MetricSeries>",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Images",
+          "type": "List<ThumbnailItem>",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "OnnxCount",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ImgSize",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "BaseModel",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Epochs",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Batch",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "HasArgsInfo",
+          "type": "bool",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "IsSelectedForChart",
+          "type": "bool",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Color",
+          "type": "string",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_trainsettings",
+      "name": "TrainSettings",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.Models",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Models/ProjectSettings.cs",
+          "symbol": "YoloHelperApp.Models.TrainSettings"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "ProjectName",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "RunName",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Task",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ModelVersion",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ModelSizeCode",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ModelName",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ImageSize",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Epochs",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "BatchSize",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Device",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Workers",
+          "type": "int",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_program",
+      "name": "Program",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Program.cs",
+          "symbol": "YoloHelperApp.Program"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "e_namespace_yolohelperapp_services",
+      "name": "Services",
+      "kind": "namespace",
+      "origin": "code",
+      "status": "present",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/AppSettingsService.cs",
+          "symbol": "YoloHelperApp.Services"
+        }
+      ]
+    },
+    {
+      "id": "e_appsettings",
+      "name": "AppSettings",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.Services",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/AppSettingsService.cs",
+          "symbol": "YoloHelperApp.Services.AppSettings"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "Language",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "RecentProjects",
+          "type": "List<string>",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "LastProject",
+          "type": "string?",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_appsettingsservice",
+      "name": "AppSettingsService",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.Services",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/AppSettingsService.cs",
+          "symbol": "YoloHelperApp.Services.AppSettingsService"
+        }
+      ],
+      "members": [
+        {
+          "kind": "field",
+          "name": "MaxRecent",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "field",
+          "name": "JsonOptions",
+          "type": "JsonSerializerOptions",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_settingsPath",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "property",
+          "name": "Settings",
+          "type": "AppSettings",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_datasetservice",
+      "name": "DatasetService",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.Services",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/DatasetService.cs",
+          "symbol": "YoloHelperApp.Services.DatasetService"
+        }
+      ],
+      "members": [
+        {
+          "kind": "field",
+          "name": "ImageExtensions",
+          "type": "string[]",
+          "visibility": "private"
+        }
+      ]
+    },
+    {
+      "id": "e_datayamlinfo",
+      "name": "DataYamlInfo",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.Services",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/DatasetService.cs",
+          "symbol": "YoloHelperApp.Services.DatasetService+DataYamlInfo"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "Names",
+          "type": "Dictionary<int, string>",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "TrainPath",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ValPath",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "BasePath",
+          "type": "string",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_datasetstats",
+      "name": "DatasetStats",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.Services",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/DatasetService.cs",
+          "symbol": "YoloHelperApp.Services.DatasetService+DatasetStats"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "TrainImages",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ValImages",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "TotalImages",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "TrainLabels",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ValLabels",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "TotalLabels",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "TrainMatched",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ValMatched",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "TrainUnlabeled",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ValUnlabeled",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "TotalMatched",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "TotalUnlabeled",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "TrainPercent",
+          "type": "double",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ValPercent",
+          "type": "double",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ClassAnnotationCounts",
+          "type": "Dictionary<int, int>",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "TotalAnnotations",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "YamlInfo",
+          "type": "DataYamlInfo?",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "HasDataYaml",
+          "type": "bool",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_environmentservice",
+      "name": "EnvironmentService",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.Services",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/EnvironmentService.cs",
+          "symbol": "YoloHelperApp.Services.EnvironmentService"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "e_envdiagnosis",
+      "name": "EnvDiagnosis",
+      "kind": "struct",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.Services",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/EnvironmentService.cs",
+          "symbol": "YoloHelperApp.Services.EnvironmentService+EnvDiagnosis"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "PythonFound",
+          "type": "bool",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "PythonVersion",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "PipFound",
+          "type": "bool",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "UltralyticsFound",
+          "type": "bool",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "UltralyticsVersion",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "CudaAvailable",
+          "type": "bool",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "CudaVersion",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "PyTorchVersion",
+          "type": "string",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_inferenceservice",
+      "name": "InferenceService",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.Services",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/InferenceService.cs",
+          "symbol": "YoloHelperApp.Services.InferenceService"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "e_inferenceresult",
+      "name": "InferenceResult",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.Services",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/InferenceService.cs",
+          "symbol": "YoloHelperApp.Services.InferenceService+InferenceResult"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "Predictions",
+          "type": "List<Prediction>",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "RenderedImage",
+          "type": "byte[]?",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Backend",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Warning",
+          "type": "string?",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "FactoryUsed",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "InputShape",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "OutputShape",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "TotalRaw",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Kept",
+          "type": "int",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_prediction",
+      "name": "Prediction",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.Services",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/InferenceService.cs",
+          "symbol": "YoloHelperApp.Services.InferenceService+Prediction"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "Label",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Score",
+          "type": "float",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "X",
+          "type": "float",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Y",
+          "type": "float",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "W",
+          "type": "float",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "H",
+          "type": "float",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Angle",
+          "type": "float",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Keypoints",
+          "type": "List<(float X, float Y, float V)>",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Polygon",
+          "type": "List<(float X, float Y)>",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_localizationservice",
+      "name": "LocalizationService",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.Services",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/LocalizationService.cs",
+          "symbol": "YoloHelperApp.Services.LocalizationService"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "Instance",
+          "type": "LocalizationService",
+          "visibility": "public"
+        },
+        {
+          "kind": "field",
+          "name": "_appSettings",
+          "type": "AppSettingsService?",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_currentLanguage",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "property",
+          "name": "CurrentLanguage",
+          "type": "string",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_projectservice",
+      "name": "ProjectService",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.Services",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/ProjectService.cs",
+          "symbol": "YoloHelperApp.Services.ProjectService"
+        }
+      ],
+      "members": [
+        {
+          "kind": "field",
+          "name": "LegacyProjectFileName",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "field",
+          "name": "ProjectExtension",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "field",
+          "name": "_serializer",
+          "type": "ISerializer",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_deserializer",
+          "type": "IDeserializer",
+          "visibility": "private"
+        },
+        {
+          "kind": "property",
+          "name": "Current",
+          "type": "ProjectSettings",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "CurrentProjectFile",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "CurrentFolder",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "CurrentProjectName",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "IsProjectOpen",
+          "type": "bool",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_thumbnailcache",
+      "name": "ThumbnailCache",
+      "kind": "static-class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.Services",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/Thumbnails.cs",
+          "symbol": "YoloHelperApp.Services.ThumbnailCache"
+        }
+      ],
+      "members": [
+        {
+          "kind": "field",
+          "name": "Cache",
+          "type": "ConcurrentDictionary<string, WeakReference<Bitmap>>",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "Gate",
+          "type": "SemaphoreSlim",
+          "visibility": "private"
+        }
+      ]
+    },
+    {
+      "id": "e_thumbnailitem",
+      "name": "ThumbnailItem",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.Services",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/Thumbnails.cs",
+          "symbol": "YoloHelperApp.Services.ThumbnailItem"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "Path",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "FileName",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "field",
+          "name": "_isSelected",
+          "type": "bool",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_decodeWidth",
+          "type": "int",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_loading",
+          "type": "int",
+          "visibility": "private"
+        },
+        {
+          "kind": "property",
+          "name": "Thumbnail",
+          "type": "Bitmap?",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "IsSelected",
+          "type": "bool",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_windowsshellservice",
+      "name": "WindowsShellService",
+      "kind": "static-class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.Services",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/WindowsShellService.cs",
+          "symbol": "YoloHelperApp.Services.WindowsShellService"
+        }
+      ],
+      "members": [
+        {
+          "kind": "field",
+          "name": "AppUserModelId",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "field",
+          "name": "ProgId",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "field",
+          "name": "ShardPathW",
+          "type": "uint",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "ShcneAssocChanged",
+          "type": "int",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "ShcnfIdList",
+          "type": "uint",
+          "visibility": "private"
+        }
+      ]
+    },
+    {
+      "id": "e_yolomodelnaminghelper",
+      "name": "YoloModelNamingHelper",
+      "kind": "static-class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.Services",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/YoloModelNamingHelper.cs",
+          "symbol": "YoloHelperApp.Services.YoloModelNamingHelper"
+        }
+      ],
+      "members": [
+        {
+          "kind": "field",
+          "name": "AutoTestPattern",
+          "type": "Regex",
+          "visibility": "private"
+        }
+      ]
+    },
+    {
+      "id": "e_yoloservice",
+      "name": "YoloService",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.Services",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Services/YoloService.cs",
+          "symbol": "YoloHelperApp.Services.YoloService"
+        }
+      ],
+      "members": [
+        {
+          "kind": "field",
+          "name": "_processLock",
+          "type": "object",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_currentProcess",
+          "type": "Process?",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "HalfFormats",
+          "type": "HashSet<string>",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "Int8Formats",
+          "type": "HashSet<string>",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "DynamicFormats",
+          "type": "HashSet<string>",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "SimplifyFormats",
+          "type": "HashSet<string>",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "NmsFormats",
+          "type": "HashSet<string>",
+          "visibility": "private"
+        }
+      ]
+    },
+    {
+      "id": "e_viewlocator",
+      "name": "ViewLocator",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewLocator.cs",
+          "symbol": "YoloHelperApp.ViewLocator"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "e_namespace_yolohelperapp_viewmodels",
+      "name": "ViewModels",
+      "kind": "namespace",
+      "origin": "code",
+      "status": "present",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/AnalyzeViewModel.Graph.cs",
+          "symbol": "YoloHelperApp.ViewModels"
+        }
+      ]
+    },
+    {
+      "id": "e_analyzeviewmodel",
+      "name": "AnalyzeViewModel",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.ViewModels",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/AnalyzeViewModel.Graph.cs",
+          "symbol": "YoloHelperApp.ViewModels.AnalyzeViewModel"
+        }
+      ],
+      "members": [
+        {
+          "kind": "field",
+          "name": "_yoloService",
+          "type": "YoloService",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_inferenceService",
+          "type": "InferenceService",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_projectService",
+          "type": "ProjectService",
+          "visibility": "private"
+        },
+        {
+          "kind": "property",
+          "name": "ExportVM",
+          "type": "ExportViewModel",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "InferenceVM",
+          "type": "InferencePreviewViewModel",
+          "visibility": "public"
+        },
+        {
+          "kind": "field",
+          "name": "_projectFolder",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_historyLog",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_isLoading",
+          "type": "bool",
+          "visibility": "private"
+        },
+        {
+          "kind": "property",
+          "name": "Runs",
+          "type": "ObservableCollection<TrainRun>",
+          "visibility": "public"
+        },
+        {
+          "kind": "field",
+          "name": "_selectedRun",
+          "type": "TrainRun?",
+          "visibility": "private"
+        },
+        {
+          "kind": "property",
+          "name": "AutoExportOnnxCommand",
+          "type": "ICommand",
+          "visibility": "public"
+        },
+        {
+          "kind": "field",
+          "name": "PaletteColors",
+          "type": "string[]",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "DefaultToggles",
+          "type": "List<MetricToggle>",
+          "visibility": "private"
+        },
+        {
+          "kind": "property",
+          "name": "MetricToggles",
+          "type": "ObservableCollection<MetricToggle>",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "PerformanceMetrics",
+          "type": "IReadOnlyList<MetricToggle>",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ValLossMetrics",
+          "type": "IReadOnlyList<MetricToggle>",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "TrainLossMetrics",
+          "type": "IReadOnlyList<MetricToggle>",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "LrMetrics",
+          "type": "IReadOnlyList<MetricToggle>",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "OtherMetrics",
+          "type": "IEnumerable<MetricToggle>",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ProjectFolder",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "HistoryLog",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "IsLoading",
+          "type": "bool",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "SelectedRun",
+          "type": "TrainRun?",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_augmentationviewmodel",
+      "name": "AugmentationViewModel",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.ViewModels",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/AugmentationViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.AugmentationViewModel"
+        }
+      ],
+      "members": [
+        {
+          "kind": "field",
+          "name": "_projectService",
+          "type": "ProjectService",
+          "visibility": "private"
+        },
+        {
+          "kind": "property",
+          "name": "Localization",
+          "type": "LocalizationService",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Profiles",
+          "type": "ObservableCollection<AugmentationProfile>",
+          "visibility": "public"
+        },
+        {
+          "kind": "field",
+          "name": "_selectedProfile",
+          "type": "AugmentationProfile?",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "addProfileCommand",
+          "type": "RelayCommand?",
+          "visibility": "private"
+        },
+        {
+          "kind": "property",
+          "name": "AddProfileCommand",
+          "type": "IRelayCommand",
+          "visibility": "public"
+        },
+        {
+          "kind": "field",
+          "name": "deleteProfileCommand",
+          "type": "RelayCommand?",
+          "visibility": "private"
+        },
+        {
+          "kind": "property",
+          "name": "DeleteProfileCommand",
+          "type": "IRelayCommand",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "SelectedProfile",
+          "type": "AugmentationProfile?",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_classinfoitem",
+      "name": "ClassInfoItem",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.ViewModels",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/DatasetViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.ClassInfoItem"
+        }
+      ],
+      "members": [
+        {
+          "kind": "field",
+          "name": "_id",
+          "type": "int",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_name",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_annotationCount",
+          "type": "int",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_percent",
+          "type": "double",
+          "visibility": "private"
+        },
+        {
+          "kind": "property",
+          "name": "Id",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Name",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "AnnotationCount",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Percent",
+          "type": "double",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_datasetviewmodel",
+      "name": "DatasetViewModel",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.ViewModels",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/DatasetViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.DatasetViewModel"
+        }
+      ],
+      "members": [
+        {
+          "kind": "field",
+          "name": "_datasetService",
+          "type": "DatasetService",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_datasetFolder",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_hasDataYaml",
+          "type": "bool",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_trainPath",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_valPath",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_trainImages",
+          "type": "int",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_valImages",
+          "type": "int",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_totalImages",
+          "type": "int",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_trainLabels",
+          "type": "int",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_valLabels",
+          "type": "int",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_totalLabels",
+          "type": "int",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_trainMatched",
+          "type": "int",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_valMatched",
+          "type": "int",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_totalMatched",
+          "type": "int",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_trainUnlabeled",
+          "type": "int",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_valUnlabeled",
+          "type": "int",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_totalUnlabeled",
+          "type": "int",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_trainPercent",
+          "type": "double",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_valPercent",
+          "type": "double",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_totalAnnotations",
+          "type": "int",
+          "visibility": "private"
+        },
+        {
+          "kind": "property",
+          "name": "Classes",
+          "type": "ObservableCollection<ClassInfoItem>",
+          "visibility": "public"
+        },
+        {
+          "kind": "field",
+          "name": "_trainRatioPercent",
+          "type": "double",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_statusLog",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_isLoading",
+          "type": "bool",
+          "visibility": "private"
+        },
+        {
+          "kind": "property",
+          "name": "ScanCommand",
+          "type": "IAsyncRelayCommand",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ReshuffleCommand",
+          "type": "IAsyncRelayCommand",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "DatasetFolder",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "HasDataYaml",
+          "type": "bool",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "TrainPath",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ValPath",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "TrainImages",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ValImages",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "TotalImages",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "TrainLabels",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ValLabels",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "TotalLabels",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "TrainMatched",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ValMatched",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "TotalMatched",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "TrainUnlabeled",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ValUnlabeled",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "TotalUnlabeled",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "TrainPercent",
+          "type": "double",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ValPercent",
+          "type": "double",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "TotalAnnotations",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "TrainRatioPercent",
+          "type": "double",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "StatusLog",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "IsLoading",
+          "type": "bool",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_exportviewmodel",
+      "name": "ExportViewModel",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.ViewModels",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/ExportViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.ExportViewModel"
+        }
+      ],
+      "members": [
+        {
+          "kind": "field",
+          "name": "_yoloService",
+          "type": "YoloService",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_projectService",
+          "type": "ProjectService",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_onExportCompleted",
+          "type": "Func<Task>?",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_datasetFolder",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_selectedRun",
+          "type": "TrainRun?",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_bestPtPath",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_exportLog",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_isExporting",
+          "type": "bool",
+          "visibility": "private"
+        },
+        {
+          "kind": "property",
+          "name": "Profiles",
+          "type": "ObservableCollection<ExportProfile>",
+          "visibility": "public"
+        },
+        {
+          "kind": "field",
+          "name": "_selectedProfile",
+          "type": "ExportProfile?",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_profileName",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_format",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_opsetVersionCsv",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_batchSizesCsv",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_exportImgSizesCsv",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_exportFp32",
+          "type": "bool",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_exportFp16",
+          "type": "bool",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_exportInt8",
+          "type": "bool",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_simplify",
+          "type": "bool",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_nms",
+          "type": "bool",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_injectByteBgr",
+          "type": "bool",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_isByteBgrAvailable",
+          "type": "bool",
+          "visibility": "private"
+        },
+        {
+          "kind": "property",
+          "name": "AvailableFormats",
+          "type": "ObservableCollection<string>",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "AddProfileCommand",
+          "type": "ICommand",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "DeleteProfileCommand",
+          "type": "ICommand",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "StartBatchExportCommand",
+          "type": "ICommand",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ExportAllProfilesCommand",
+          "type": "ICommand",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "DatasetFolder",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "SelectedRun",
+          "type": "TrainRun?",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "BestPtPath",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ExportLog",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "IsExporting",
+          "type": "bool",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "SelectedProfile",
+          "type": "ExportProfile?",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ProfileName",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Format",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "OpsetVersionCsv",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "BatchSizesCsv",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ExportImgSizesCsv",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ExportFp32",
+          "type": "bool",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ExportFp16",
+          "type": "bool",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ExportInt8",
+          "type": "bool",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Simplify",
+          "type": "bool",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Nms",
+          "type": "bool",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "InjectByteBgr",
+          "type": "bool",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "IsByteBgrAvailable",
+          "type": "bool",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_inferencepreviewviewmodel",
+      "name": "InferencePreviewViewModel",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.ViewModels",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/InferencePreviewViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.InferencePreviewViewModel"
+        }
+      ],
+      "members": [
+        {
+          "kind": "field",
+          "name": "_inferenceService",
+          "type": "InferenceService",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_yoloService",
+          "type": "YoloService",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_projectService",
+          "type": "ProjectService",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_datasetService",
+          "type": "DatasetService",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_onExportCompleted",
+          "type": "Func<Task>?",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "ImageExtensions",
+          "type": "string[]",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_projectFolder",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_selectedModelPath",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_selectedImagePath",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_inferenceLog",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_currentTask",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_renderedImage",
+          "type": "Bitmap?",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_thumbnailSize",
+          "type": "int",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_selectedRun",
+          "type": "TrainRun?",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_imageFiles",
+          "type": "List<ThumbnailItem>",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_selectedImage",
+          "type": "ThumbnailItem?",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_imageRows",
+          "type": "List<List<ThumbnailItem>>",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_columns",
+          "type": "int",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_viewportWidth",
+          "type": "double",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_confThreshold",
+          "type": "double",
+          "visibility": "private"
+        },
+        {
+          "kind": "property",
+          "name": "ModelFiles",
+          "type": "ObservableCollection<string>",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Detections",
+          "type": "ObservableCollection<Prediction>",
+          "visibility": "public"
+        },
+        {
+          "kind": "field",
+          "name": "_isLoading",
+          "type": "bool",
+          "visibility": "private"
+        },
+        {
+          "kind": "property",
+          "name": "ScanImagesCommand",
+          "type": "ICommand",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "RunPredictCommand",
+          "type": "ICommand",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "AutoExportOnnxCommand",
+          "type": "ICommand",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "DeleteModelCommand",
+          "type": "ICommand",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ProjectFolder",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "SelectedModelPath",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "SelectedImagePath",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "InferenceLog",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "CurrentTask",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "RenderedImage",
+          "type": "Bitmap?",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ThumbnailSize",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "SelectedRun",
+          "type": "TrainRun?",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ImageFiles",
+          "type": "List<ThumbnailItem>",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "SelectedImage",
+          "type": "ThumbnailItem?",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ImageRows",
+          "type": "List<List<ThumbnailItem>>",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ConfThreshold",
+          "type": "double",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "IsLoading",
+          "type": "bool",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_mainwindowviewmodel",
+      "name": "MainWindowViewModel",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.ViewModels",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/MainWindowViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.MainWindowViewModel"
+        }
+      ],
+      "members": [
+        {
+          "kind": "field",
+          "name": "SystemDoctorTabIndex",
+          "type": "int",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_projectService",
+          "type": "ProjectService",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_datasetService",
+          "type": "DatasetService",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_yoloService",
+          "type": "YoloService",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_environmentService",
+          "type": "EnvironmentService",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_inferenceService",
+          "type": "InferenceService",
+          "visibility": "private"
+        },
+        {
+          "kind": "property",
+          "name": "AppSettings",
+          "type": "AppSettingsService",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "SetupVM",
+          "type": "SetupViewModel",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "DatasetVM",
+          "type": "DatasetViewModel",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "SystemVM",
+          "type": "SystemViewModel",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "AugmentationVM",
+          "type": "AugmentationViewModel",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "AnalyzeVM",
+          "type": "AnalyzeViewModel",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Localization",
+          "type": "LocalizationService",
+          "visibility": "public"
+        },
+        {
+          "kind": "field",
+          "name": "_isProjectOpen",
+          "type": "bool",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_projectName",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_projectFilePath",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_windowTitle",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_selectedTabIndex",
+          "type": "int",
+          "visibility": "private"
+        },
+        {
+          "kind": "property",
+          "name": "RecentProjects",
+          "type": "ObservableCollection<string>",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "IsProjectOpen",
+          "type": "bool",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ProjectName",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ProjectFilePath",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "WindowTitle",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "SelectedTabIndex",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "field",
+          "name": "openRecentProjectCommand",
+          "type": "RelayCommand<string>?",
+          "visibility": "private"
+        },
+        {
+          "kind": "property",
+          "name": "OpenRecentProjectCommand",
+          "type": "IRelayCommand<string>",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_metrictoggle",
+      "name": "MetricToggle",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.ViewModels",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/AnalyzeViewModel.Graph.cs",
+          "symbol": "YoloHelperApp.ViewModels.MetricToggle"
+        }
+      ],
+      "members": [
+        {
+          "kind": "field",
+          "name": "_isEnabled",
+          "type": "bool",
+          "visibility": "private"
+        },
+        {
+          "kind": "property",
+          "name": "Name",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "DisplayName",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Group",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Color",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "IsPrimary",
+          "type": "bool",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "IsEnabled",
+          "type": "bool",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_setupviewmodel",
+      "name": "SetupViewModel",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.ViewModels",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/SetupViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.SetupViewModel"
+        }
+      ],
+      "members": [
+        {
+          "kind": "field",
+          "name": "_projectService",
+          "type": "ProjectService",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_yoloService",
+          "type": "YoloService",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_augmentationVM",
+          "type": "AugmentationViewModel",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_projectName",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_runName",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_task",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_modelVersion",
+          "type": "int",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_modelSize",
+          "type": "ModelSizeOption",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_modelName",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_imageSize",
+          "type": "int",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_epochs",
+          "type": "int",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_batchSize",
+          "type": "int",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_device",
+          "type": "int",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_workers",
+          "type": "int",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_selectedAugmentationProfile",
+          "type": "AugmentationProfile?",
+          "visibility": "private"
+        },
+        {
+          "kind": "property",
+          "name": "AugmentationProfiles",
+          "type": "ObservableCollection<AugmentationProfile>",
+          "visibility": "public"
+        },
+        {
+          "kind": "field",
+          "name": "_datasetFolder",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_useMlflow",
+          "type": "bool",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_mlflowTrackingUri",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_mlflowS3EndpointUrl",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_awsAccessKeyId",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_awsSecretAccessKey",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_consoleLog",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_isTraining",
+          "type": "bool",
+          "visibility": "private"
+        },
+        {
+          "kind": "property",
+          "name": "SaveSettingsCommand",
+          "type": "ICommand",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "LoadSettingsCommand",
+          "type": "ICommand",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "StartTrainCommand",
+          "type": "ICommand",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "StopTrainCommand",
+          "type": "ICommand",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "AvailableTasks",
+          "type": "List<string>",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "AvailableSizes",
+          "type": "List<ModelSizeOption>",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ProjectName",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "RunName",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Task",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ModelVersion",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ModelSize",
+          "type": "ModelSizeOption",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ModelName",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ImageSize",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Epochs",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "BatchSize",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Device",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Workers",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "SelectedAugmentationProfile",
+          "type": "AugmentationProfile?",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "DatasetFolder",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "UseMlflow",
+          "type": "bool",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "MlflowTrackingUri",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "MlflowS3EndpointUrl",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "AwsAccessKeyId",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "AwsSecretAccessKey",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "ConsoleLog",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "IsTraining",
+          "type": "bool",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_modelsizeoption",
+      "name": "ModelSizeOption",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.ViewModels",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/SetupViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.SetupViewModel+ModelSizeOption"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "Name",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Code",
+          "type": "string",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_systemviewmodel",
+      "name": "SystemViewModel",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.ViewModels",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/SystemViewModel.cs",
+          "symbol": "YoloHelperApp.ViewModels.SystemViewModel"
+        }
+      ],
+      "members": [
+        {
+          "kind": "field",
+          "name": "_envService",
+          "type": "EnvironmentService",
+          "visibility": "private"
+        },
+        {
+          "kind": "property",
+          "name": "Localization",
+          "type": "LocalizationService",
+          "visibility": "public"
+        },
+        {
+          "kind": "field",
+          "name": "_pythonFound",
+          "type": "bool",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_pythonVersion",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_pipFound",
+          "type": "bool",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_ultralyticsFound",
+          "type": "bool",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_ultralyticsVersion",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_cudaAvailable",
+          "type": "bool",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_cudaVersion",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_pyTorchVersion",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_installLog",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_isInstalling",
+          "type": "bool",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_isLoading",
+          "type": "bool",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_fileAssociationStatus",
+          "type": "string",
+          "visibility": "private"
+        },
+        {
+          "kind": "property",
+          "name": "CanRegisterFileAssociation",
+          "type": "bool",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "DiagnoseCommand",
+          "type": "ICommand",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "InstallCommand",
+          "type": "ICommand",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "RegisterFileAssociationCommand",
+          "type": "ICommand",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "PythonFound",
+          "type": "bool",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "PythonVersion",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "PipFound",
+          "type": "bool",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "UltralyticsFound",
+          "type": "bool",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "UltralyticsVersion",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "CudaAvailable",
+          "type": "bool",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "CudaVersion",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "PyTorchVersion",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "InstallLog",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "IsInstalling",
+          "type": "bool",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "IsLoading",
+          "type": "bool",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "FileAssociationStatus",
+          "type": "string",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_viewmodelbase",
+      "name": "ViewModelBase",
+      "kind": "abstract-class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.ViewModels",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/ViewModels/ViewModelBase.cs",
+          "symbol": "YoloHelperApp.ViewModels.ViewModelBase"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "e_namespace_yolohelperapp_views",
+      "name": "Views",
+      "kind": "namespace",
+      "origin": "code",
+      "status": "present",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Views/AnalyzeView.axaml.cs",
+          "symbol": "YoloHelperApp.Views"
+        }
+      ]
+    },
+    {
+      "id": "e_analyzeview",
+      "name": "AnalyzeView",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.Views",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Views/AnalyzeView.axaml.cs",
+          "symbol": "YoloHelperApp.Views.AnalyzeView"
+        }
+      ],
+      "members": [
+        {
+          "kind": "field",
+          "name": "_viewModel",
+          "type": "AnalyzeViewModel?",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_brushCache",
+          "type": "Dictionary<string, IBrush>",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "ChartCanvas",
+          "type": "Canvas",
+          "visibility": "internal"
+        }
+      ]
+    },
+    {
+      "id": "e_augmentationview",
+      "name": "AugmentationView",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.Views",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Views/AugmentationView.axaml.cs",
+          "symbol": "YoloHelperApp.Views.AugmentationView"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "e_datasetview",
+      "name": "DatasetView",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.Views",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Views/DatasetView.axaml.cs",
+          "symbol": "YoloHelperApp.Views.DatasetView"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "e_exportview",
+      "name": "ExportView",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.Views",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Views/ExportView.axaml.cs",
+          "symbol": "YoloHelperApp.Views.ExportView"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "e_imageviewerwindow",
+      "name": "ImageViewerWindow",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.Views",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Views/ImageViewerWindow.axaml.cs",
+          "symbol": "YoloHelperApp.Views.ImageViewerWindow"
+        }
+      ],
+      "members": [
+        {
+          "kind": "field",
+          "name": "_images",
+          "type": "List<string>",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "_currentIndex",
+          "type": "int",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "MainImage",
+          "type": "Image",
+          "visibility": "internal"
+        },
+        {
+          "kind": "field",
+          "name": "IndexText",
+          "type": "TextBlock",
+          "visibility": "internal"
+        }
+      ]
+    },
+    {
+      "id": "e_inferencepreviewview",
+      "name": "InferencePreviewView",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.Views",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Views/InferencePreviewView.axaml.cs",
+          "symbol": "YoloHelperApp.Views.InferencePreviewView"
+        }
+      ],
+      "members": [
+        {
+          "kind": "field",
+          "name": "ImageGridList",
+          "type": "ListBox",
+          "visibility": "internal"
+        },
+        {
+          "kind": "field",
+          "name": "ImagePanel",
+          "type": "Panel",
+          "visibility": "internal"
+        },
+        {
+          "kind": "field",
+          "name": "TargetImage",
+          "type": "Image",
+          "visibility": "internal"
+        }
+      ]
+    },
+    {
+      "id": "e_mainwindow",
+      "name": "MainWindow",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.Views",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Views/MainWindow.axaml.cs",
+          "symbol": "YoloHelperApp.Views.MainWindow"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "e_setupview",
+      "name": "SetupView",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.Views",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Views/SetupView.axaml.cs",
+          "symbol": "YoloHelperApp.Views.SetupView"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "e_systemview",
+      "name": "SystemView",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "YoloHelperApp.Views",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/Views/SystemView.axaml.cs",
+          "symbol": "YoloHelperApp.Views.SystemView"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "e_assembly_yolohelperapp",
+      "name": "YoloHelperApp",
+      "kind": "assembly",
+      "origin": "code",
+      "status": "present",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/YoloHelperApp/YoloHelperApp.csproj",
+          "symbol": "[YoloHelperApp]"
+        }
+      ]
+    }
+  ]
+}

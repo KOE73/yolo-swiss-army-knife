@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "semaps": {
+      "command": "semaps",
+      "args": ["mcp"],
+      "env": { "DOTNET_ROLL_FORWARD": "LatestMajor" }
+    }
+  }
+}

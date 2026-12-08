@@ -1,0 +1,15 @@
+version: 1
+name: YSAK
+workspace: docs/diagrams
+source_root: .
+port: 54429
+extractors:
+  - id: app
+    language: csharp
+    project: ysak
+    root: .
+    include: [src]
+    edges: [holds, calls, uses, injects]
+mcp:
+  tools: one
+  description: standard

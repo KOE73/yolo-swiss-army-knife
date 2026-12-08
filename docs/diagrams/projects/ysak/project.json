@@ -1,0 +1,9 @@
+{
+  "id": "ysak",
+  "title": "YOLO Swiss Army Knife",
+  "contractVersion": 5,
+  "defaultAxis": "axis_subsystem",
+  "languages": [
+    "ru"
+  ]
+}
