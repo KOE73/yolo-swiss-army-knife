@@ -1,6 +1,7 @@
 .material-layout {display:grid;grid-template-columns:minmax(17rem, .9fr) minmax(22rem, 1.25fr);gap:var(--space);align-items:start}
 .material-layout>.panel {min-width:0;margin:0;padding:var(--space)}
 .material-page h2 {font-size:15px;margin:0 0 var(--space)}
+.material-page .page-header {justify-content:flex-start}
 .material-roots,.material-navigation,.material-action {display:flex;align-items:center;gap:var(--space);min-width:0}
 .material-roots {flex-wrap:wrap}
 .material-roots input {min-width:6em;flex:1}
@@ -26,4 +27,7 @@
 .material-frame img,.material-frame canvas {position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain}
 .material-action {min-height:2.25em;margin-top:var(--space)}
 .material-action [hidden] {display:none}
-@media (max-width:720px) {.material-layout{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:720px) {
+    .material-layout {grid-template-columns:minmax(0,1fr)}
+    .material-frame {height:clamp(135px,31vh,280px)}
+}

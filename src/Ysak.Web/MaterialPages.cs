@@ -19,7 +19,7 @@ internal static class MaterialPages
         page.Append($"""
             <link rel="stylesheet" href="/ui/shell/materials.css"><script defer src="/ui/shell/materials.js"></script>
             <main class="material-page"><header class="page-header"><h1>{title} · {E(Path.GetFileNameWithoutExtension(project.File))}</h1>
-            <span>{E(project.Task)}</span><a href="/projects">{T("Projects", "Проекты")}</a></header>
+            <span>{E(project.Task)}</span></header>
             <div class="material-layout"><section class="panel material-list"><h2>{T("Source folders", "Исходные папки")}</h2>
             <form method="post" action="{MaterialEndpoints.Route}" class="material-roots">
             <input type="hidden" name="solutionFile" value="{E(snapshot.File)}"><input type="hidden" name="project" value="{E(project.File)}">
