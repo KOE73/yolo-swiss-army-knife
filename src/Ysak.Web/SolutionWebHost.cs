@@ -1,4 +1,6 @@
 using System.Net;
+using System.Globalization;
+using static Ysak.Web.WebText;
 using System.Collections.Concurrent;
 using Ysak.Jobs;
 using Ysak.Reporting;
@@ -34,6 +36,7 @@ public static class SolutionWebHost
         builder.Services.AddRoutingCore();
         builder.Services.AddSingleton<IJobQueue, JobQueue>();
         builder.Services.AddYoloProjectTemplates();
+        MaterialEndpoints.AddServices(builder.Services);
         builder.Services.AddSingleton<IWorkspaceService, WorkspaceService>();
         var userData = arguments["user-data-dir"] ?? Path.Combine(
             Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "YSAK");
@@ -52,7 +55,7 @@ public static class SolutionWebHost
                 return;
             }
             context.Response.Headers.CacheControl = "no-store";
-            context.Response.Headers.ContentSecurityPolicy = "default-src 'none'; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; img-src 'self'; frame-src 'self'; frame-ancestors 'self'; base-uri 'none'; form-action 'self'";
+            context.Response.Headers.ContentSecurityPolicy = "default-src 'none'; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self'; frame-src 'self'; frame-ancestors 'self'; base-uri 'none'; form-action 'self'";
             if (HttpMethods.IsPost(context.Request.Method))
             {
                 var request = context.Request;
@@ -67,6 +70,21 @@ public static class SolutionWebHost
                     return;
                 }
             }
+            var language = context.Request.Cookies[WebText.CookieName] == "ru" ? "ru" : "en";
+            CultureInfo.CurrentCulture = CultureInfo.GetCultureInfo(language);
+            CultureInfo.CurrentUICulture = CultureInfo.CurrentCulture;
+            var path = context.Request.Path.Value;
+            WebText.ReturnUrl = HttpMethods.IsGet(context.Request.Method)
+                ? context.Request.PathBase + context.Request.Path + context.Request.QueryString
+                : path switch
+                {
+                    "/solutions/create" => "/solutions/new?template=empty",
+                    "/solutions/open" => "/solutions/open",
+                    "/solutions/project" => "/solutions/new",
+                    "/projects/create" => "/projects/new",
+                    _ => "/projects"
+                };
+            context.Response.Headers.ContentLanguage = language;
             await next();
         });
         if (initialSolution != null) Remember(initialSolution);
@@ -75,7 +93,19 @@ public static class SolutionWebHost
         app.MapGet("/ui/shell/{name}", (string name) => WebShell.Asset(name));
         app.MapGet("/ui/recent.js", () => Results.Text(StartPage.SearchScript, "text/javascript; charset=utf-8"));
         app.MapGet("/favicon.ico", BrandAssets.Favicon);
+        app.MapGet("/language/{language}", (HttpContext context, string language, string? returnUrl) =>
+        {
+            if (!WebText.Languages.Contains(language)) return Results.NotFound();
+            context.Response.Cookies.Append(WebText.CookieName, language, new CookieOptions
+            {
+                HttpOnly = true, SameSite = SameSiteMode.Strict, MaxAge = TimeSpan.FromDays(365), Path = "/"
+            });
+            return Results.LocalRedirect(returnUrl is { Length: > 0 } && returnUrl[0] == '/'
+                && (returnUrl.Length == 1 || returnUrl[1] is not ('/' or '\\'))
+                && !returnUrl.Any(char.IsControl) ? returnUrl : "/solutions");
+        });
         ProjectEndpoints.Map(app, CurrentSolution, SelectSolution);
+        MaterialEndpoints.Map(app, CurrentSolution);
         app.MapGet("/solutions/open", (HttpRequest request) => Html(SolutionPage.Render(HasNativeDialogs(request), action: "open")));
         app.MapPost("/solutions/{action}", async (string action, HttpContext context, IWorkspaceService workspaces) =>
         {
@@ -91,7 +121,7 @@ public static class SolutionWebHost
                     snapshot = workspaces.CreateSolution(SolutionPage.NewFile(folder, name));
                 else
                 {
-                    if (!Path.IsPathFullyQualified(path)) throw new ArgumentException("Укажите полный путь к файлу .yaskx.");
+                    if (!Path.IsPathFullyQualified(path)) throw new ArgumentException(T("Enter an absolute path to a .yaskx file.", "Укажите полный путь к файлу .yaskx."));
                     snapshot = workspaces.InspectSolution(path);
                 }
                 SelectSolution(context, snapshot.File);
@@ -100,7 +130,10 @@ public static class SolutionWebHost
             catch (Exception ex) when (ex is IOException or InvalidDataException or ArgumentException or UnauthorizedAccessException
                 or System.Text.Json.JsonException or NotSupportedException)
             {
-                return Results.Content(SolutionPage.Render(HasNativeDialogs(request), name, folder, path, action, ex.Message), "text/html; charset=utf-8", statusCode: 400);
+                app.Logger.LogWarning(ex, "Could not {Action} solution.", action);
+                return Results.Content(SolutionPage.Render(HasNativeDialogs(request), name, folder, path, action, action == "open"
+                    ? T("Could not open the solution. Check the path and file.", "Не удалось открыть решение. Проверьте путь и файл.")
+                    : T("Could not create the solution. Check the name, folder and write access.", "Не удалось создать решение. Проверьте имя, папку и права на запись.")), "text/html; charset=utf-8", statusCode: 400);
             }
         });
         app.MapGet("/", (HttpContext c, IJobQueue queue) => Selected(c, s => Html(QueuePages.Jobs(s, queue.List(JobPaths.QueueFolder(s)), true))));
@@ -108,8 +141,8 @@ public static class SolutionWebHost
         app.MapGet("/jobs/{id}", (HttpContext c, string id, IJobQueue queue) => Selected(c, s =>
             queue.List(JobPaths.QueueFolder(s)).FirstOrDefault(job => job.Id == id) is { } job
                 ? Html(QueuePages.Detail(s, job)) : Results.NotFound()));
-        app.MapGet("/history", (HttpContext c, ModelHistory history) => Selected(c, s => Html(WebShell.Begin("История моделей", s) + history.RenderContent(s) + "</body></html>")));
-        app.MapGet("/history/graph", (HttpContext c, ModelHistory history) => Selected(c, s => Html(WebShell.Begin("История моделей", embedded: true) + history.RenderContent(s) + "</body></html>")));
+        app.MapGet("/history", (HttpContext c, ModelHistory history) => Selected(c, s => Html(WebShell.Begin(T("Model history", "История моделей"), s) + history.RenderContent(s) + "</body></html>")));
+        app.MapGet("/history/graph", (HttpContext c, ModelHistory history) => Selected(c, s => Html(WebShell.Begin(T("Model history", "История моделей"), embedded: true) + history.RenderContent(s) + "</body></html>")));
         return app;
 
         void Remember(string solutionFile)

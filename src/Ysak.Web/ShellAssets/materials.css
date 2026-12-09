@@ -1,0 +1,29 @@
+.material-layout {display:grid;grid-template-columns:minmax(17rem, .9fr) minmax(22rem, 1.25fr);gap:var(--space);align-items:start}
+.material-layout>.panel {min-width:0;margin:0;padding:var(--space)}
+.material-page h2 {font-size:15px;margin:0 0 var(--space)}
+.material-roots,.material-navigation,.material-action {display:flex;align-items:center;gap:var(--space);min-width:0}
+.material-roots {flex-wrap:wrap}
+.material-roots input {min-width:6em;flex:1}
+.material-roots input[aria-invalid=true] {border-color:var(--lu-danger)}
+.material-root-status {display:inline-block;position:relative;flex:0 0 20px;height:20px}
+.material-root-status summary {list-style:none;text-align:center;cursor:pointer;color:var(--lu-danger)}
+.material-root-status details>span {position:absolute;z-index:2;top:100%;right:0;width:min(20rem,65vw);padding:var(--space);background:var(--lu-surface);border:1px solid var(--lu-border);overflow-wrap:anywhere}
+.material-list.panel {overflow:visible}
+.material-details,.material-error,.material-comment {margin:var(--space) 0;overflow-wrap:anywhere}
+.material-error,#material-image-error {color:var(--lu-danger)}
+.material-list table {width:100%;table-layout:fixed}
+.material-list th,.material-list td {overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.material-list a[aria-current] {font-weight:700}
+.material-preview table {width:auto;min-width:12em}
+.material-preview .material-id {text-align:right;font-variant-numeric:tabular-nums}
+.material-attributes {display:grid;grid-template-columns:auto 1fr;gap:0 var(--space);margin:var(--space) 0}
+.material-attributes dd {margin:0;overflow-wrap:anywhere}
+.material-navigation {padding-block:var(--space);white-space:nowrap;font-variant-numeric:tabular-nums}
+.material-navigation [aria-disabled] {color:var(--lu-text-muted)}
+.material-navigation code {margin-inline-start:auto;overflow:hidden;text-overflow:ellipsis}
+.material-frame {height:clamp(150px,40vh,420px);margin:0;background:var(--lu-surface-alt);border:1px solid var(--lu-border-light)}
+.material-frame {position:relative}
+.material-frame img,.material-frame canvas {position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain}
+.material-action {min-height:2.25em;margin-top:var(--space)}
+.material-action [hidden] {display:none}
+@media (max-width:720px) {.material-layout{grid-template-columns:minmax(0,1fr)}}

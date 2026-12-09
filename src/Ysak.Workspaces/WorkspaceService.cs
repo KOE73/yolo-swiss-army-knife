@@ -6,7 +6,7 @@ namespace Ysak.Workspaces;
 public sealed class WorkspaceService : IWorkspaceService
 {
     private sealed record SolutionDocument(int Version, string[] MaterialRoots, DomainInfo[] Domains);
-    private sealed record ProjectMetadata(int Version, string Module, string Domain, int[] ClassIds);
+    private sealed record ProjectMetadata(int Version, string Module, string? Domain, int[] ClassIds);
     private readonly IReadOnlyDictionary<string, IProjectTemplate> templates;
 
     public WorkspaceService() : this([]) { }
@@ -23,13 +23,18 @@ public sealed class WorkspaceService : IWorkspaceService
             if (Directory.EnumerateFiles(root, "*.yaskx").Any())
                 throw new IOException($"A solution already exists in {root}.");
             Write(file, new SolutionDocument(1, [], []), replace: false);
-            return InspectSolution(file);
+            return Snapshot(file);
         });
     }
 
     public WorkspaceSnapshot InspectSolution(string file)
     {
         file = SolutionFile(file);
+        return WithLock(file, () => Snapshot(file));
+    }
+
+    private static WorkspaceSnapshot Snapshot(string file)
+    {
         string root = Path.GetDirectoryName(file)!;
         var document = Load(file);
         var domains = AbsoluteDomains(root, document);
@@ -82,11 +87,22 @@ public sealed class WorkspaceService : IWorkspaceService
             if (!Directory.Exists(path)) throw new DirectoryNotFoundException(path);
             if (!document.MaterialRoots.Any(item => Paths.Equals(Resolve(parent, item), path)))
                 Write(file, document with { MaterialRoots = [.. document.MaterialRoots, Path.GetRelativePath(parent, path)] }, true);
-            return InspectSolution(file);
+            return Snapshot(file);
         });
     }
 
-    public WorkspaceSnapshot CreateDomain(string file, string folder, string name, Dictionary<int, string> classes)
+    public WorkspaceSnapshot CreateDomain(string file, string folder, string name, Dictionary<int, string> classes) =>
+        AddDomain(file, folder, name, classes, null, []);
+
+    public WorkspaceSnapshot CreateProjectDomain(string file, string projectFile, string name, Dictionary<int, string> classes, int[] classIds)
+    {
+        ValidateName(name, nameof(name));
+        ArgumentException.ThrowIfNullOrWhiteSpace(projectFile);
+        return AddDomain(file, name, name, classes, projectFile, classIds);
+    }
+
+    private WorkspaceSnapshot AddDomain(string file, string folder, string name, Dictionary<int, string> classes,
+        string? projectFile, int[] classIds)
     {
         file = SolutionFile(file);
         ArgumentException.ThrowIfNullOrWhiteSpace(name);
@@ -100,13 +116,39 @@ public sealed class WorkspaceService : IWorkspaceService
             if (document.Domains.Any(d => Paths.Equals(Resolve(parent, d.Folder), path)))
                 throw new InvalidOperationException($"Domain already registered: {path}");
             var domain = new DomainInfo(Path.GetRelativePath(parent, path), name, new(classes));
-            Directory.CreateDirectory(path);
-            Write(file, document with { Domains = [.. document.Domains, domain] }, true);
-            return InspectSolution(file);
+            var project = projectFile is null ? null : Inspect(file, projectFile);
+            var binding = project is null ? null : Binding(project, domain, classIds);
+            bool existingFolder = Directory.Exists(path);
+            bool published = false;
+            try
+            {
+                Directory.CreateDirectory(path);
+                Write(file, document with { Domains = [.. document.Domains, domain] }, true);
+                published = true;
+                if (binding is not null) Write(project!.File + ".workspace.json", binding, true);
+            }
+            catch
+            {
+                if (published) Write(file, document, true);
+                if (!existingFolder && Directory.Exists(path) && !Directory.EnumerateFileSystemEntries(path).Any())
+                    Directory.Delete(path);
+                throw;
+            }
+            return Snapshot(file);
         });
     }
 
     public WorkspaceSnapshot CreateProject(string file, string domainFolder, string name, string task,
+        string module, int[] classIds)
+    {
+        ArgumentException.ThrowIfNullOrWhiteSpace(domainFolder);
+        return AddProject(file, domainFolder, name, task, module, classIds);
+    }
+
+    public WorkspaceSnapshot CreateUnconfiguredProject(string file, string name, string task, string module) =>
+        AddProject(file, null, name, task, module, []);
+
+    private WorkspaceSnapshot AddProject(string file, string? domainFolder, string name, string task,
         string module, int[] classIds)
     {
         file = SolutionFile(file);
@@ -121,11 +163,14 @@ public sealed class WorkspaceService : IWorkspaceService
         {
             string parent = Path.GetDirectoryName(file)!;
             var domains = AbsoluteDomains(parent, Load(file));
-            string folder = Resolve(parent, domainFolder);
+            string folder = domainFolder is null ? parent : Resolve(parent, domainFolder);
             CheckDirectory(folder, file);
-            var domain = domains.SingleOrDefault(d => Paths.Equals(d.Folder, folder))
-                ?? throw new ArgumentException($"Unknown domain: {domainFolder}");
-            ValidateSelection(domain, classIds);
+            if (domainFolder is not null)
+            {
+                var domain = domains.SingleOrDefault(d => Paths.Equals(d.Folder, folder))
+                    ?? throw new ArgumentException($"Unknown domain: {domainFolder}");
+                ValidateSelection(domain, classIds);
+            }
             if (!Directory.Exists(folder)) throw new DirectoryNotFoundException(folder);
             string target = Path.Combine(folder, name);
             CheckDirectory(target, file);
@@ -140,20 +185,57 @@ public sealed class WorkspaceService : IWorkspaceService
                 string stagedFile = Path.Combine(stage, name + ".ysak");
                 File.WriteAllText(stagedFile, yaml);
                 Write(stagedFile + ".workspace.json",
-                    new ProjectMetadata(1, template.Module, Path.GetRelativePath(parent, folder), classIds), false);
+                    new ProjectMetadata(1, template.Module, domainFolder is null ? null : Path.GetRelativePath(parent, folder), classIds), false);
                 Directory.Move(stage, target);
             }
             finally
             {
                 if (Directory.Exists(stage)) Directory.Delete(stage, recursive: true);
             }
-            return InspectSolution(file);
+            return Snapshot(file);
         });
+    }
+
+    public WorkspaceSnapshot BindProject(string file, string projectFile, string domainFolder, int[] classIds)
+    {
+        file = SolutionFile(file);
+        return WithLock(file, () =>
+        {
+            string root = Path.GetDirectoryName(file)!;
+            string folder = Resolve(root, domainFolder);
+            CheckDirectory(folder, file);
+            if (!Directory.Exists(folder)) throw new DirectoryNotFoundException(folder);
+            var domain = Load(file).Domains.SingleOrDefault(d => Paths.Equals(Resolve(root, d.Folder), folder))
+                ?? throw new ArgumentException($"Unknown domain: {domainFolder}", nameof(domainFolder));
+            var project = Inspect(file, projectFile);
+            Write(project.File + ".workspace.json", Binding(project, domain, classIds), true);
+            return Snapshot(file);
+        });
+    }
+
+    private ProjectMetadata Binding(ProjectInfo project, DomainInfo domain, int[] classIds)
+    {
+        ValidateSelection(domain, classIds);
+        if (project.Task is null) throw new InvalidDataException($"Project task is missing: {project.File}");
+        string? module = project.Module;
+        if (module is null)
+        {
+            var matches = templates.Values.Where(t => t.Tasks.Any(option => option.Id == project.Task)).ToArray();
+            if (matches.Length != 1)
+                throw new InvalidDataException($"Expected one registered module for '{project.Task}', found {matches.Length}: {project.File}");
+            module = matches[0].Module;
+        }
+        return new(1, module, domain.Folder, classIds);
     }
 
     public ProjectInfo InspectProject(string file, string projectFile)
     {
         file = SolutionFile(file);
+        return WithLock(file, () => Inspect(file, projectFile));
+    }
+
+    private static ProjectInfo Inspect(string file, string projectFile)
+    {
         string parent = Path.GetDirectoryName(file)!;
         string path = Resolve(parent, projectFile);
         if (!Path.GetExtension(path).Equals(".ysak", StringComparison.OrdinalIgnoreCase))
@@ -204,9 +286,14 @@ public sealed class WorkspaceService : IWorkspaceService
         if (IsLink(metadataFile)) throw new IOException($"Linked project metadata: {metadataFile}");
         var metadata = Read<ProjectMetadata>(metadataFile);
         if (metadata.Version != 1) throw new InvalidDataException($"Unsupported project metadata version: {metadataFile}");
+        if (metadata.Domain is null)
+        {
+            if (metadata.ClassIds.Length != 0) throw new InvalidDataException($"Project has classes without a domain: {metadataFile}");
+            return new(projectFile, null, task, metadata.Module, [], []);
+        }
         string registered = Resolve(Path.GetDirectoryName(file)!, metadata.Domain);
         var domain = domains.SingleOrDefault(d => Paths.Equals(d.Folder, registered));
-        if (domain is null || !Contains(domain.Folder, projectFile))
+        if (domain is null)
             throw new InvalidDataException($"Invalid domain for {projectFile}: {registered}");
         ValidateSelection(domain, metadata.ClassIds);
         string[] warnings = metadata.ClassIds.Length < domain.Classes.Count

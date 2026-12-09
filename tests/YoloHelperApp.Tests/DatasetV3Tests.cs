@@ -1,5 +1,8 @@
 using System.Text.Json;
+using Ysak.Application;
 using Ysak.Datasets;
+using Ysak.Jobs;
+using Ysak.Workspaces;
 using Ysak.Yolo;
 
 namespace YoloHelperApp.Tests;
@@ -83,7 +86,7 @@ public sealed class DatasetV3Tests : IDisposable
         var add = request with { Count = 1, Mode = DatasetMode.Add, BaseVersion = version.Id, Inputs = [first, extra] };
         Assert.Equal(3, builder.Build(add).Count);
         // The same row now means a different class, despite unchanged source bytes.
-        var changedMap = new Dictionary<int, string> { [7] = "bag", [5] = "text" };
+        var changedMap = new Dictionary<int, string> { [7] = "alpha", [5] = "beta" };
         File.WriteAllText(first.LabelPath, "7 .1 .1 .3 .1 .3 .3 .1 .3\n");
         var changed = builder.Build(request);
         Assert.NotEqual(version.Id, changed.Id);
@@ -98,7 +101,46 @@ public sealed class DatasetV3Tests : IDisposable
     }
 
     private DatasetRequest Request(DatasetInput[] items) =>
-        new(root, "obb", "yolo", new() { [2] = "text" }, items, items.Length, 41, 50, 50, 0);
+        new(root, "obb", "yolo", new() { [2] = "beta" }, items, items.Length, 41, 50, 50, 0);
+
+    [Fact]
+    public void QueueUsesCurrentModuleAndSelectedClassMeaningsWhileRetainingHistory()
+    {
+        var workspaces = new WorkspaceService([new YoloProjectTemplate()]);
+        var solution = Path.Combine(root, "suite.yaskx");
+        workspaces.CreateSolution(solution);
+        var project = Assert.Single(workspaces.CreateUnconfiguredProject(solution, "experiment", "obb", "yolo").Projects);
+        IDatasetFormat[] formats = [new YoloDatasetFormat(), new AlternateFormat()];
+        var build = new DatasetBuilder(formats);
+        var queue = new JobQueue([]);
+        var jobs = new JobWorkflow(workspaces, new DatasetCatalog(formats), queue, new ParameterProfiles());
+        var weights = Path.Combine(root, "seed.pt");
+        File.WriteAllText(weights, "model");
+        JobInfo Enqueue(string version) => jobs.Enqueue(solution, project.File, "train", version, weights, [], null);
+
+        Assert.Throws<InvalidDataException>(() => jobs.ListVersions(solution, project.File));
+        Assert.Throws<InvalidDataException>(() => Enqueue("missing"));
+        var request = Request([Sample("a", "one"), Sample("b", "two")]) with { ProjectFolder = Path.GetDirectoryName(project.File)! };
+        workspaces.CreateProjectDomain(solution, project.File, "First", request.Classes, [2]);
+        var original = build.Build(request);
+        var alternate = build.Build(request with { Module = "alternate" });
+        Assert.Throws<InvalidDataException>(() => Enqueue(alternate.Id));
+        Assert.Equal(original.ManifestPath, Enqueue(original.Id).Request.DatasetManifest);
+
+        var classes = new Dictionary<int, string> { [2] = "alpha" };
+        workspaces.CreateProjectDomain(solution, project.File, "Second", classes, [2]);
+        Assert.Contains(jobs.ListVersions(solution, project.File), item => item.Id == original.Id);
+        Assert.Throws<InvalidDataException>(() => Enqueue(original.Id));
+        Assert.Single(queue.List(JobPaths.QueueFolder(solution)));
+        var replacement = build.Build(request with { Classes = classes });
+        Assert.Equal(replacement.ManifestPath, Enqueue(replacement.Id).Request.DatasetManifest);
+    }
+
+    private sealed class AlternateFormat : IDatasetFormat
+    {
+        public string ModuleId => "alternate";
+        public IDatasetLayout CreateLayout(DatasetRequest request) => new YoloDatasetFormat().CreateLayout(request);
+    }
 
     private DatasetInput Sample(string name, string group)
     {
@@ -106,7 +148,7 @@ public sealed class DatasetV3Tests : IDisposable
         var label = Path.Combine(root, name + ".txt");
         File.WriteAllText(image, name);
         File.WriteAllText(label, "7 .1 .1 .3 .1 .3 .3 .1 .3\n5 .1 .1 .3 .1 .3 .3 .1 .3\n");
-        return new(image, label, group, new() { [7] = "text", [5] = "bag" });
+        return new(image, label, group, new() { [7] = "beta", [5] = "alpha" });
     }
 
     private static DatasetManifest Manifest(DatasetVersion version) =>

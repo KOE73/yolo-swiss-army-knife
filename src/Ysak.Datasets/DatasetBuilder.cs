@@ -50,7 +50,7 @@ public sealed class DatasetBuilder(IEnumerable<IDatasetFormat> formats) : IDatas
                 File.SetAttributes(file, File.GetAttributes(file) | FileAttributes.ReadOnly);
             cancellationToken.ThrowIfCancellationRequested();
             Directory.Move(staging, folder);
-            return new(id, folder, Path.Combine(folder, "manifest.json"), Inside(folder, layout.ConfigurationFile), manifest.Items.Count, layout.ClassMap);
+            return DatasetVersion.FromManifest(id, folder, Inside(folder, layout.ConfigurationFile), manifest);
         }
         finally
         {

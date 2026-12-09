@@ -7,6 +7,9 @@
   <ItemGroup>
     <EmbeddedResource Include="../../assets/branding/ysak.ico" LogicalName="Ysak.Web.ysak.ico" />
     <EmbeddedResource Include="ShellAssets/*.css;ShellAssets/*.js;ShellAssets/*.woff" LogicalName="Ysak.Shell.%(Filename)%(Extension)" />
+    <ProjectReference Include="../Ysak.Materials/Ysak.Materials.csproj" />
+    <ProjectReference Include="../Ysak.Preview/Ysak.Preview.csproj" />
+    <ProjectReference Include="../Ysak.Yolo/Ysak.Yolo.csproj" />
     <ProjectReference Include="../Ysak.Workspaces/Ysak.Workspaces.csproj" />
     <ProjectReference Include="../Ysak.Yolo.Templates/Ysak.Yolo.Templates.csproj" />
     <ProjectReference Include="../Ysak.Jobs/Ysak.Jobs.csproj" />

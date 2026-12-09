@@ -1,14 +1,14 @@
-const domainSelector = document.querySelector('#domainFolder');
-if (domainSelector) {
-    const classGroups = domainSelector.form.querySelectorAll('.project-classes fieldset');
-    function showDomainClasses() {
-        for (const group of classGroups) {
-            const active = group.dataset.domain === domainSelector.value;
-            group.hidden = !active;
-            group.disabled = !active;
-        }
+const domain = document.querySelector('#domainFolder');
+if (domain) {
+    const newDomain = domain.form.querySelectorAll('[data-domain-name]');
+    const name = domain.form.querySelector('#domainName');
+    function updateDomainName() {
+        const creating = domain.value === '';
+        for (const field of newDomain) field.hidden = !creating;
+        name.disabled = !creating;
+        name.required = creating;
     }
-    domainSelector.addEventListener('change', showDomainClasses);
-    window.addEventListener('pageshow', showDomainClasses);
-    showDomainClasses();
+    domain.addEventListener('change', updateDomainName);
+    window.addEventListener('pageshow', updateDomainName);
+    updateDomainName();
 }

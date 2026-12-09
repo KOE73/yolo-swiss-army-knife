@@ -49,7 +49,7 @@ internal sealed class MainWindow : Form
         catch (Exception ex)
         {
             if (IsDisposed || Disposing) return;
-            MessageBox.Show(this, ex.Message, "Ошибка WebView2", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            MessageBox.Show(this, ex.Message, "WebView2", MessageBoxButtons.OK, MessageBoxIcon.Error);
             Close();
         }
     }
@@ -72,7 +72,7 @@ internal sealed class MainWindow : Form
             catch (Exception ex) when (ex is InvalidOperationException or System.Runtime.InteropServices.COMException or ArgumentException)
             {
                 if (!IsDisposed && !Disposing)
-                    MessageBox.Show(this, ex.Message, "Выбор пути", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show(this, ex.Message, "YSAK", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
             finally { choosingPath = false; }
         }));
@@ -81,22 +81,27 @@ internal sealed class MainWindow : Form
     private async Task PickPathAsync(bool folder)
     {
         var page = view.Source;
-        if (page is null || !home.IsBaseOf(page) || page.AbsolutePath is not ("/solutions" or "/solutions/new" or "/solutions/create" or "/solutions/project" or "/solutions/open")) return;
+        if (page is null || !home.IsBaseOf(page) || page.AbsolutePath is not ("/solutions" or "/solutions/new" or "/solutions/create" or "/solutions/project" or "/solutions/open" or "/projects/materials")) return;
         var browser = view.CoreWebView2;
         var current = JsonSerializer.Deserialize<string>(await browser.ExecuteScriptAsync("document.getElementById('folder')?.value ?? ''"));
         if (IsDisposed || Disposing || view.Source != page) return;
         string? initial = Directory.Exists(current) ? current : Path.GetDirectoryName(current);
+        bool russian = await browser.ExecuteScriptAsync("document.documentElement.lang === 'ru'") == "true";
+        if (IsDisposed || Disposing || view.Source != page) return;
         string selected;
         if (folder)
         {
-            using var dialog = new FolderBrowserDialog { Description = "Выберите родительскую папку решения",
+            using var dialog = new FolderBrowserDialog { Description = page.AbsolutePath == "/projects/materials"
+                    ? (russian ? "Выберите папку материалов" : "Choose a materials folder")
+                    : (russian ? "Выберите родительскую папку решения" : "Choose the parent folder for the solution"),
                 UseDescriptionForTitle = true, InitialDirectory = initial ?? "" };
             if (dialog.ShowDialog(this) != DialogResult.OK) return;
             selected = dialog.SelectedPath;
         }
         else
         {
-            using var dialog = new OpenFileDialog { Title = "Открыть решение YSAK", Filter = "Решения YSAK (*.yaskx)|*.yaskx",
+            using var dialog = new OpenFileDialog { Title = russian ? "Открыть решение YSAK" : "Open a YSAK solution",
+                Filter = russian ? "Решения YSAK (*.yaskx)|*.yaskx" : "YSAK solutions (*.yaskx)|*.yaskx",
                 CheckFileExists = true, RestoreDirectory = true, InitialDirectory = initial ?? "" };
             if (dialog.ShowDialog(this) != DialogResult.OK) return;
             selected = dialog.FileName;

@@ -9986,7 +9986,7 @@
       "to": "e_yoloannotationreader",
       "type": "contains",
       "origin": "code",
-      "status": "present",
+      "status": "missing",
       "evidence": [
         {
           "lang": "csharp",
@@ -10091,7 +10091,7 @@
       "to": "e_annotationoverlay",
       "type": "uses",
       "origin": "code",
-      "status": "present",
+      "status": "missing",
       "evidence": [
         {
           "lang": "csharp",
@@ -10276,7 +10276,7 @@
       "to": "e_annotationoverlay",
       "type": "uses",
       "origin": "code",
-      "status": "present",
+      "status": "missing",
       "evidence": [
         {
           "lang": "csharp",
@@ -10296,7 +10296,7 @@
       "to": "e_iannotationoverlayprovider",
       "type": "implements",
       "origin": "code",
-      "status": "present",
+      "status": "missing",
       "evidence": [
         {
           "lang": "csharp",
@@ -10411,7 +10411,7 @@
       "to": "e_annotationoverlay",
       "type": "uses",
       "origin": "code",
-      "status": "present",
+      "status": "missing",
       "evidence": [
         {
           "lang": "csharp",
@@ -10431,7 +10431,7 @@
       "to": "e_iannotationoverlayprovider",
       "type": "implements",
       "origin": "code",
-      "status": "present",
+      "status": "missing",
       "evidence": [
         {
           "lang": "csharp",
@@ -11661,7 +11661,7 @@
       "to": "e_yoloannotationreader",
       "type": "contains",
       "origin": "code",
-      "status": "present",
+      "status": "missing",
       "evidence": [
         {
           "lang": "csharp",
@@ -12330,7 +12330,7 @@
       "to": "e_domaininfo",
       "type": "uses",
       "origin": "code",
-      "status": "present",
+      "status": "missing",
       "evidence": [
         {
           "lang": "csharp",
@@ -12532,7 +12532,7 @@
       "to": "e_projecttaskinfo",
       "type": "holds.one.internal",
       "origin": "code",
-      "status": "present",
+      "status": "missing",
       "evidence": [
         {
           "lang": "csharp",
@@ -12769,6 +12769,1247 @@
       "from": "e_assembly_ysak_yolo",
       "to": "e_assembly_ysak_yolo_templates",
       "type": "depends",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Yolo/Ysak.Yolo.csproj",
+          "symbol": "[Ysak.Yolo]"
+        }
+      ]
+    },
+    {
+      "id": "r_jobworkflow_domaininfo_domain",
+      "from": "e_jobworkflow",
+      "to": "e_domaininfo",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Application/JobWorkflow.cs",
+          "symbol": "Ysak.Application.JobWorkflow",
+          "via": {
+            "member": "domain",
+            "memberKind": "parameter",
+            "text": "DomainInfo"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_jobworkflow_projectinfo_requirebinding",
+      "from": "e_jobworkflow",
+      "to": "e_projectinfo",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Application/JobWorkflow.cs",
+          "symbol": "Ysak.Application.JobWorkflow",
+          "via": {
+            "member": "RequireBinding",
+            "memberKind": "return",
+            "text": "ProjectInfo"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_jobworkflow_projectinfo_project",
+      "from": "e_jobworkflow",
+      "to": "e_projectinfo",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Application/JobWorkflow.cs",
+          "symbol": "Ysak.Application.JobWorkflow",
+          "via": {
+            "member": "project",
+            "memberKind": "parameter",
+            "text": "ProjectInfo"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_datasetversion_datasetmanifest_manifest",
+      "from": "e_datasetversion",
+      "to": "e_datasetmanifest",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Datasets/DatasetContracts.cs",
+          "symbol": "Ysak.Datasets.DatasetVersion",
+          "via": {
+            "member": "manifest",
+            "memberKind": "parameter",
+            "text": "DatasetManifest"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_ysak_materials_annotationkeypoint_contains",
+      "from": "e_namespace_ysak_materials",
+      "to": "e_annotationkeypoint",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Materials/IAnnotationOverlayProvider.cs",
+          "symbol": "Ysak.Materials"
+        }
+      ]
+    },
+    {
+      "id": "r_annotationkeypoint_annotationpoint_point",
+      "from": "e_annotationkeypoint",
+      "to": "e_annotationpoint",
+      "type": "holds.one",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Materials/IAnnotationOverlayProvider.cs",
+          "symbol": "Ysak.Materials.AnnotationKeypoint",
+          "via": {
+            "member": "Point",
+            "memberKind": "property",
+            "modifiers": [
+              "public"
+            ],
+            "text": "AnnotationPoint"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_annotationkeypoint_annotationpoint_point_2",
+      "from": "e_annotationkeypoint",
+      "to": "e_annotationpoint",
+      "type": "injects",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Materials/IAnnotationOverlayProvider.cs",
+          "symbol": "Ysak.Materials.AnnotationKeypoint",
+          "via": {
+            "member": "Point",
+            "memberKind": "constructor",
+            "text": "AnnotationPoint"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_annotationpolygon_annotationkeypoint_keypoints_item",
+      "from": "e_annotationpolygon",
+      "to": "e_annotationkeypoint",
+      "type": "holds.many.ro",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Materials/IAnnotationOverlayProvider.cs",
+          "symbol": "Ysak.Materials.AnnotationPolygon",
+          "via": {
+            "member": "Keypoints",
+            "memberKind": "property",
+            "modifiers": [
+              "public"
+            ],
+            "text": "IReadOnlyList<AnnotationKeypoint>",
+            "path": [
+              "item"
+            ],
+            "cardinality": "many",
+            "mutability": "readonly"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_workspacetools_workspacesnapshot_bindproject",
+      "from": "e_workspacetools",
+      "to": "e_workspacesnapshot",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Mcp/WorkspaceTools.cs",
+          "symbol": "Ysak.Mcp.WorkspaceTools",
+          "via": {
+            "member": "BindProject",
+            "memberKind": "return",
+            "text": "WorkspaceSnapshot"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_workspacetools_workspacesnapshot_createprojectdomain",
+      "from": "e_workspacetools",
+      "to": "e_workspacesnapshot",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Mcp/WorkspaceTools.cs",
+          "symbol": "Ysak.Mcp.WorkspaceTools",
+          "via": {
+            "member": "CreateProjectDomain",
+            "memberKind": "return",
+            "text": "WorkspaceSnapshot"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_ysak_web_materialendpoints_contains",
+      "from": "e_namespace_ysak_web",
+      "to": "e_materialendpoints",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Web/BrandAssets.cs",
+          "symbol": "Ysak.Web"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_ysak_web_materialpages_contains",
+      "from": "e_namespace_ysak_web",
+      "to": "e_materialpages",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Web/BrandAssets.cs",
+          "symbol": "Ysak.Web"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_ysak_web_webtext_contains",
+      "from": "e_namespace_ysak_web",
+      "to": "e_webtext",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Web/BrandAssets.cs",
+          "symbol": "Ysak.Web"
+        }
+      ]
+    },
+    {
+      "id": "r_materialendpoints_imaterialservice_materials",
+      "from": "e_materialendpoints",
+      "to": "e_imaterialservice",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Web/MaterialEndpoints.cs",
+          "symbol": "Ysak.Web.MaterialEndpoints",
+          "via": {
+            "member": "materials",
+            "memberKind": "parameter",
+            "text": "IMaterialService"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_materialendpoints_materialfolder_readexample",
+      "from": "e_materialendpoints",
+      "to": "e_materialfolder",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Web/MaterialEndpoints.cs",
+          "symbol": "Ysak.Web.MaterialEndpoints",
+          "via": {
+            "member": "ReadExample",
+            "memberKind": "return",
+            "text": "MaterialFolder"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_materialendpoints_materialfolder_readsource",
+      "from": "e_materialendpoints",
+      "to": "e_materialfolder",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Web/MaterialEndpoints.cs",
+          "symbol": "Ysak.Web.MaterialEndpoints",
+          "via": {
+            "member": "ReadSource",
+            "memberKind": "return",
+            "text": "MaterialFolder"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_materialendpoints_materialpreview_preview",
+      "from": "e_materialendpoints",
+      "to": "e_materialpreview",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Web/MaterialEndpoints.cs",
+          "symbol": "Ysak.Web.MaterialEndpoints",
+          "via": {
+            "member": "preview",
+            "memberKind": "parameter",
+            "text": "MaterialPreview"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_materialendpoints_projectinfo_findproject",
+      "from": "e_materialendpoints",
+      "to": "e_projectinfo",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Web/MaterialEndpoints.cs",
+          "symbol": "Ysak.Web.MaterialEndpoints",
+          "via": {
+            "member": "FindProject",
+            "memberKind": "return",
+            "text": "ProjectInfo"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_materialendpoints_projectinfo_project",
+      "from": "e_materialendpoints",
+      "to": "e_projectinfo",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Web/MaterialEndpoints.cs",
+          "symbol": "Ysak.Web.MaterialEndpoints",
+          "via": {
+            "member": "project",
+            "memberKind": "parameter",
+            "text": "ProjectInfo"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_materialendpoints_workspacesnapshot_snapshot",
+      "from": "e_materialendpoints",
+      "to": "e_workspacesnapshot",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Web/MaterialEndpoints.cs",
+          "symbol": "Ysak.Web.MaterialEndpoints",
+          "via": {
+            "member": "snapshot",
+            "memberKind": "parameter",
+            "text": "WorkspaceSnapshot"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_materialendpoints_workspacesnapshot_solution",
+      "from": "e_materialendpoints",
+      "to": "e_workspacesnapshot",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Web/MaterialEndpoints.cs",
+          "symbol": "Ysak.Web.MaterialEndpoints",
+          "via": {
+            "member": "solution",
+            "memberKind": "parameter",
+            "text": "WorkspaceSnapshot"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_materialpages_materialfolder_candidates_item",
+      "from": "e_materialpages",
+      "to": "e_materialfolder",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Web/MaterialPages.cs",
+          "symbol": "Ysak.Web.MaterialPages",
+          "via": {
+            "member": "candidates",
+            "memberKind": "parameter",
+            "text": "IEnumerable<MaterialFolder>",
+            "path": [
+              "item"
+            ],
+            "cardinality": "many",
+            "mutability": "readonly"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_materialpages_materialfolder_source",
+      "from": "e_materialpages",
+      "to": "e_materialfolder",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Web/MaterialPages.cs",
+          "symbol": "Ysak.Web.MaterialPages",
+          "via": {
+            "member": "source",
+            "memberKind": "parameter",
+            "text": "MaterialFolder"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_materialpages_materialpair_pairs_item",
+      "from": "e_materialpages",
+      "to": "e_materialpair",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Web/MaterialPages.cs",
+          "symbol": "Ysak.Web.MaterialPages",
+          "via": {
+            "member": "pairs",
+            "memberKind": "parameter",
+            "text": "IReadOnlyList<MaterialPair>",
+            "path": [
+              "item"
+            ],
+            "cardinality": "many",
+            "mutability": "readonly"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_materialpages_projectinfo_project",
+      "from": "e_materialpages",
+      "to": "e_projectinfo",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Web/MaterialPages.cs",
+          "symbol": "Ysak.Web.MaterialPages",
+          "via": {
+            "member": "project",
+            "memberKind": "parameter",
+            "text": "ProjectInfo"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_materialpages_workspacesnapshot_snapshot",
+      "from": "e_materialpages",
+      "to": "e_workspacesnapshot",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Web/MaterialPages.cs",
+          "symbol": "Ysak.Web.MaterialPages",
+          "via": {
+            "member": "snapshot",
+            "memberKind": "parameter",
+            "text": "WorkspaceSnapshot"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_projectpages_materialfolder_source",
+      "from": "e_projectpages",
+      "to": "e_materialfolder",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Web/ProjectPages.cs",
+          "symbol": "Ysak.Web.ProjectPages",
+          "via": {
+            "member": "source",
+            "memberKind": "parameter",
+            "text": "MaterialFolder"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_projectpages_iprojecttemplate_templates_value",
+      "from": "e_projectpages",
+      "to": "e_iprojecttemplate",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Web/ProjectPages.cs",
+          "symbol": "Ysak.Web.ProjectPages",
+          "via": {
+            "member": "templates",
+            "memberKind": "parameter",
+            "text": "IReadOnlyDictionary<string, IProjectTemplate>",
+            "path": [
+              "value"
+            ],
+            "cardinality": "keyed",
+            "mutability": "readonly"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_projectpages_projectinfo_project",
+      "from": "e_projectpages",
+      "to": "e_projectinfo",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Web/ProjectPages.cs",
+          "symbol": "Ysak.Web.ProjectPages",
+          "via": {
+            "member": "project",
+            "memberKind": "parameter",
+            "text": "ProjectInfo"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_iworkspaceservice_workspacesnapshot_bindproject",
+      "from": "e_iworkspaceservice",
+      "to": "e_workspacesnapshot",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Workspaces/IWorkspaceService.cs",
+          "symbol": "Ysak.Workspaces.IWorkspaceService",
+          "via": {
+            "member": "BindProject",
+            "memberKind": "return",
+            "text": "WorkspaceSnapshot"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_iworkspaceservice_workspacesnapshot_createprojectdomain",
+      "from": "e_iworkspaceservice",
+      "to": "e_workspacesnapshot",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Workspaces/IWorkspaceService.cs",
+          "symbol": "Ysak.Workspaces.IWorkspaceService",
+          "via": {
+            "member": "CreateProjectDomain",
+            "memberKind": "return",
+            "text": "WorkspaceSnapshot"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_iworkspaceservice_workspacesnapshot_createunconfiguredproject",
+      "from": "e_iworkspaceservice",
+      "to": "e_workspacesnapshot",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Workspaces/IWorkspaceService.cs",
+          "symbol": "Ysak.Workspaces.IWorkspaceService",
+          "via": {
+            "member": "CreateUnconfiguredProject",
+            "memberKind": "return",
+            "text": "WorkspaceSnapshot"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_workspaceprojectcreator_workspacesnapshot_publish",
+      "from": "e_workspaceprojectcreator",
+      "to": "e_workspacesnapshot",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Workspaces/WorkspaceProjectCreator.cs",
+          "symbol": "Ysak.Workspaces.WorkspaceProjectCreator",
+          "via": {
+            "member": "Publish",
+            "memberKind": "return",
+            "text": "WorkspaceSnapshot"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_workspaceservice_projectinfo_inspect",
+      "from": "e_workspaceservice",
+      "to": "e_projectinfo",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Workspaces/WorkspaceService.cs",
+          "symbol": "Ysak.Workspaces.WorkspaceService",
+          "via": {
+            "member": "Inspect",
+            "memberKind": "return",
+            "text": "ProjectInfo"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_workspaceservice_projectinfo_project",
+      "from": "e_workspaceservice",
+      "to": "e_projectinfo",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Workspaces/WorkspaceService.cs",
+          "symbol": "Ysak.Workspaces.WorkspaceService",
+          "via": {
+            "member": "project",
+            "memberKind": "parameter",
+            "text": "ProjectInfo"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_workspaceservice_projectmetadata_binding",
+      "from": "e_workspaceservice",
+      "to": "e_projectmetadata",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Workspaces/WorkspaceService.cs",
+          "symbol": "Ysak.Workspaces.WorkspaceService",
+          "via": {
+            "member": "Binding",
+            "memberKind": "return",
+            "text": "ProjectMetadata"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_workspaceservice_workspacesnapshot_adddomain",
+      "from": "e_workspaceservice",
+      "to": "e_workspacesnapshot",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Workspaces/WorkspaceService.cs",
+          "symbol": "Ysak.Workspaces.WorkspaceService",
+          "via": {
+            "member": "AddDomain",
+            "memberKind": "return",
+            "text": "WorkspaceSnapshot"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_workspaceservice_workspacesnapshot_addproject",
+      "from": "e_workspaceservice",
+      "to": "e_workspacesnapshot",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Workspaces/WorkspaceService.cs",
+          "symbol": "Ysak.Workspaces.WorkspaceService",
+          "via": {
+            "member": "AddProject",
+            "memberKind": "return",
+            "text": "WorkspaceSnapshot"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_workspaceservice_workspacesnapshot_bindproject",
+      "from": "e_workspaceservice",
+      "to": "e_workspacesnapshot",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Workspaces/WorkspaceService.cs",
+          "symbol": "Ysak.Workspaces.WorkspaceService",
+          "via": {
+            "member": "BindProject",
+            "memberKind": "return",
+            "text": "WorkspaceSnapshot"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_workspaceservice_workspacesnapshot_createprojectdomain",
+      "from": "e_workspaceservice",
+      "to": "e_workspacesnapshot",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Workspaces/WorkspaceService.cs",
+          "symbol": "Ysak.Workspaces.WorkspaceService",
+          "via": {
+            "member": "CreateProjectDomain",
+            "memberKind": "return",
+            "text": "WorkspaceSnapshot"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_workspaceservice_workspacesnapshot_createunconfiguredproject",
+      "from": "e_workspaceservice",
+      "to": "e_workspacesnapshot",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Workspaces/WorkspaceService.cs",
+          "symbol": "Ysak.Workspaces.WorkspaceService",
+          "via": {
+            "member": "CreateUnconfiguredProject",
+            "memberKind": "return",
+            "text": "WorkspaceSnapshot"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_workspaceservice_workspacesnapshot_snapshot",
+      "from": "e_workspaceservice",
+      "to": "e_workspacesnapshot",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Workspaces/WorkspaceService.cs",
+          "symbol": "Ysak.Workspaces.WorkspaceService",
+          "via": {
+            "member": "Snapshot",
+            "memberKind": "return",
+            "text": "WorkspaceSnapshot"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_ysak_desktop_assembly_ysak_datasets_depends",
+      "from": "e_assembly_ysak_desktop",
+      "to": "e_assembly_ysak_datasets",
+      "type": "depends",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Desktop/Ysak.Desktop.csproj",
+          "symbol": "[Ysak.Desktop]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_ysak_desktop_assembly_ysak_materials_depends",
+      "from": "e_assembly_ysak_desktop",
+      "to": "e_assembly_ysak_materials",
+      "type": "depends",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Desktop/Ysak.Desktop.csproj",
+          "symbol": "[Ysak.Desktop]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_ysak_desktop_assembly_ysak_preview_depends",
+      "from": "e_assembly_ysak_desktop",
+      "to": "e_assembly_ysak_preview",
+      "type": "depends",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Desktop/Ysak.Desktop.csproj",
+          "symbol": "[Ysak.Desktop]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_ysak_desktop_assembly_ysak_yolo_depends",
+      "from": "e_assembly_ysak_desktop",
+      "to": "e_assembly_ysak_yolo",
+      "type": "depends",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Desktop/Ysak.Desktop.csproj",
+          "symbol": "[Ysak.Desktop]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_ysak_materials_annotationkeypoint_contains",
+      "from": "e_assembly_ysak_materials",
+      "to": "e_annotationkeypoint",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Materials/Ysak.Materials.csproj",
+          "symbol": "[Ysak.Materials]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_ysak_web_materialendpoints_contains",
+      "from": "e_assembly_ysak_web",
+      "to": "e_materialendpoints",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Web/Ysak.Web.csproj",
+          "symbol": "[Ysak.Web]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_ysak_web_materialpages_contains",
+      "from": "e_assembly_ysak_web",
+      "to": "e_materialpages",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Web/Ysak.Web.csproj",
+          "symbol": "[Ysak.Web]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_ysak_web_webtext_contains",
+      "from": "e_assembly_ysak_web",
+      "to": "e_webtext",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Web/Ysak.Web.csproj",
+          "symbol": "[Ysak.Web]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_ysak_web_assembly_ysak_datasets_depends",
+      "from": "e_assembly_ysak_web",
+      "to": "e_assembly_ysak_datasets",
+      "type": "depends",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Web/Ysak.Web.csproj",
+          "symbol": "[Ysak.Web]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_ysak_web_assembly_ysak_materials_depends",
+      "from": "e_assembly_ysak_web",
+      "to": "e_assembly_ysak_materials",
+      "type": "depends",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Web/Ysak.Web.csproj",
+          "symbol": "[Ysak.Web]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_ysak_web_assembly_ysak_preview_depends",
+      "from": "e_assembly_ysak_web",
+      "to": "e_assembly_ysak_preview",
+      "type": "depends",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Web/Ysak.Web.csproj",
+          "symbol": "[Ysak.Web]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_ysak_web_assembly_ysak_yolo_depends",
+      "from": "e_assembly_ysak_web",
+      "to": "e_assembly_ysak_yolo",
+      "type": "depends",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Web/Ysak.Web.csproj",
+          "symbol": "[Ysak.Web]"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_ysak_yolo_yoloannotationoverlayprovider_contains",
+      "from": "e_namespace_ysak_yolo",
+      "to": "e_yoloannotationoverlayprovider",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Yolo.Templates/YoloProjectTemplate.cs",
+          "symbol": "Ysak.Yolo"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_ysak_yolo_yolooverlayregistration_contains",
+      "from": "e_namespace_ysak_yolo",
+      "to": "e_yolooverlayregistration",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Yolo.Templates/YoloProjectTemplate.cs",
+          "symbol": "Ysak.Yolo"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_ysak_yolo_yoloposeoverlayprovider_contains",
+      "from": "e_namespace_ysak_yolo",
+      "to": "e_yoloposeoverlayprovider",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Yolo.Templates/YoloProjectTemplate.cs",
+          "symbol": "Ysak.Yolo"
+        }
+      ]
+    },
+    {
+      "id": "r_namespace_ysak_yolo_yolosegmentoverlayprovider_contains",
+      "from": "e_namespace_ysak_yolo",
+      "to": "e_yolosegmentoverlayprovider",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Yolo.Templates/YoloProjectTemplate.cs",
+          "symbol": "Ysak.Yolo"
+        }
+      ]
+    },
+    {
+      "id": "r_yoloannotationoverlayprovider_annotationoverlay_read",
+      "from": "e_yoloannotationoverlayprovider",
+      "to": "e_annotationoverlay",
+      "type": "uses",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Yolo/YoloAnnotationOverlay.cs",
+          "symbol": "Ysak.Yolo.YoloAnnotationOverlayProvider",
+          "via": {
+            "member": "Read",
+            "memberKind": "return",
+            "text": "AnnotationOverlay"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_yoloannotationoverlayprovider_iannotationoverlayprovider_implements",
+      "from": "e_yoloannotationoverlayprovider",
+      "to": "e_iannotationoverlayprovider",
+      "type": "implements",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Yolo/YoloAnnotationOverlay.cs",
+          "symbol": "Ysak.Yolo.YoloAnnotationOverlayProvider"
+        }
+      ]
+    },
+    {
+      "id": "r_yolodetectoverlayprovider_yoloannotationoverlayprovider_extends",
+      "from": "e_yolodetectoverlayprovider",
+      "to": "e_yoloannotationoverlayprovider",
+      "type": "extends",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Yolo/YoloAnnotationOverlay.cs",
+          "symbol": "Ysak.Yolo.YoloDetectOverlayProvider"
+        }
+      ]
+    },
+    {
+      "id": "r_yoloobboverlayprovider_yoloannotationoverlayprovider_extends",
+      "from": "e_yoloobboverlayprovider",
+      "to": "e_yoloannotationoverlayprovider",
+      "type": "extends",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Yolo/YoloAnnotationOverlay.cs",
+          "symbol": "Ysak.Yolo.YoloObbOverlayProvider"
+        }
+      ]
+    },
+    {
+      "id": "r_yoloposeoverlayprovider_yoloannotationoverlayprovider_extends",
+      "from": "e_yoloposeoverlayprovider",
+      "to": "e_yoloannotationoverlayprovider",
+      "type": "extends",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Yolo/YoloAnnotationOverlay.cs",
+          "symbol": "Ysak.Yolo.YoloPoseOverlayProvider"
+        }
+      ]
+    },
+    {
+      "id": "r_yolosegmentoverlayprovider_yoloannotationoverlayprovider_extends",
+      "from": "e_yolosegmentoverlayprovider",
+      "to": "e_yoloannotationoverlayprovider",
+      "type": "extends",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Yolo/YoloAnnotationOverlay.cs",
+          "symbol": "Ysak.Yolo.YoloSegmentOverlayProvider"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_ysak_yolo_yoloannotationoverlayprovider_contains",
+      "from": "e_assembly_ysak_yolo",
+      "to": "e_yoloannotationoverlayprovider",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Yolo/Ysak.Yolo.csproj",
+          "symbol": "[Ysak.Yolo]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_ysak_yolo_yolooverlayregistration_contains",
+      "from": "e_assembly_ysak_yolo",
+      "to": "e_yolooverlayregistration",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Yolo/Ysak.Yolo.csproj",
+          "symbol": "[Ysak.Yolo]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_ysak_yolo_yoloposeoverlayprovider_contains",
+      "from": "e_assembly_ysak_yolo",
+      "to": "e_yoloposeoverlayprovider",
+      "type": "contains",
+      "origin": "code",
+      "status": "present",
+      "evidence": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Yolo/Ysak.Yolo.csproj",
+          "symbol": "[Ysak.Yolo]"
+        }
+      ]
+    },
+    {
+      "id": "r_assembly_ysak_yolo_yolosegmentoverlayprovider_contains",
+      "from": "e_assembly_ysak_yolo",
+      "to": "e_yolosegmentoverlayprovider",
+      "type": "contains",
       "origin": "code",
       "status": "present",
       "evidence": [

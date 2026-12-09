@@ -7,6 +7,9 @@ public interface IWorkspaceService
     WorkspaceSnapshot AddRoot(string file, string root);
     WorkspaceSnapshot CreateDomain(string file, string folder, string name, Dictionary<int, string> classes);
     WorkspaceSnapshot CreateProject(string file, string domainFolder, string name, string task, string module, int[] classIds);
+    WorkspaceSnapshot CreateUnconfiguredProject(string file, string name, string task, string module);
+    WorkspaceSnapshot BindProject(string file, string projectFile, string domainFolder, int[] classIds);
+    WorkspaceSnapshot CreateProjectDomain(string file, string projectFile, string name, Dictionary<int, string> classes, int[] classIds);
     ProjectInfo InspectProject(string file, string projectFile);
 }
 

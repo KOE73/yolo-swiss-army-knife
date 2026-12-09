@@ -24,6 +24,16 @@
         document.getElementById('appearance-name').textContent = name + ' · ' + root.dataset.density.toUpperCase();
     }
     read();
+    function restoreFragment() {
+        const language = document.querySelector('a[data-language]');
+        if (!language) return;
+        const target = new URL(language.href);
+        const page = target.searchParams.get('returnUrl').split('#')[0];
+        target.searchParams.set('returnUrl', page + window.location.hash);
+        language.href = target.href;
+    }
+    document.addEventListener('DOMContentLoaded', restoreFragment);
+    window.addEventListener('hashchange', restoreFragment);
     document.addEventListener('DOMContentLoaded', update);
     window.addEventListener('focus', () => { read(); update(); });
     window.addEventListener('message', e => {

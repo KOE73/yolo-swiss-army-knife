@@ -20,9 +20,18 @@ public sealed class WorkspaceTools(IWorkspaceService workspaces)
     public WorkspaceSnapshot CreateDomain(string file, string folder, string name, Dictionary<int,string> classes)
         => workspaces.CreateDomain(file, folder, name, classes);
 
-    [McpServerTool, Description("Create a named single-task project in a domain. A subset of domain classes produces a warning.")]
-    public WorkspaceSnapshot CreateProject(string file, string domainFolder, string name, string task,
-        string module, int[] classIds) => workspaces.CreateProject(file, domainFolder, name, task, module, classIds);
+    [McpServerTool, Description("Create a named single-task project. Assign a domain after reviewing its annotated materials.")]
+    public WorkspaceSnapshot CreateProject(string file, string name, string task, string module)
+        => workspaces.CreateUnconfiguredProject(file, name, task, module);
+
+    [McpServerTool, Description("Assign a reviewed domain and class IDs to an existing project without moving its files. A subset produces a warning.")]
+    public WorkspaceSnapshot BindProject(string file, string projectFile, string domainFolder, int[] classIds)
+        => workspaces.BindProject(file, projectFile, domainFolder, classIds);
+
+    [McpServerTool, Description("Create and assign a domain based on a reviewed material dictionary. The IDs select which classes the project uses.")]
+    public WorkspaceSnapshot CreateProjectDomain(string file, string projectFile, string name,
+        Dictionary<int, string> classes, int[] classIds)
+        => workspaces.CreateProjectDomain(file, projectFile, name, classes, classIds);
 
     [McpServerTool, Description("Inspect a project and its domain warnings.")]
     public ProjectInfo InspectProject(string file, string projectFile) => workspaces.InspectProject(file, projectFile);

@@ -11,10 +11,10 @@ public sealed class ModelHistory(IJobQueue queue)
 
     public string Render(string solutionFile, bool webNavigation = false)
     {
-        string navigation = webNavigation ? "<nav><a href='/jobs'>Очередь</a> · <a href='/history'>История моделей</a></nav>" : "";
+        string navigation = webNavigation ? $"<nav><a href='/jobs'>{T("Queue", "Очередь")}</a> · <a href='/history'>{T("Model history", "История моделей")}</a></nav>" : "";
         return $"""
-            <!doctype html><html lang="ru" data-theme="cream"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
-            <title>YSAK · История моделей</title><style>{ReportStyles.Palette}{ReportStyles.Graph}</style>
+            <!doctype html><html lang="{Language}" data-theme="cream"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+            <title>YSAK · {T("Model history", "История моделей")}</title><style>{ReportStyles.Palette}{ReportStyles.Graph}</style>
             <body class="report">{navigation}{RenderContent(solutionFile)}</body></html>
             """;
     }
@@ -32,9 +32,12 @@ public sealed class ModelHistory(IJobQueue queue)
                 ?? (producers.TryGetValue(job.WeightsSha256, out var previous) && previous.Count == 1
                     ? previous[0] : "source-" + job.WeightsSha256);
             if (!nodes.ContainsKey(parent))
-                nodes[parent] = new(parent, Path.GetFileName(job.Request.Weights), "Исходные веса", null, null);
-            nodes[job.Id] = new(job.Id, Path.GetFileName(job.Result!.Artifact), job.Request.Operation,
-                parent, job);
+                nodes[parent] = new(parent, Path.GetFileName(job.Request.Weights), T("Initial weights", "Исходные веса"), null, null);
+            string operation = job.Request.Operation switch
+            {
+                "train" => T("Training", "Обучение"), "export" => T("Export", "Экспорт"), _ => job.Request.Operation
+            };
+            nodes[job.Id] = new(job.Id, Path.GetFileName(job.Result!.Artifact), operation, parent, job);
             if (job.ArtifactSha256 is { } hash)
             {
                 if (!producers.TryGetValue(hash, out var ids)) producers[hash] = ids = [];
@@ -52,12 +55,12 @@ public sealed class ModelHistory(IJobQueue queue)
             return y;
         }
         foreach (var root in children[null]) Place(root, 0);
-        var html = new StringBuilder("<main class='model-history'><h1>История моделей</h1>");
-        if (nodes.Count == 0) html.Append("<p>В очереди решения пока нет завершённых запусков с результатом.</p>");
+        var html = new StringBuilder($"<main class='model-history'><h1>{T("Model history", "История моделей")}</h1>");
+        if (nodes.Count == 0) html.Append($"<p>{T("This solution has no completed runs with results yet.", "В очереди решения пока нет завершённых запусков с результатом.")}</p>");
         else
         {
             int width = locations.Values.Max(point => point.X) + 270;
-            html.Append($"<section><svg xmlns='http://www.w3.org/2000/svg' width='{width}' height='{112 * row + 16}' role='img' aria-label='Происхождение моделей'><defs><marker id='arrow' markerWidth='8' markerHeight='8' refX='7' refY='4' orient='auto'><path d='M0 0 L8 4 L0 8Z'/></marker></defs>");
+            html.Append($"<section><svg xmlns='http://www.w3.org/2000/svg' width='{width}' height='{112 * row + 16}' role='img' aria-label='{T("Model lineage", "Происхождение моделей")}'><defs><marker id='arrow' markerWidth='8' markerHeight='8' refX='7' refY='4' orient='auto'><path d='M0 0 L8 4 L0 8Z'/></marker></defs>");
             foreach (var node in nodes.Values.Where(n => n.Parent != null))
             {
                 var (x, y) = locations[node.Key]; var (px, py) = locations[node.Parent!];
@@ -77,8 +80,8 @@ public sealed class ModelHistory(IJobQueue queue)
         foreach (var job in jobs)
         {
             html.Append($"<article id='job-{E(job.Id)}'><h2>{E(Path.GetFileName(job.Result!.Artifact))}</h2><dl>");
-            foreach (var (name,value) in new[] { ("Проект", job.Request.ProjectFile), ("Запуск",job.Id),
-                ("Набор",job.Request.DatasetManifest), ("Исходные веса",job.Request.Weights), ("Результат",job.Result.Artifact) })
+            foreach (var (name,value) in new[] { (T("Project", "Проект"), job.Request.ProjectFile), (T("Run", "Запуск"),job.Id),
+                (T("Dataset", "Набор"),job.Request.DatasetManifest), (T("Initial weights", "Исходные веса"),job.Request.Weights), (T("Result", "Результат"),job.Result.Artifact) })
                 html.Append($"<dt>{name}</dt><dd>{E(value)}</dd>");
             foreach (var (name,value) in job.Result.Metrics)
                 html.Append($"<dt>{E(name)}</dt><dd>{value.ToString("G6", CultureInfo.InvariantCulture)}</dd>");
@@ -99,6 +102,8 @@ public sealed class ModelHistory(IJobQueue queue)
         return path;
     }
 
+    private static string Language => CultureInfo.CurrentUICulture.TwoLetterISOLanguageName == "ru" ? "ru" : "en";
+    private static string T(string english, string russian) => Language == "ru" ? russian : english;
     private static string E(string? value) => WebUtility.HtmlEncode(value) ?? "";
     private static string Short(string value) => E(value.Length <= 31 ? value : value[..30] + "…");
 }

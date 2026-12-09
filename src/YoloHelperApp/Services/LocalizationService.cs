@@ -49,8 +49,8 @@ public class LocalizationService : INotifyPropertyChanged
 
     private string GetRussianString(string key) => key switch
     {
-        "Aug_min_width_desc" => "Минимальная ширина bbox (в пикселях), при которой объект включается в обучение.\nЕдиницы: пиксели (до ресайза imgsz). Зачем: при меньших ширинах текст и структура мешков теряются, OCR не сработает.",
-        "Aug_min_height_desc" => "Минимальная высота bbox (в пикселях), при которой паллета считается \"полноценной\".\nНиже этого значения структура мешков размыта, OCR или keypoints неосмысленны. Это фильтрует боксы, в которых паллета “слишком далеко” или “обрезана”.",
+        "Aug_min_width_desc" => "Минимальная ширина рамки в пикселях до изменения размера изображения. Меньшие рамки исключаются из обучающего набора.",
+        "Aug_min_height_desc" => "Минимальная высота рамки в пикселях до изменения размера изображения. Меньшие рамки исключаются из обучающего набора.",
         "Aug_hsv_h_desc" => "Изменение оттенка (hue) изображения в пространстве HSV.\nЕдиницы: Доля от полного диапазона (0–1 соответствует 0–360°). Диапазон: 0.0–1.0.",
         "Aug_hsv_s_desc" => "Изменение насыщенности (saturation) в пространстве HSV.\nЕдиницы: Доля от полной насыщенности (0–1). Диапазон: 0.0–1.0.",
         "Aug_hsv_v_desc" => "Изменение яркости (value) в пространстве HSV.\nЕдиницы: Доля от полной яркости (0–1). Диапазон: 0.0–1.0.",
@@ -69,8 +69,8 @@ public class LocalizationService : INotifyPropertyChanged
 
     private string GetEnglishString(string key) => key switch
     {
-        "Aug_min_width_desc" => "Minimum bbox width (in pixels) for an object to be included in training.\nUnits: pixels (before imgsz resize). Why: at smaller widths text and bag structures are lost, OCR will fail.",
-        "Aug_min_height_desc" => "Minimum bbox height (in pixels) for a pallet to be considered \"full\".\nBelow this, bag structures are blurred, OCR or keypoints are meaningless. Filters out boxes that are \"too far\" or \"cropped\".",
+        "Aug_min_width_desc" => "Minimum bounding box width in pixels before resizing. Narrower boxes are excluded from the training set.",
+        "Aug_min_height_desc" => "Minimum bounding box height in pixels before resizing. Shorter boxes are excluded from the training set.",
         "Aug_hsv_h_desc" => "Image hue alteration (HSV).\nUnits: Fraction of full range (0-1 maps to 0-360°). Range: 0.0-1.0.",
         "Aug_hsv_s_desc" => "Image saturation alteration (HSV).\nUnits: Fraction of full saturation (0-1). Range: 0.0-1.0.",
         "Aug_hsv_v_desc" => "Image value/brightness alteration (HSV).\nUnits: Fraction of full brightness (0-1). Range: 0.0-1.0.",

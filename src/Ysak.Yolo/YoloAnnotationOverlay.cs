@@ -1,27 +1,37 @@
 using System.Globalization;
+using System.Text.Json;
+using Microsoft.Extensions.DependencyInjection;
+using Microsoft.Extensions.DependencyInjection.Extensions;
 using Ysak.Materials;
 
 namespace Ysak.Yolo;
 
-public sealed class YoloDetectOverlayProvider : IAnnotationOverlayProvider
+public static class YoloOverlayRegistration
 {
-    public string Task => "detect";
-    public AnnotationOverlay Read(string imagePath, string labelPath, IReadOnlyDictionary<int, string> classes)
-        => YoloAnnotationReader.Read(imagePath, labelPath, classes, oriented: false);
+    public static IServiceCollection AddYoloAnnotationOverlays(this IServiceCollection services)
+    {
+        services.TryAddEnumerable(ServiceDescriptor.Singleton<IAnnotationOverlayProvider, YoloDetectOverlayProvider>());
+        services.TryAddEnumerable(ServiceDescriptor.Singleton<IAnnotationOverlayProvider, YoloObbOverlayProvider>());
+        services.TryAddEnumerable(ServiceDescriptor.Singleton<IAnnotationOverlayProvider, YoloSegmentOverlayProvider>());
+        services.TryAddEnumerable(ServiceDescriptor.Singleton<IAnnotationOverlayProvider, YoloPoseOverlayProvider>());
+        return services;
+    }
 }
 
-public sealed class YoloObbOverlayProvider : IAnnotationOverlayProvider
-{
-    public string Task => "obb";
-    public AnnotationOverlay Read(string imagePath, string labelPath, IReadOnlyDictionary<int, string> classes)
-        => YoloAnnotationReader.Read(imagePath, labelPath, classes, oriented: true);
-}
+public sealed class YoloDetectOverlayProvider() : YoloAnnotationOverlayProvider("detect") { }
+public sealed class YoloObbOverlayProvider() : YoloAnnotationOverlayProvider("obb") { }
+public sealed class YoloSegmentOverlayProvider() : YoloAnnotationOverlayProvider("segment") { }
+public sealed class YoloPoseOverlayProvider() : YoloAnnotationOverlayProvider("pose") { }
 
-internal static class YoloAnnotationReader
+public abstract class YoloAnnotationOverlayProvider(string task) : IAnnotationOverlayProvider
 {
-    public static AnnotationOverlay Read(string imagePath, string labelPath, IReadOnlyDictionary<int, string> classes, bool oriented)
+    public string Task => task;
+
+    public AnnotationOverlay Read(string imagePath, string labelPath, IReadOnlyDictionary<int, string> classes,
+        IReadOnlyDictionary<string, string>? attributes = null)
     {
         if (!File.Exists(imagePath)) throw new FileNotFoundException("Image does not exist.", imagePath);
+        var (keypointCount, dimensions) = task == "pose" ? ReadPoseShape(attributes) : (0, 0);
         var polygons = new List<AnnotationPolygon>();
         int lineNumber = 0;
         foreach (var line in File.ReadLines(labelPath))
@@ -29,37 +39,61 @@ internal static class YoloAnnotationReader
             lineNumber++;
             if (string.IsNullOrWhiteSpace(line)) continue;
             var fields = line.Split((char[]?)null, StringSplitOptions.RemoveEmptyEntries);
-            var expected = oriented ? 9 : 5;
-            if (fields.Length != expected)
-                throw new InvalidDataException($"{labelPath}:{lineNumber}: expected {expected} fields, found {fields.Length}.");
-            if (!int.TryParse(fields[0], NumberStyles.None, CultureInfo.InvariantCulture, out var classId)
-                || !classes.TryGetValue(classId, out var className))
+            bool valid = task switch
+            {
+                "detect" => fields.Length == 5,
+                "obb" => fields.Length == 9,
+                "segment" => fields.Length >= 7 && fields.Length % 2 == 1,
+                "pose" => fields.Length == 5L + (long)keypointCount * dimensions,
+                _ => false
+            };
+            if (!valid) throw new InvalidDataException($"{labelPath}:{lineNumber}: invalid {task} field count ({fields.Length}).");
+            if (!int.TryParse(fields[0], NumberStyles.None, CultureInfo.InvariantCulture, out int id)
+                || !classes.TryGetValue(id, out var name))
                 throw new InvalidDataException($"{labelPath}:{lineNumber}: undeclared class ID '{fields[0]}'.");
 
-            var coordinates = new double[fields.Length - 1];
-            for (int i = 0; i < coordinates.Length; i++)
+            double Number(int i, bool visibility = false)
             {
-                if (!double.TryParse(fields[i+1], NumberStyles.Float, CultureInfo.InvariantCulture, out var value)
-                    || !double.IsFinite(value) || value < 0 || value > 1)
-                    throw new InvalidDataException($"{labelPath}:{lineNumber}: invalid normalized coordinate '{fields[i+1]}'.");
-                coordinates[i] = value;
+                if (!double.TryParse(fields[i], NumberStyles.Float, CultureInfo.InvariantCulture, out var value)
+                    || !double.IsFinite(value) || (visibility ? value is not (0 or 1 or 2) : value is < 0 or > 1))
+                    throw new InvalidDataException($"{labelPath}:{lineNumber}: invalid {(visibility ? "visibility" : "coordinate")} '{fields[i]}'.");
+                return value;
             }
-            AnnotationPoint[] points;
-            if (oriented)
+
+            if (task is "segment" or "obb")
             {
-                points = [new(coordinates[0],coordinates[1]), new(coordinates[2],coordinates[3]),
-                          new(coordinates[4],coordinates[5]), new(coordinates[6],coordinates[7])];
+                var points = new AnnotationPoint[(fields.Length - 1) / 2];
+                for (int i = 0; i < points.Length; i++)
+                    points[i] = new(Number(1 + 2 * i), Number(2 + 2 * i));
+                polygons.Add(new(id, name, points));
+                continue;
             }
-            else
+            double cx = Number(1), cy = Number(2), halfWidth = Number(3) / 2, halfHeight = Number(4) / 2;
+            AnnotationPoint[] box = [new(cx - halfWidth, cy - halfHeight), new(cx + halfWidth, cy - halfHeight),
+                new(cx + halfWidth, cy + halfHeight), new(cx - halfWidth, cy + halfHeight)];
+            var keypoints = new AnnotationKeypoint[keypointCount];
+            for (int i = 0; i < keypointCount; i++)
             {
-                double left = coordinates[0] - coordinates[2] / 2;
-                double right = coordinates[0] + coordinates[2] / 2;
-                double top = coordinates[1] - coordinates[3] / 2;
-                double bottom = coordinates[1] + coordinates[3] / 2;
-                points = [new(left,top), new(right,top), new(right,bottom), new(left,bottom)];
+                int start = 5 + i * dimensions;
+                keypoints[i] = new(new(Number(start), Number(start + 1)),
+                    dimensions == 3 ? (int)Number(start + 2, visibility: true) : null);
             }
-            polygons.Add(new(classId, className, points));
+            polygons.Add(new(id, name, box) { Keypoints = keypoints });
         }
         return new(Path.GetFullPath(imagePath), polygons);
+    }
+
+    private static (int Count, int Dimensions) ReadPoseShape(IReadOnlyDictionary<string, string>? attributes)
+    {
+        const string hint = "Pose preview requires attributes.kpt_shape as a string such as \"[17, 3]\" (count, 2 or 3 dimensions).";
+        if (attributes == null || !attributes.TryGetValue("kpt_shape", out var raw) || string.IsNullOrWhiteSpace(raw))
+            throw new InvalidDataException(hint);
+        try
+        {
+            var shape = JsonSerializer.Deserialize<int[]>(raw);
+            if (shape is not [> 0, 2 or 3]) throw new InvalidDataException(hint);
+            return (shape[0], shape[1]);
+        }
+        catch (JsonException ex) { throw new InvalidDataException(hint, ex); }
     }
 }

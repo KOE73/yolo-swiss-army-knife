@@ -7,14 +7,17 @@ public sealed class MaterialPreview(IMaterialService materials, IEnumerable<IAnn
 {
     private readonly Dictionary<string, IAnnotationOverlayProvider> overlays = providers.ToDictionary(p => p.Task);
 
-    public byte[] Render(string folder, string relativeStem)
+    public byte[] Render(string folder, string relativeStem) => Render(folder, relativeStem, out _);
+
+    public byte[] Render(string folder, string relativeStem, out bool hasAnnotations)
     {
         var source = materials.ReadDescription(folder);
         if (!overlays.TryGetValue(source.Description.Task, out var overlay))
             throw new NotSupportedException($"No overlay provider registered for {source.Description.Task}.");
         var pair = materials.ReadPairs(source.Folder).SingleOrDefault(p => p.RelativeStem == relativeStem)
             ?? throw new FileNotFoundException($"Unknown material stem '{relativeStem}'.");
-        var geometry = overlay.Read(pair.ImagePath, pair.LabelPath, source.Description.Classes);
+        var geometry = overlay.Read(pair.ImagePath, pair.LabelPath, source.Description.Classes, source.Description.Attributes);
+        hasAnnotations = geometry.Polygons.Any(p => p.Points.Count != 0);
         using var codec = SKCodec.Create(pair.ImagePath) ?? throw new InvalidDataException("Unsupported image.");
         float scale = Math.Min(1f, 1024f / Math.Max(codec.Info.Width, codec.Info.Height));
         var size = codec.GetScaledDimensions(scale);
@@ -54,6 +57,20 @@ public sealed class MaterialPreview(IMaterialService materials, IEnumerable<IAnn
             canvas.DrawRect(x, y - 16, length + 4, 16, ink);
             ink.Color = color;
             canvas.DrawText(label, x + 2, y - 3, SKTextAlign.Left, font, ink);
+            foreach (var keypoint in polygon.Keypoints)
+            {
+                if (keypoint.Visibility == 0) continue;
+                float px = (float)keypoint.Point.X * width, py = (float)keypoint.Point.Y * height;
+                ink.Color = SKColors.Black;
+                canvas.DrawCircle(px, py, 4, ink);
+                if (keypoint.Visibility == 1)
+                    canvas.DrawCircle(px, py, 2.5f, outline);
+                else
+                {
+                    ink.Color = color;
+                    canvas.DrawCircle(px, py, 3, ink);
+                }
+            }
         }
         using var image = SKImage.FromBitmap(output);
         using var png = image.Encode(SKEncodedImageFormat.Png, 100);

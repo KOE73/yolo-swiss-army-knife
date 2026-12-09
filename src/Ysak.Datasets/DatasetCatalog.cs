@@ -64,7 +64,7 @@ public sealed class DatasetCatalog(IEnumerable<IDatasetFormat> formats) : IDatas
                 foreach (string file in Directory.EnumerateFiles(directory, "*", SearchOption.AllDirectories))
                     if (!expected.Contains(file)) throw new InvalidDataException($"Unexpected file in a dataset split: {file}");
         }
-        return new(id, folder, path, data, manifest.Items.Count, manifest.ClassMap);
+        return DatasetVersion.FromManifest(id, folder, data, manifest);
     }
 
     private static void Verify(string path, string hash)

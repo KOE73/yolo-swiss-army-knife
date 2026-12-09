@@ -10,7 +10,15 @@ public sealed record DatasetRequest(
     DatasetMode Mode = DatasetMode.Replace, string? BaseVersion = null, int[]? KeypointShape = null);
 
 public sealed record DatasetVersion(string Id, string Folder, string ManifestPath, string DataFile, int Count,
-    Dictionary<int, int> ClassMap);
+    Dictionary<int, int> ClassMap)
+{
+    public string? Module { get; init; }
+    public Dictionary<int, string>? Classes { get; init; }
+
+    internal static DatasetVersion FromManifest(string id, string folder, string dataFile, DatasetManifest manifest) =>
+        new(id, folder, Path.Combine(folder, "manifest.json"), dataFile, manifest.Items.Count, manifest.ClassMap)
+        { Module = manifest.Module, Classes = manifest.Classes };
+}
 
 public sealed record DatasetItem(string ImagePath, string LabelPath, string Group, string Split,
     string ImageHash, string LabelHash, string OriginalLabelHash, string Extension);

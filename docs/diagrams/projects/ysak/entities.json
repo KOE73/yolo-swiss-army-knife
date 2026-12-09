@@ -4265,7 +4265,14 @@
           "symbol": "Ysak.Application.JobWorkflow"
         }
       ],
-      "members": []
+      "members": [
+        {
+          "kind": "field",
+          "name": "Paths",
+          "type": "StringComparer",
+          "visibility": "private"
+        }
+      ]
     },
     {
       "id": "e_materialcandidate",
@@ -4740,6 +4747,18 @@
           "kind": "property",
           "name": "ClassMap",
           "type": "Dictionary<int, int>",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Module",
+          "type": "string?",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Classes",
+          "type": "Dictionary<int, string>?",
           "visibility": "public"
         }
       ]
@@ -5392,6 +5411,12 @@
           "name": "Points",
           "type": "IReadOnlyList<AnnotationPoint>",
           "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Keypoints",
+          "type": "IReadOnlyList<AnnotationKeypoint>",
+          "visibility": "public"
         }
       ]
     },
@@ -5419,7 +5444,7 @@
         {
           "kind": "method",
           "name": "Read",
-          "type": "AnnotationOverlay Read(string imagePath, string labelPath, IReadOnlyDictionary<int, string> classes)",
+          "type": "AnnotationOverlay Read(string imagePath, string labelPath, IReadOnlyDictionary<int, string> classes, IReadOnlyDictionary<string, string>? attributes)",
           "visibility": "public"
         }
       ]
@@ -5901,7 +5926,14 @@
           "symbol": "Ysak.Reporting.ModelHistory"
         }
       ],
-      "members": []
+      "members": [
+        {
+          "kind": "property",
+          "name": "Language",
+          "type": "string",
+          "visibility": "private"
+        }
+      ]
     },
     {
       "id": "e_node",
@@ -6153,6 +6185,24 @@
         },
         {
           "kind": "method",
+          "name": "CreateUnconfiguredProject",
+          "type": "WorkspaceSnapshot CreateUnconfiguredProject(string file, string name, string task, string module)",
+          "visibility": "public"
+        },
+        {
+          "kind": "method",
+          "name": "BindProject",
+          "type": "WorkspaceSnapshot BindProject(string file, string projectFile, string domainFolder, int[] classIds)",
+          "visibility": "public"
+        },
+        {
+          "kind": "method",
+          "name": "CreateProjectDomain",
+          "type": "WorkspaceSnapshot CreateProjectDomain(string file, string projectFile, string name, Dictionary<int, string> classes, int[] classIds)",
+          "visibility": "public"
+        },
+        {
+          "kind": "method",
           "name": "InspectProject",
           "type": "ProjectInfo InspectProject(string file, string projectFile)",
           "visibility": "public"
@@ -6294,7 +6344,7 @@
         {
           "kind": "property",
           "name": "Domain",
-          "type": "string",
+          "type": "string?",
           "visibility": "public"
         },
         {
@@ -6429,7 +6479,7 @@
       "name": "YoloAnnotationReader",
       "kind": "static-class",
       "origin": "code",
-      "status": "present",
+      "status": "missing",
       "namespace": "Ysak.Yolo",
       "code": [
         {
@@ -6506,14 +6556,7 @@
           "symbol": "Ysak.Yolo.YoloDetectOverlayProvider"
         }
       ],
-      "members": [
-        {
-          "kind": "property",
-          "name": "Task",
-          "type": "string",
-          "visibility": "public"
-        }
-      ]
+      "members": []
     },
     {
       "id": "e_yolojobexecutor",
@@ -6570,14 +6613,7 @@
           "symbol": "Ysak.Yolo.YoloObbOverlayProvider"
         }
       ],
-      "members": [
-        {
-          "kind": "property",
-          "name": "Task",
-          "type": "string",
-          "visibility": "public"
-        }
-      ]
+      "members": []
     },
     {
       "id": "e_yoloprocessrunner",
@@ -6613,7 +6649,13 @@
         {
           "kind": "field",
           "name": "Definitions",
-          "type": "(ProjectTaskInfo Task, string ModelSuffix)[]",
+          "type": "(string Id, string English, string Russian, string ModelSuffix)[]",
+          "visibility": "private"
+        },
+        {
+          "kind": "property",
+          "name": "Russian",
+          "type": "bool",
           "visibility": "private"
         },
         {
@@ -7191,6 +7233,198 @@
           "symbol": "[Ysak.Yolo.Templates]"
         }
       ]
+    },
+    {
+      "id": "e_annotationkeypoint",
+      "name": "AnnotationKeypoint",
+      "kind": "record-struct",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Materials",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Materials/IAnnotationOverlayProvider.cs",
+          "symbol": "Ysak.Materials.AnnotationKeypoint"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "Point",
+          "type": "AnnotationPoint",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Visibility",
+          "type": "int?",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_materialendpoints",
+      "name": "MaterialEndpoints",
+      "kind": "static-class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Web",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Web/MaterialEndpoints.cs",
+          "symbol": "Ysak.Web.MaterialEndpoints"
+        }
+      ],
+      "members": [
+        {
+          "kind": "field",
+          "name": "Paths",
+          "type": "StringComparer",
+          "visibility": "private"
+        },
+        {
+          "kind": "field",
+          "name": "Route",
+          "type": "string",
+          "visibility": "internal"
+        }
+      ]
+    },
+    {
+      "id": "e_materialpages",
+      "name": "MaterialPages",
+      "kind": "static-class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Web",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Web/MaterialPages.cs",
+          "symbol": "Ysak.Web.MaterialPages"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "e_webtext",
+      "name": "WebText",
+      "kind": "static-class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Web",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Web/WebText.cs",
+          "symbol": "Ysak.Web.WebText"
+        }
+      ],
+      "members": [
+        {
+          "kind": "field",
+          "name": "CookieName",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Languages",
+          "type": "IReadOnlyList<string>",
+          "visibility": "public"
+        },
+        {
+          "kind": "property",
+          "name": "Language",
+          "type": "string",
+          "visibility": "public"
+        },
+        {
+          "kind": "field",
+          "name": "PageUrl",
+          "type": "AsyncLocal<string?>",
+          "visibility": "private"
+        },
+        {
+          "kind": "property",
+          "name": "ReturnUrl",
+          "type": "string",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_yoloannotationoverlayprovider",
+      "name": "YoloAnnotationOverlayProvider",
+      "kind": "abstract-class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Yolo",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Yolo/YoloAnnotationOverlay.cs",
+          "symbol": "Ysak.Yolo.YoloAnnotationOverlayProvider"
+        }
+      ],
+      "members": [
+        {
+          "kind": "property",
+          "name": "Task",
+          "type": "string",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "e_yolooverlayregistration",
+      "name": "YoloOverlayRegistration",
+      "kind": "static-class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Yolo",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Yolo/YoloAnnotationOverlay.cs",
+          "symbol": "Ysak.Yolo.YoloOverlayRegistration"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "e_yoloposeoverlayprovider",
+      "name": "YoloPoseOverlayProvider",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Yolo",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Yolo/YoloAnnotationOverlay.cs",
+          "symbol": "Ysak.Yolo.YoloPoseOverlayProvider"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "e_yolosegmentoverlayprovider",
+      "name": "YoloSegmentOverlayProvider",
+      "kind": "class",
+      "origin": "code",
+      "status": "present",
+      "namespace": "Ysak.Yolo",
+      "code": [
+        {
+          "lang": "csharp",
+          "ref": "src/Ysak.Yolo/YoloAnnotationOverlay.cs",
+          "symbol": "Ysak.Yolo.YoloSegmentOverlayProvider"
+        }
+      ],
+      "members": []
     }
   ]
 }
